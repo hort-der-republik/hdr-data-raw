@@ -1,5 +1,5 @@
-# Page2TEI Playground
-Repo for testing transformation of Transkribus Page XML export to TEI XML
+# HdR Data Raw
+Repo for the transformation of Transkribus Page XML export to TEI XML (test phase)
 
 ## Current Goal
 
