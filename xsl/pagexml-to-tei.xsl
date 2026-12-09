@@ -971,7 +971,7 @@
       <!-- metamark-add: traegt id denselben Wert wie die add-Region, auf die
            add-id zeigt (so in den Daten), ist das KEINE eigene Deklaration -
            sonst gaebe es zwei Elemente mit derselben xml:id -->
-      <xsl:if test="not(@element='metamark-add-synth' and $regions[@behelfsId=$lnIdVal])">
+      <xsl:if test="not(@element='metamark-add-synth' and ($regions[@behelfsId=$lnIdVal] or my:attr[@name='cat']/@value='implicit'))">
         <my:d behelfs="{$lnIdVal}">
           <xsl:attribute name="tag">
             <xsl:choose>
@@ -3580,7 +3580,10 @@
           </xsl:when>
           <xsl:when test="$name='metamark-add'">
             <xsl:variable name="addId"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'add-id'"/></xsl:call-template></xsl:variable>
+            <!-- cat:implicit: das add wird wie gewohnt eingesogen, die metamark selbst aber nicht ausgegeben -->
+            <xsl:variable name="mabCat"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'cat'"/></xsl:call-template></xsl:variable>
             <my:attr name="add-id" value="{$addId}"/>
+            <xsl:if test="$mabCat != ''"><my:attr name="cat" value="{$mabCat}"/></xsl:if>
           </xsl:when>
           <xsl:when test="$name='subst-del'">
             <xsl:variable name="addId"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'add-id'"/></xsl:call-template></xsl:variable>
@@ -4060,6 +4063,8 @@
             <xsl:if test="$regions[@id=$behelfsMap[@behelfs=current()/@val][1]/@region]/@type='add-block'"><my:b val="{@val}"/></xsl:if>
           </xsl:for-each>
         </xsl:variable>
+        <!-- cat:implicit: keine <metamark> (das add folgt trotzdem) -->
+        <xsl:if test="not($range/my:attr[@name='cat']/@value='implicit')">
         <metamark function="addition">
           <!-- id (Behelfs-ID-Deklaration, z.B. als Ziel eines undo) wird zur xml:id -->
           <xsl:if test="$range/my:attr[@name='id']">
@@ -4077,6 +4082,7 @@
             </xsl:attribute>
           </xsl:if>
         </metamark>
+        </xsl:if>
         <xsl:for-each select="exsl:node-set($addIdsRTF)/my:tok">
           <xsl:call-template name="render-imported-add">
             <xsl:with-param name="behelfsId" select="@val"/>
