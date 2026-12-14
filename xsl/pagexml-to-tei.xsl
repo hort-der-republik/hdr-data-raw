@@ -3492,9 +3492,15 @@
               <xsl:when test="$catV != ''"><my:attr name="type" value="{$catV}"/></xsl:when>
               <xsl:when test="$typeV != ''"><my:attr name="type" value="{$typeV}"/></xsl:when>
             </xsl:choose>
+            <!-- subcat wird 1:1 zu @subtype (z.B. subcat:implicit = nicht in der Vorlage markiert, erschlossen) -->
+            <xsl:variable name="delSubcat"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'subcat'"/></xsl:call-template></xsl:variable>
+            <xsl:if test="$delSubcat != ''"><my:attr name="subtype" value="{$delSubcat}"/></xsl:if>
           </xsl:when>
           <xsl:when test="$name='deselection'">
             <my:attr name="type" value="deselection"/>
+            <!-- subcat wird 1:1 zu @subtype (wie bei del) -->
+            <xsl:variable name="desSubcat"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'subcat'"/></xsl:call-template></xsl:variable>
+            <xsl:if test="$desSubcat != ''"><my:attr name="subtype" value="{$desSubcat}"/></xsl:if>
           </xsl:when>
           <xsl:when test="$name='seg'">
             <!-- cat wird zu @type (frueher "type" - bleibt als Rueckfall lesbar); rendition uebernehmen -->
@@ -4262,6 +4268,7 @@
               <xsl:if test="$declHit and $firstDecl/@line=$lineId and $firstDecl/@offset=$range/@offset"><xsl:attribute name="xml:id"><xsl:value-of select="$declHit[1]/@genid"/></xsl:attribute></xsl:if>
             </xsl:if>
             <xsl:if test="$range/my:attr[@name='type']"><xsl:attribute name="type"><xsl:value-of select="$range/my:attr[@name='type']/@value"/></xsl:attribute></xsl:if>
+            <xsl:if test="$range/my:attr[@name='subtype']"><xsl:attribute name="subtype"><xsl:value-of select="$range/my:attr[@name='subtype']/@value"/></xsl:attribute></xsl:if>
             <!-- change: nur der Wert des ersten Kettenglieds (dieses Range), die
                  uebrigen Glieder rendern kein eigenes Element und entfallen -->
             <xsl:if test="$range/my:attr[@name='change']"><xsl:attribute name="change"><xsl:value-of select="$range/my:attr[@name='change']/@value"/></xsl:attribute></xsl:if>

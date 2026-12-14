@@ -115,9 +115,11 @@ Zeichenbasierte Blöcke in `@custom` von `<TextLine>` (offset/length relativ zum
 - `hi-latin` → `<hi rendition="#latin">`
 - `hi` mit Attr. `rendition` →  übernehmen als `<hi rendition="#[rendition]">`
 - `mod-underline` → `<mod rendition="#underline">` (siehe Hinweis unten)
-- `del` (mit cat) → `<del type="...">`; wenn mit id und next > stattdessen zu Beginn des Textknotens ein delSpan, nach dem Textknoten einen `<anchor>`  setzen (in delSpan und im `<anchor>` selben type übernehmen, target zeigt auf anchor-id, diese nach Schema s.u. vergeben)
-- `deselection` → `<del type="deselection">`; wenn mit id und next > stattdessen zu Beginn des Textknotens ein delSpan, nach dem Textknoten einen `<anchor>`  setzen (in delSpan und im `<anchor>` selben type übernehmen, target zeigt auf anchor-id, diese nach Schema s.u. vergeben)
+- `del` (mit cat) → `<del type="...">`; `subcat` → `@subtype` (1:1, siehe „Implizite Streichung“ unten); wenn mit id und next > stattdessen zu Beginn des Textknotens ein delSpan, nach dem Textknoten einen `<anchor>`  setzen (in delSpan und im `<anchor>` selben type übernehmen, target zeigt auf anchor-id, diese nach Schema s.u. vergeben)
+- `deselection` → `<del type="deselection">`; `subcat` → `@subtype` (1:1); wenn mit id und next > stattdessen zu Beginn des Textknotens ein delSpan, nach dem Textknoten einen `<anchor>`  setzen (in delSpan und im `<anchor>` selben type übernehmen, target zeigt auf anchor-id, diese nach Schema s.u. vergeben)
 Wenn del oder deselection über id/next verbunden sind, aber unterschiedliche change-Werte haben, wird im delSpan der des ersten übernommen, der zweite entfällt.
+
+**Implizite Streichung:** `del {subcat:implicit;}` (ebenso `deselection {subcat:implicit;}`) → `<del subtype="implicit">`, bei Ketten (id/next) wird `@subtype` des ersten Glieds am `<delSpan>` übernommen. `implicit` bedeutet: Die Streichung ist in der Vorlage nicht markiert, sondern vom Editor erschlossen. `subtype` ist unabhängig von `type` (z. B. `<del type="deselection" subtype="implicit">`) und steht auch ohne `type`. Beliebige weitere `subcat`-Werte werden ebenso 1:1 übernommen; im Schema ist bisher nur `implicit` als Wert deklariert (offene Liste). Automatisch erzeugt wird `<del subtype="implicit">` außerdem für reine Leerzeichen-Reste im `<subst>` (siehe „Bekannte Datenlücke“).
 - `mod` → `<mod rendition="...">` (rendition aus dem Block, wenn angegeben, sonst Default `#underline`)
 - `seg` (mit cat) → `<seg type="...">`; rendition übernehmen, id siehe Behelfs-ids
 - `seg-relocation` → `<seg type="relocation">`; rendition übernehmen, id siehe Behelfs-ids
@@ -304,3 +306,35 @@ Gegen `tei_all.rng` geprüft (jing). Diese Fälle validieren **nicht**, sind abe
 ## 12. Batch-Verarbeitung
 
 `transform-all.sh` transformiert alle `.xml`-Dateien aus `./page-xml` nach `./tei-xml` (gleicher Dateiname), legt `./tei-xml` bei Bedarf an.
+
+## 13. Unstimmigkeiten
+
+Sammlung von Inkonsistenzen in Daten, Regeln oder Schema, die noch bereinigt oder bewusst entschieden werden müssen.
+
+### `implicit` steht mal in `type`/`cat`, mal in `subtype`/`subcat`
+
+| Stelle | PAGE-Annotation | TEI-Ausgabe |
+|---|---|---|
+| implizite Streichung (Abschnitt 7) | `del`/`deselection {subcat:implicit;}` | `<del subtype="implicit">` bzw. `<delSpan subtype="implicit">` |
+| Leerzeichen-Rest im `<subst>` (Abschnitt 7) | automatisch, keine Annotation | `<del subtype="implicit">` |
+| implizite Einfügung (Abschnitt 7) | `metamark-add {cat:implicit;}` | **keine** Ausgabe, weder `@type` noch `@subtype`: nur die `<metamark>` entfällt, das `<add>` bleibt |
+
+- Bei der Einfügung läuft `implicit` über **`cat`** (sonst die Quelle von `@type`), bei der Streichung über **`subcat`** (→ `@subtype`). Gleiche Bedeutung („in der Vorlage nicht markiert, erschlossen“), aber unterschiedliche Ebene.
+- Folge: `del {cat:implicit;}` würde nach der allgemeinen Regel (`cat` → `@type`) zu `<del type="implicit">` und nicht zu `<del subtype="implicit">`. Im Schema ist für `del/@type` nur `deselection` deklariert, `implicit` nur für `del/@subtype`. In den Daten kommt `del {cat:implicit}` bisher nicht vor.
+- Zu entscheiden: einheitlich `subcat:implicit`/`@subtype` (auch bei `metamark-add`, dann ggf. mit Ausgabe statt Unterdrückung) oder bewusst getrennt belassen. Bis dahin gilt: **für Streichungen `subcat:implicit`.**
+
+### `@subtype` ohne `@type`
+
+- `<del subtype="implicit">` steht in den Daten ohne `@type` (z. B. `tei/0004_539.xml`). In TEI ist `@subtype` eigentlich eine Verfeinerung von `@type`; das Projekt-Schema deklariert beide Attribute getrennt (`mode="replace"`), daher keine Validierungsfehler. Dagegen ist `implicit` keine Unterart von `deselection`.
+
+### `delSpan` erlaubt kein `@subtype`
+
+- Das Skript gibt bei Streichungsketten (`id`/`next`) `@subtype` am `<delSpan>` aus. Das Projekt-Schema kennt dort nur `change` und `spanTo`; eine verkettete `del`/`deselection` mit `subcat` wird daher gegen `hdr-documentary-schema.rng` beanstandet (TEI-All erlaubt es). Im ODD für `delSpan` ergänzen oder die Ausgabe streichen.
+
+### `<anchor>` bei Ketten trägt `@type`, aber nicht `@subtype`
+
+- Der `<anchor>` am Kettenende übernimmt `type` des ersten Glieds, aber keinen `subtype`.
+
+### `subst-del` kennt `del-cat`, aber kein Gegenstück für `subcat`
+
+- Eine implizite Streichung innerhalb von `subst-del` (`del-cat` → `@type`) lässt sich bisher nicht mit `@subtype` auszeichnen; `subcat` wird dort nicht gelesen.
