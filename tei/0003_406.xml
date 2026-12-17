@@ -13,15 +13,21 @@
             <p>
               Quelle: 0003_406.jpg.
               Erstellt: 2026-09-14T12:23:48.771+02:00,
-              zuletzt geaendert: 2026-11-20T13:29:50.066+01:00.
+              zuletzt geaendert: 2026-11-30T13:25:12.028+01:00.
             </p>
          </sourceDesc>
       </fileDesc>
       <profileDesc>
          <creation>
             <listChange>
+               <change xml:id="ar-pencil-01">[tbd]</change>
                <change xml:id="fp-1">[tbd]</change>
+               <change xml:id="fp-print-01">[tbd]</change>
+               <change xml:id="fp-print-1">[tbd]</change>
+               <change xml:id="kk-ink-01">[tbd]</change>
+               <change xml:id="kk-ink-03">[tbd]</change>
                <change xml:id="kk-ink-1">[tbd]</change>
+               <change xml:id="kk-pencil-03">[tbd]</change>
                <change xml:id="kk-pencil-1">[tbd]</change>
                <change xml:id="kk-pencil-2">[tbd]</change>
                <change xml:id="pr-pencil-1">[tbd]</change>
@@ -31,34 +37,25 @@
    </teiHeader>
    <facsimile>
       <graphic url="0003_406.jpg" width="3936px" height="6183px"/>
-      <surface xml:id="surface_r_26" points="80,767 3829,891 3820,3424 90,3296">
+      <surface xml:id="surface_r_26"
+               type="notepad-clipping"
+               points="80,767 3829,891 3820,3424 90,3296">
          <surface xml:id="surface_r_23"
-                  points="177,87 3469,87 3469,1836 3021,1795 2857,1772 2545,1764 2077,1764 1070,1782 576,1753 194,1723">
+                  type="proof-clipping"
+                  points="183,87 3462,87 3462,1845 2967,1779 1746,1769 715,1766 186,1719">
             <zone xml:id="zone_r_10" points="1982,626 2249,626 2249,961 1982,961">
                <zone type="line"
                      xml:id="zone_l_3"
                      points="1958,978 2025,969 2039,980 2083,950 2147,969 2170,958 2209,975 2225,813 2197,802 2181,819 2144,827 2080,780 2033,797 1977,794"/>
             </zone>
-            <zone xml:id="zone_r_7" points="2294,376 2570,376 2570,685 2294,685">
-               <zone type="line"
-                     xml:id="zone_l"
-                     points="2312,568 2337,574 2373,554 2384,571 2420,568 2434,588 2476,582 2495,588 2526,487 2495,473 2448,409 2398,423 2387,401 2364,398"/>
-            </zone>
+            <zone xml:id="zone_r_7" points="2294,376 2570,376 2570,685 2294,685"/>
             <zone xml:id="zone_r_9" points="2462,732 2961,732 2961,992 2462,992">
                <zone type="line"
                      xml:id="zone_l_2"
                      points="2465,1000 2573,991 2654,950 2738,936 2841,983 2908,969 2913,758 2857,780 2623,730 2601,710 2473,724"/>
             </zone>
-            <zone xml:id="zone_r_6" points="3050,115 3346,115 3346,287 3050,287">
-               <zone type="line"
-                     xml:id="zone_r_6_tl_1"
-                     points="3055,281 3125,284 3155,267 3183,281 3214,259 3228,273 3286,251 3320,262 3331,128 3261,156 3206,114 3175,128 3130,114 3116,128 3069,120"/>
-            </zone>
-            <zone xml:id="zone_r_8" points="2904,417 3282,417 3282,746 2904,746">
-               <zone type="line"
-                     xml:id="zone_l_1"
-                     points="2955,602 2983,610 3022,588 3058,632 3128,660 3186,646 3245,657 3267,535 3197,504 3180,479 3116,507 3055,504 3025,521 2977,482"/>
-            </zone>
+            <zone xml:id="zone_r_6" points="3050,115 3346,115 3346,287 3050,287"/>
+            <zone xml:id="zone_r_8" points="2904,417 3282,417 3282,746 2904,746"/>
             <zone xml:id="zone_r_11" points="1031,1236 1286,1236 1286,1443 1031,1443">
                <zone type="line"
                      xml:id="zone_l_4"
@@ -71,6 +68,7 @@
             </zone>
          </surface>
          <surface xml:id="surface_r_24"
+                  type="proof-clipping"
                   points="87,1722 731,1773 894,1774 3470,1669 3828,1650 3818,2828 2961,2733 2493,2767 1895,2781 1250,2754 647,2775 91,2705">
             <zone xml:id="zone_r_12" points="3015,1664 3352,1664 3352,1794 3015,1794">
                <zone type="line"
@@ -145,6 +143,7 @@
             </zone>
          </surface>
          <surface xml:id="surface_r_25"
+                  type="proof-clipping"
                   points="211,2757 571,2759 786,2810 3003,2825 3497,2865 3452,6052 211,6052">
             <zone xml:id="zone_r_20" points="2998,3721 3370,3721 3370,3815 2998,3815">
                <zone type="line"
@@ -259,89 +258,86 @@
    </facsimile>
    <text>
       <body>
-         <div facs="#surface_r_26">
-            <div facs="#surface_r_23">
-               <fw facs="#zone_r_10" type="order">
+         <div facs="#surface_r_26" type="notepad-clipping">
+            <div facs="#surface_r_23" type="proof-clipping">
+               <fw facs="#zone_r_10" change="#kk-ink-03" type="order" rendition="#kurrent">
                   <lb facs="#zone_l_3"/>96
                </fw>
-               <fw facs="#zone_r_7" type="order">
-                  <lb facs="#zone_l"/><del>95</del>
+               <fw facs="#zone_r_7" change="#kk-ink-03" type="order" rendition="#kurrent">
                </fw>
-               <fw facs="#zone_r_9" type="order">
-                  <lb facs="#zone_l_2"/><del>52</del>
+               <fw facs="#zone_r_9" change="#kk-pencil-03" type="order" rendition="#kurrent">
+                  <lb facs="#zone_l_2"/><del change="#kk-ink-03">52</del>
                </fw>
-               <fw facs="#zone_r_6" type="fol">
-                  <lb facs="#zone_r_6_tl_1"/>200
+               <fw facs="#zone_r_6" change="#ar-pencil-01" type="fol" rendition="#latin">
                </fw>
-               <fw facs="#zone_r_8" type="order">
-                  <lb facs="#zone_l_1"/><del>92</del>
+               <fw facs="#zone_r_8" change="#kk-ink-03" type="order" rendition="#kurrent">
                </fw>
                <metamark xml:id="metamark-0406-0008" facs="#zone_r_11" change="#kk-ink-1" function="deletion" target="#del-0406-0001" rendition="#kurrent">
                   <lb facs="#zone_l_4"/><g ref="#intervention"/><g ref="#deleatur"/>
                </metamark>
-               <p change="#fp-1" facs="#zone_r" rendition="#indent #antiqua">
+               <p change="#fp-print-1" facs="#zone_r" rendition="#indent #antiqua">
                   <lb facs="#zone_l_7"/><seg xml:id="seg-0406-0001" type="relocation" change="#kk-pencil-1"><undo spanTo="#anchor-0406-0001" change="#kk-pencil-2" rendition="#wavy-line" target="#seg-0406-0001"/><del xml:id="del-0406-0001" change="#kk-ink-1">Aus dem</del> <mod xml:id="mod-0406-0001" change="#kk-ink-1" rendition="#underline">Bericht der Untersuchungskommission des Gemeinderates</mod>:<anchor type="undo" xml:id="anchor-0406-0001"/></seg>
                </p>
             </div>
-            <div facs="#surface_r_24">
-               <metamark xml:id="metamark-0406-0001" facs="#zone_r_12" change="#kk-ink-1" function="letter-spacing" target="#mod-0406-0001" rendition="#kurrent">
+            <div facs="#surface_r_24" type="proof-clipping">
+               <metamark xml:id="metamark-0406-0001" facs="#zone_r_12" change="#kk-ink-01" function="letter-spacing" target="#mod-0406-0001" rendition="#kurrent">
                   <lb facs="#zone_l_5"/><g ref="#intervention"/>spat
                </metamark>
-               <metamark xml:id="metamark-0406-0002" facs="#zone_r_13" function="letter-spacing" target="#mod-0406-0002">
+               <metamark xml:id="metamark-0406-0002" facs="#zone_r_13" change="#kk-ink-03" function="letter-spacing" target="#mod-0406-0002" rendition="#kurrent">
                   <lb facs="#zone_l_6"/><g ref="#intervention"/>spa!
                </metamark>
-               <metamark xml:id="metamark-0406-0003" facs="#zone_r_14" function="letter-spacing" target="#mod-0406-0003 #mod-0406-0004">
+               <metamark xml:id="metamark-0406-0003" facs="#zone_r_14" change="#kk-ink-03" function="letter-spacing" target="#mod-0406-0003 #mod-0406-0004" rendition="#kurrent">
                   <lb facs="#zone_l_8"/><g ref="#intervention"/>spa!
                </metamark>
-               <metamark xml:id="metamark-0406-0004" facs="#zone_r_15" function="letter-spacing" target="#mod-0406-0005 #mod-0406-0006">
+               <metamark xml:id="metamark-0406-0004" facs="#zone_r_15" change="#kk-ink-03" function="letter-spacing" target="#mod-0406-0005 #mod-0406-0006" rendition="#kurrent">
                   <lb facs="#zone_l_9"/><g ref="#intervention"/>spa!
                </metamark>
-               <p change="#fp-1" facs="#zone_r_1" rendition="#indent #antiqua">
+               <p change="#fp-print-1" facs="#zone_r_1" rendition="#indent #antiqua">
                   <lb facs="#zone_l_18"/>– – Dieser Darstellung der Polizeidirektion stehen Aussagen
                   <lb facs="#zone_r_1_tl_2"/>entgegen, die feststellen, daß es nach allerdings sehr großen Anstren<pc force="weak">-</pc>
                   <lb facs="#zone_r_1_tl_3" break="no"/>gungen des Schutzbundes <hi rendition="#letter-spacing">bereits gelungen</hi> war, der Feuerwehr
                   <lb facs="#zone_r_1_tl_4"/>den Weg zu bahnen, und eben mit der Löscharbeit hätte begonnen
                   <lb facs="#zone_r_1_tl_5"/>werden können, als die erste Salve krachte. Der Löschwagen
-                  <lb facs="#zone_r_1_tl_6"/>der <mod xml:id="mod-0406-0002" rendition="#underline">Feuerwehr</mod> wurde selbst beschossen und zeigte Einschläge.
+                  <lb facs="#zone_r_1_tl_6"/>der <mod xml:id="mod-0406-0002" change="#kk-ink-01" rendition="#underline">Feuerwehr</mod> wurde selbst beschossen und zeigte Einschläge.
                   <lb facs="#zone_r_1_tl_7"/>Was die zweite Begründung für das Schießen anlangt, daß die Gefahr
                   <lb facs="#zone_r_1_tl_8"/>des Verbrennens der Wachleute im Justizpalast nicht anders abge<pc force="weak">-</pc>
                   <lb facs="#zone_r_1_tl_9" break="no"/>wehrt werden konnte, so steht dem die entschiedene Aussage von
                   <lb facs="#zone_r_1_tl_10"/>allem des Generals Körner entgegen, daß die Wachleute <mod xml:id="mod-0406-0003" rendition="#underline">bereits in</mod>
-                  <lb facs="#zone_r_1_tl_11"/><mod xml:id="mod-0406-0004" rendition="#underline">Sicherheit</mod> gebracht waren, als das Schießen begann. Er selbs
+                  <lb facs="#zone_r_1_tl_11"/><mod xml:id="mod-0406-0004" rendition="#underline">Sicherheit</mod> gebracht waren, als das Schießen begann. Er selbst
                   <lb facs="#zone_r_1_tl_12"/>hat es dem Kommandanten einer schießenden Wacheabteilung <mod xml:id="mod-0406-0005" rendition="#underline">zuge<pc force="weak">-</pc></mod>
-                  <lb facs="#zone_r_1_tl_13" break="no"/><mod xml:id="mod-0406-0006" rendition="#underline">tufen</mod>, nachdem eine Salve vorüber war.<metamark function="addition"/><add facs="#zone_r_16" xml:id="add-0406-0001"><lb facs="#zone_l_10"/><metamark function="intervention"><g ref="#intervention"/></metamark>– –</add>
+                  <lb facs="#zone_r_1_tl_13" break="no"/><mod xml:id="mod-0406-0006" rendition="#underline">rufen</mod>, nachdem eine Salve vorüber war.<metamark function="addition"/><add facs="#zone_r_16" xml:id="add-0406-0001"><lb facs="#zone_l_10"/><metamark function="intervention"><g ref="#intervention"/></metamark>– –</add>
                </p>
-               <p facs="#zone_r_2" rendition="#indent">
+               <p change="#fp-print-01" facs="#zone_r_2" rendition="#indent #antiqua">
                   <lb facs="#zone_l_17"/>
                </p>
             </div>
-            <div facs="#surface_r_25">
-               <metamark xml:id="metamark-0406-0005" facs="#zone_r_20" function="no-spacing" target="#mod-0406-0007">
+            <div facs="#surface_r_25" type="proof-clipping">
+               <metamark xml:id="metamark-0406-0005" facs="#zone_r_20" change="#kk-ink-03" function="no-spacing" target="#mod-0406-0007" rendition="#kurrent">
                   <lb facs="#zone_l_14"/><g ref="#intervention"/>nicht spa!
                </metamark>
-               <metamark xml:id="metamark-0406-0006" facs="#zone_r_21" function="letter-spacing" target="#mod-0406-0008">
+               <metamark xml:id="metamark-0406-0006" facs="#zone_r_21" change="#kk-ink-03" function="letter-spacing" target="#mod-0406-0008" rendition="#kurrent">
                   <lb facs="#zone_l_15"/><g ref="#intervention"/>spa
                </metamark>
-               <metamark xml:id="metamark-0406-0007" facs="#zone_r_22" function="line-spacing" target="#p-0406-0001">
+               <metamark xml:id="metamark-0406-0007" facs="#zone_r_22" change="#kk-ink-03" function="line-spacing" target="#p-0406-0001" rendition="#kurrent">
                   <lb facs="#zone_l_16"/><g ref="#intervention"/>
                </metamark>
                <metamark xml:id="metamark-0406-0009" facs="#zone_r_18" function="kerning" target="#metamark-0406-0011">
                   <lb facs="#zone_l_12"/><g ref="#kerning"/>
                </metamark>
-               <p change="#fp-1" facs="#zone_r_3" rendition="#indent #antiqua">
-                  <lb facs="#zone_r_3_tl_1"/><metamark function="addition" xml:id="metamark-0406-0010"/><add facs="#zone_r_17" xml:id="add-0406-0002"><lb facs="#zone_l_11"/><metamark function="intervention"><g ref="#intervention"/></metamark> – –</add>General Körner verwies in seiner Aussage auf das Bild
+               <p change="#fp-print-01" facs="#zone_r_3" rendition="#indent #antiqua">
+                  <lb facs="#zone_r_3_tl_1"/><metamark function="addition" xml:id="metamark-0406-0010" change="#kk-ink-03" rendition="#kurrent"/><add facs="#zone_r_17" change="#kk-ink-03" xml:id="add-0406-0002" rendition="#kurrent"><lb facs="#zone_l_11"/><metamark function="intervention"><g ref="#intervention"/></metamark> – –</add>General Körner verwies in seiner Aussage auf das Bild
                   <lb facs="#zone_r_3_tl_2"/>einer schießenden Wacheabteilung, das in der »Woche« vom 30. Juli
                   <lb facs="#zone_r_3_tl_3"/>abgedruckt war, und schilderte, was auf diesem Bild zu sehen ist:
                   <lb facs="#zone_r_3_tl_4"/>Da steht ein Rudel von zwanzig Mann, wobei ein Soldat von jedem
                   <lb facs="#zone_r_3_tl_5"/>sagen kann, daß man dem Mann kein Gewehr in die
                   <lb facs="#zone_r_3_tl_6"/>Hand geben soll.
                </p>
-               <p change="#fp-1" facs="#zone_r_4" rendition="#indent #antiqua">
+               <p change="#fp-print-01" facs="#zone_r_4" rendition="#indent #antiqua">
                   <lb facs="#zone_r_4_tl_1"/>Der eine hält es so, als ob der Verschluß verrostet wäre; der
                   <lb facs="#zone_r_4_tl_2"/>andere so wie eine Jagdflinte; der dritte hat das Gewehr fertig; der
                   <lb facs="#zone_r_4_tl_3"/>vierte hat den Lauf nach aufwärts. Der fünfte hat es am Bauch und
                   <lb facs="#zone_r_4_tl_4"/>beim Fuß, zwei Rückwärtige haben es geschultert, der rechts rück<pc force="weak">-</pc>
-                  <lb facs="#zone_r_4_tl_5" break="no"/>wärts hä<metamark xml:id="metamark-0406-0011" function="kerning" change="#pr-pencil-1" target="#metamark-0406-0011" rendition="#latin"><g ref="#intervention"/></metamark>lt den Lauf genau auf den Vordermann. Das heißt man
+                  <lb facs="#zone_r_4_tl_5" break="no"/>wärts hä<metamark xml:id="metamark-0406-0011" function="kerning" change="#pr-pencil-1" target="#metamark-0406-0011"><g ref="#intervention"/></metamark>lt den Lauf genau auf den Vordermann. Das heißt man
                   <lb facs="#zone_r_4_tl_6"/>Fertignehmen. Das Fertignehmen sieht man, aber daß keine
                   <lb facs="#zone_r_4_tl_7"/>Menge vor ihnen <mod xml:id="mod-0406-0007" rendition="#underline">ist</mod>, sieht man auf den ersten Blick. Warum
                   <lb facs="#zone_r_4_tl_8"/>die Leute fertig nehmen, ist unerklärlich.
@@ -349,7 +345,7 @@
                <p xml:id="p-0406-0001" change="#fp-1" facs="#zone_r_5" rendition="#indent #antiqua">
                   <lb facs="#zone_r_5_tl_1"/>lch habe es später beim Herübergehen gesehen, wie schon
                   <lb facs="#zone_r_5_tl_2"/>die Menge gelaufen ist, und hatte genau denselben Eindruck: das ist
-                  <lb facs="#zone_r_5_tl_3"/>e<subst change="#pr-pencil-1"><del>e</del><add facs="#zone_r_19" change="#pr-pencil-1" xml:id="add-0406-0003" rendition="#latin"><lb facs="#zone_l_13"/><metamark function="intervention"><g ref="#intervention"/></metamark>i</add></subst>ne Horde, ein Rudel, und ich habe mich vor hingestellt und habe
+                  <lb facs="#zone_r_5_tl_3"/>e<subst change="#pr-pencil-1"><del>e</del><add facs="#zone_r_19" xml:id="add-0406-0003"><lb facs="#zone_l_13"/><metamark function="intervention"><g ref="#intervention"/></metamark>i</add></subst>ne Horde, ein Rudel, und ich habe mich vor hingestellt und habe
                   <lb facs="#zone_r_5_tl_4"/>gesagt, das ist <mod xml:id="mod-0406-0008" rendition="#underline">ein Wahnsinn</mod>. ... Wenn man zwanzig Mann so
                   <lb facs="#zone_r_5_tl_5"/>einsetzt, muß man sie in zwei Glieder ordnen, sie müßten Bajonett
                   <lb facs="#zone_r_5_tl_6"/>auf haben und und ordentlich vormarschieren, dann würde die

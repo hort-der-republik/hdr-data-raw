@@ -3,12 +3,15 @@
     <Metadata>
         <Creator>prov=READ-COOP:name=TrHtr:version=2.52.0:model_id=579509:date=20_10_2026_13:34</Creator>
         <Created>2026-10-02T15:12:26.264+02:00</Created>
-        <LastChange>2026-11-20T13:34:43.662+01:00</LastChange>
-        <TranskribusMetadata docId="18855842" pageId="128809776" pageNr="8" tsid="312392653" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=MEJOPOMVWAAFIWAEYWPZKQAV" xmlUrl="https://files.transkribus.eu/Get?id=TZCFJSFCHLSYTPTKEWNQHWER" imageId="109963899"/>
+        <LastChange>2026-12-01T11:40:21.445+01:00</LastChange>
+        <TranskribusMetadata docId="18855842" pageId="128809776" pageNr="8" tsid="317088117" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=MEJOPOMVWAAFIWAEYWPZKQAV" xmlUrl="https://files.transkribus.eu/Get?id=ZRCHMPHCNTGXYDCQSRJYFAPC" imageId="109963899">
+            <Property key="mdSetName" value="defaultMdSet"/>
+            <Property key="base-change" value="kk-ink-02"/>
+        </TranskribusMetadata>
     </Metadata>
     <Page imageFilename="0008_609.jpg" imageWidth="5214" imageHeight="6805">
         <ReadingOrder>
-            <OrderedGroup id="ro_1795178387141" caption="Regions reading order">
+            <OrderedGroup id="ro_1797502877031" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r"/>
                 <RegionRefIndexed index="1" regionRef="r_17"/>
                 <RegionRefIndexed index="2" regionRef="r_18"/>
@@ -1058,11 +1061,11 @@
                     <Unicode>ob die Polizei diesen Fall als den ersten erkannt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_52" custom="readingOrder {index:51;} subst-del {offset:5; length:3;add-id:r36;} subst-del {offset:17; length:8;add-id:r17;} metamark {offset:45; length:1;function:insertion; target:r21;} subst-del {offset:46; length:9;add-id:addjkl;} subst-del {offset:54; length:1;add-id:dfgdfgdfg;}">
+            <TextLine id="r_2_tl_52" custom="readingOrder {index:51;} subst-del {offset:5; length:3;add-id:r36;} subst-del {offset:17; length:8;add-id:r17;} metamark {offset:45; length:1;function:insertion; target:r21;} subst-del {offset:46; length:8;add-id:addjkl;} subst-del {offset:53; length:1;add-id:dfgdfgdfg;}">
                 <Coords points="1569,5700 3778,5696 3782,5577 1573,5605"/>
                 <Baseline points="1593,5682 1641,5676 1731,5682 1820,5676 1910,5676 1999,5670 2089,5670 2178,5670 2268,5664 2357,5664 2447,5664 2536,5658 2626,5658 2716,5658 2805,5658 2895,5658 2984,5652 3074,5652 3163,5652 3253,5646 3342,5646 3432,5646 3521,5640 3611,5640 3700,5646 3790,5658"/>
                 <TextEquiv>
-                    <Unicode>hat, auf den die Gesetzesmerkmale zutreffen. | Mißlingt</Unicode>
+                    <Unicode>hat, auf den die Gesetzesmerkmale zutreffen. |Mißlingt</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextLine id="r_2_tl_53" custom="readingOrder {index:52;}">

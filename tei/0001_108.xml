@@ -5,6 +5,28 @@
       <fileDesc>
          <titleStmt>
             <title>Diplomatische Transkription: 0001_108.jpg</title>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/trc">Transkription</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/mrk">Markup</resp>
+               <resp ref="http://id.loc.gov/vocabulary/relators/led">Hauptverantwortliche:r</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/pfr">Korrektur und Nachbearbeitung</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0003-3487-3611">Isabella Schwentner</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/trc">Transkription</resp>
+               <resp ref="http://id.loc.gov/vocabulary/relators/led">Hauptverantwortliche:r</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0003-3487-3611">Isabella Schwentner</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/mrk">Markup</resp>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <p>Automatisch erzeugt aus PAGE-XML (eScriptorium-/Transkribus-Export) per XSLT.</p>
@@ -13,26 +35,29 @@
             <p>
               Quelle: 0001_108.jpg.
               Erstellt: 2026-09-14T12:23:48.548+02:00,
-              zuletzt geaendert: 2026-11-20T13:28:03.343+01:00.
+              zuletzt geaendert: 2026-12-17T11:20:53.353+01:00.
             </p>
          </sourceDesc>
       </fileDesc>
       <profileDesc>
          <creation>
             <listChange>
-               <change xml:id="archive-1">[tbd]</change>
+               <change xml:id="ar-pencil-01">[tbd]</change>
                <change xml:id="kk-1">[tbd]</change>
                <change xml:id="kk-cut-1">[tbd]</change>
                <change xml:id="kk-glue-1">[tbd]</change>
-               <change xml:id="kk-ink-1">[tbd]</change>
-               <change xml:id="kk-ink-2">[tbd]</change>
-               <change xml:id="kk-ink-3">[tbd]</change>
+               <change xml:id="kk-ink-01">[tbd]</change>
+               <change xml:id="kk-ink-02">[tbd]</change>
+               <change xml:id="kk-ink-03">[tbd]</change>
+               <change xml:id="kk-ink-05">[tbd]</change>
+               <change xml:id="kk-ink-09">[tbd]</change>
                <change xml:id="kk-ink-4">[tbd]</change>
-               <change xml:id="kk-ink-5">[tbd]</change>
                <change xml:id="kk-ink3">[tbd]</change>
-               <change xml:id="kk-pencil-1">[tbd]</change>
+               <change xml:id="kk-pencil-01">[tbd]</change>
+               <change xml:id="kk-pencil-02">[tbd]</change>
+               <change xml:id="kk-pencil-03">[tbd]</change>
+               <change xml:id="kk-pencil-04">[tbd]</change>
                <change xml:id="kk-pencil-2">[tbd]</change>
-               <change xml:id="kk-pencil-4">[tbd]</change>
                <change xml:id="newspaper-print-1">[tbd]</change>
             </listChange>
          </creation>
@@ -226,25 +251,25 @@
    <text>
       <body>
          <div facs="#surface_r_5" type="notepad" change="#kk-1">
-            <fw facs="#zone_r_4" change="#archive-1" rendition="#latin">
+            <fw facs="#zone_r_4" change="#ar-pencil-01" rendition="#latin">
                <lb facs="#zone_l"/>53
             </fw>
-            <metamark xml:id="metamark-0108-0001" facs="#zone_r_3" change="#kk-ink-1" function="font" rendition="#kurrent">
-               <lb facs="#zone_tr_1_tl_1"/>col
+            <metamark xml:id="metamark-0108-0001" facs="#zone_r_3" change="#kk-ink-01" function="font" rendition="#kurrent">
+               <lb facs="#zone_tr_1_tl_1"/><hi rendition="#underline">col</hi>
             </metamark>
             <div facs="#surface_r_6"
                  type="newspaper-clipping"
                  change="#kk-cut-1 #kk-glue-1">
                <cb facs="#zone_r_12" n="1/3"/>
                <div type="article">
-                  <p change="#newspaper-print-1" facs="#zone_tr_1" part="F" rendition="#latin">
-                     <lb facs="#zone_tr_1_tl_2"/><delSpan xml:id="del-0108-0001" type="deselection" change="#kk-ink-2" spanTo="#anchor-0108-0003"/><gap reason="cut" extent="5"/> <gap reason="cut" extent="3"/> <gap reason="cut" extent="5"/> <gap reason="cut" extent="4"/> <gap reason="cut" extent="13"/> <gap reason="cut" extent="2"/> <gap reason="cut" extent="4"/> <gap reason="cut" extent="4"/> <gap reason="cut" extent="6"/>
+                  <p change="#newspaper-print-1" facs="#zone_tr_1" part="F">
+                     <lb facs="#zone_tr_1_tl_2"/><delSpan xml:id="del-0108-0001" type="deselection" change="#kk-ink-02 #kk-pencil-03" spanTo="#anchor-0108-0004"/><gap reason="cut" extent="5"/> <gap reason="cut" extent="3"/> <gap reason="cut" extent="5"/> <gap reason="cut" extent="4"/> <gap reason="cut" extent="13"/> <gap reason="cut" extent="2"/> <gap reason="cut" extent="4"/> <gap reason="cut" extent="4"/> <gap reason="cut" extent="6"/>
                      <lb facs="#zone_tr_1_tl_3"/>einzelne von ihnen eine <choice resp="#edHdR"><sic>lgute</sic><corr type="emen">gute</corr></choice> Anklage gegen die uner<pc force="weak">⸗</pc>
                      <lb facs="#zone_tr_1_tl_4" break="no"/>hörte Unmenſchlichkeit der Polizei an dem Unglückstag
                      <lb facs="#zone_tr_1_tl_5"/>iſt. Wie die Polizei <hi rendition="#letter-spacing">auf ganz unſchuldige Per<pc force="weak">⸗</pc></hi>
                      <lb facs="#zone_tr_1_tl_6" break="no"/><hi rendition="#letter-spacing">ſonen Jagd gemacht</hi> hat, beſchreibt folgender Brief:
                      <quote>
-                        <p facs="#zone_r_7" rendition="#indent #left">
+                        <p facs="#zone_r_7" rendition="#indent #left #kurrent" change="#kk-ink-09">
                            <lb facs="#zone_tr_1_tl_7"/>Unter den Augenblicksbildern, die Sie in den letzten
                            <lb facs="#zone_tr_1_tl_8"/>Tagen von den blutigen Ereigniſſen gegeben haben — und
                            <lb facs="#zone_tr_1_tl_9"/>die jene bedankte „maßvolle Pflichterfüllung“ der Wiener
@@ -257,20 +282,20 @@
                            <lb facs="#zone_tr_1_tl_16"/>Ruhe eingetreten ſchien. Aus der Parlamentsgegend
                            <lb facs="#zone_tr_1_tl_17"/>kommend hatte ich gerade die Höhe des äußeren Burgtor<pc force="weak">⸗</pc>
                            <lb facs="#zone_tr_1_tl_18" break="no"/>erreicht, als von der Bellariaſeite wieder Schüſſe herüber<pc force="weak">⸗</pc>
-                           <lb facs="#zone_tr_1_tl_19" break="no"/><subst change="#kk-ink-4"><del>tönten</del><add facs="#zone_r_2" change="#kk-ink-3" xml:id="add-0108-0001" rendition="#kurrent"><lb facs="#zone_l_3"/>— —</add></subst><anchor type="deselection" xml:id="anchor-0108-0003"/><subst change="#kk-pencil-2"><del>.</del><add place="overwritten" rendition="#kurrent"><metamark function="selection-start" change="#kk-pencil-2" rendition="#kurrent"><g ref="#intervention"/></metamark></add></subst> Mitten in einer Gruppe entſetzter Flüchtlinge duckte
-                           <lb facs="#zone_tr_1_tl_20"/>ich mich, ſo gut es ging, hinter dem ſteinern Unterſatz des
-                           <lb facs="#zone_tr_1_tl_21"/>Volksgartengitters, das hier zum Burgtor einſchwenkt. Die
+                           <lb facs="#zone_tr_1_tl_19" break="no"/><subst change="#kk-ink-03"><del><undo spanTo="#anchor-0108-0001" change="#kk-ink-03" rendition="#none" target="#del-0108-0001"/>tönten<anchor type="undo" xml:id="anchor-0108-0001"/></del><add facs="#zone_r_2" xml:id="add-0108-0001" rendition="#kurrent"><lb facs="#zone_l_3"/>— —</add></subst><anchor type="deselection" xml:id="anchor-0108-0004"/><subst change="#kk-pencil-2"><del>.</del><add place="overwritten" rendition="#kurrent"><metamark function="selection-start" change="#kk-pencil-2" rendition="#kurrent"><g ref="#intervention"/></metamark></add></subst> Mitten in einer Gruppe entſetzter Flüchtlinge duckte
+                           <lb facs="#zone_tr_1_tl_20"/>ich mich, ſo gut es ging, hinter dem ſteinern Unterſatz <subst change="#kk-ink-09"><add rendition="#kurrent">des</add>
+                           <lb facs="#zone_tr_1_tl_21"/><del>Volksgartengitters</del></subst>, das hier zum Burgtor einſchwenkt. Die
                            <lb facs="#zone_tr_1_tl_22"/>Eingänge waren geſchloſſen, Flucht unmöglich.
                         </p>
-                        <p xml:id="p-0108-0001" facs="#zone_r_8" rendition="#indent #left">
+                        <p xml:id="p-0108-0001" facs="#zone_r_8" rendition="#indent #left #kurrent" change="#kk-ink-09">
                            <lb facs="#zone_tr_1_tl_23"/>Plötzlich fahren hinter uns zwei <hi rendition="#letter-spacing">Mannſchafts<pc force="weak">⸗</pc>
                            <lb facs="#zone_tr_1_tl_24" break="no"/>autos</hi> auf, werfen etwa dreißig Mann Polizei aus, die
                            <lb facs="#zone_tr_1_tl_25"/>das verängſtigte Häuflein Menſchen — unter ihnen mehrere
                            <lb facs="#zone_tr_1_tl_26"/>Frauen mit Kindern — aus dem Unerwarteten anſpringen.
                         </p>
-                        <p facs="#zone_r_9" rendition="#indent #left">
-                           <lb facs="#zone_tr_1_tl_27"/><hi rendition="#bold">K<mod change="#kk-ink-4" rendition="#underline">eine Warnung, keine Aufforderung, <undo spanTo="#anchor-0108-0002" change="#kk-ink-5" rendition="#wavy-line"/>keine Ver<pc force="weak">⸗</pc>
-                           <lb facs="#zone_tr_1_tl_28" break="no"/>haftung,<anchor type="undo" xml:id="anchor-0108-0002"/> nur ein Kommando: „Feuer</mod>!“</hi> Zwei Salven
+                        <p facs="#zone_r_9" rendition="#indent #left #kurrent" change="#kk-ink-09">
+                           <lb facs="#zone_tr_1_tl_27"/><hi rendition="#bold">K<mod xml:id="mod-0108-0001" change="#kk-ink-4" rendition="#underline">eine Warnung, keine Aufforderung, <undo spanTo="#anchor-0108-0003" change="#kk-ink-05" rendition="#wavy-line" target="#mod-0108-0001"/>keine Ver<pc force="weak">⸗</pc>
+                           <lb facs="#zone_tr_1_tl_28" break="no"/>haftung,<anchor type="undo" xml:id="anchor-0108-0003"/> nur ein Kommando: „Feuer</mod>!“</hi> Zwei Salven
                            <lb facs="#zone_tr_1_tl_29"/>krachen, ich ſehe, wie eine Bürgersfrau, die ſich hinter ihrem
                            <lb facs="#zone_tr_1_tl_30"/>aufgeſpannten Regenſchirm zu decken verſucht — Tragikomik
                            <lb facs="#zone_tr_1_tl_31"/>des Entſetzens! —, zuſammenbricht. Wir werfen uns hinter
@@ -281,26 +306,26 @@
                            <lb facs="#zone_tr_1_tl_36"/>gejagt, immer wieder bedroht von Gewehren im Anſchlag
                            <lb facs="#zone_tr_1_tl_37"/>Es war, was man eine „Hetz“ nennt.
                         </p>
-                        <p facs="#zone_r_10" rendition="#indent #left">
+                        <p facs="#zone_r_10" rendition="#indent #left #kurrent" change="#kk-ink-09">
                            <lb facs="#zone_tr_1_tl_38"/>Drei Menſchen, verwundet oder ohnmächtig, blieben
-                           <lb facs="#zone_tr_1_tl_39"/>auf dem Platze.<metamark function="selection-end" change="#kk-pencil-4" rendition="#kurrent"><g ref="#intervention"/></metamark>
+                           <lb facs="#zone_tr_1_tl_39"/>auf dem Platze.<metamark function="selection-end" change="#kk-pencil-04" rendition="#kurrent"><g ref="#intervention"/></metamark>
                         </p>
                      </quote>
                   </p>
-                  <p facs="#zone_r_11" rendition="#indent">
-                     <lb facs="#zone_tr_1_tl_40"/><del type="deselection" change="#kk-ink-3 #kk-pencil-2">So haben die Schober⸗Gardiſten ohne jeden Grund
+                  <p facs="#zone_r_11" rendition="#indent #kurrent" change="#kk-ink-09">
+                     <lb facs="#zone_tr_1_tl_40"/><del type="deselection" change="#kk-ink-03 #kk-pencil-02">So haben die Schober⸗Gardiſten ohne jeden Grund
                      <lb facs="#zone_tr_1_tl_41"/>auf friedliche Paſſanten Jagd gemacht! Und zu dieſen
                      <lb facs="#zone_tr_1_tl_42"/>zariſtiſchen Polizeimethoden ſchweigt die ganze bürger<pc force="weak">⸗</pc>
                      <lb facs="#zone_tr_1_tl_43" break="no"/>liche Oeffentlichkeit!</del>
                   </p>
                </div>
-               <metamark xml:id="metamark-0108-0002" facs="#zone_r_13" change="#kk-ink-2" rendition="#kurrent">
-                  <lb facs="#zone_l_1"/><del change="#kk-ink-2">29. Juli</del>
+               <metamark xml:id="metamark-0108-0002" facs="#zone_r_13" change="#kk-ink-02" function="unknown" rendition="#kurrent">
+                  <lb facs="#zone_l_1"/><del change="#kk-ink-02">29. Juli</del>
                </metamark>
                <metamark xml:id="metamark-0108-0003" facs="#zone_r_15" change="#kk-pencil-2" function="selection-start" target="#p-0108-0001" rendition="#kurrent">
-                  <lb facs="#zone_l_4"/><undo spanTo="#anchor-0108-0001" change="#kk-pencil-4" rendition="#strike-out" target="#metamark-0108-0003"/><g ref="#intervention"/><anchor type="undo" xml:id="anchor-0108-0001"/>
+                  <lb facs="#zone_l_4"/><undo spanTo="#anchor-0108-0002" change="#kk-pencil-04" rendition="#strike-out" target="#metamark-0108-0003"/><g ref="#intervention"/><anchor type="undo" xml:id="anchor-0108-0002"/>
                </metamark>
-               <metamark xml:id="metamark-0108-0004" facs="#zone_r_14" change="#kk-pencil-1" rendition="#kurrent">
+               <metamark xml:id="metamark-0108-0004" facs="#zone_r_14" change="#kk-pencil-01" function="unknown" rendition="#kurrent">
                   <lb facs="#zone_l_2"/>26.)
                </metamark>
             </div>

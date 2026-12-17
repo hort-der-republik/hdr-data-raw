@@ -119,7 +119,7 @@ Zeichenbasierte Blöcke in `@custom` von `<TextLine>` (offset/length relativ zum
 - `deselection` → `<del type="deselection">`; `subcat` → `@subtype` (1:1); wenn mit id und next > stattdessen zu Beginn des Textknotens ein delSpan, nach dem Textknoten einen `<anchor>`  setzen (in delSpan und im `<anchor>` selben type übernehmen, target zeigt auf anchor-id, diese nach Schema s.u. vergeben)
 Wenn del oder deselection über id/next verbunden sind, aber unterschiedliche change-Werte haben, wird im delSpan der des ersten übernommen, der zweite entfällt.
 
-**Implizite Streichung:** `del {subcat:implicit;}` (ebenso `deselection {subcat:implicit;}`) → `<del subtype="implicit">`, bei Ketten (id/next) wird `@subtype` des ersten Glieds am `<delSpan>` übernommen. `implicit` bedeutet: Die Streichung ist in der Vorlage nicht markiert, sondern vom Editor erschlossen. `subtype` ist unabhängig von `type` (z. B. `<del type="deselection" subtype="implicit">`) und steht auch ohne `type`. Beliebige weitere `subcat`-Werte werden ebenso 1:1 übernommen; im Schema ist bisher nur `implicit` als Wert deklariert (offene Liste). Automatisch erzeugt wird `<del subtype="implicit">` außerdem für reine Leerzeichen-Reste im `<subst>` (siehe „Bekannte Datenlücke“).
+**`evidence` (statt `subcat:implicit`):** Bei `del`, `deselection`, `metamark-add` und `undo` wird das Attribut `evidence` 1:1 als TEI-`@evidence` übernommen (z. B. `del {evidence:internal;}` → `<del evidence="internal">`; TEI-Vorschläge: `internal`, `external`, `conjecture`); bei Ketten (id/next) gilt der Wert des ersten Glieds am `<delSpan>`. Bei `metamark-add` mit `evidence` wird das `add` wie gewohnt eingesogen und bekommt das `@evidence`; die `metamark-add` selbst wird dann aber **nicht** ausgegeben (wie bei `cat:implicit`). `subcat:implicit` wird ignoriert; andere `subcat`-Werte werden weiter 1:1 als `@subtype` übernommen. Automatisch erzeugt wird `<del evidence="internal">` außerdem für reine Leerzeichen-Reste im `<subst>` (siehe „Bekannte Datenlücke“).
 - `mod` → `<mod rendition="...">` (rendition aus dem Block, wenn angegeben, sonst Default `#underline`)
 - `seg` (mit cat) → `<seg type="...">`; rendition übernehmen, id siehe Behelfs-ids
 - `seg-relocation` → `<seg type="relocation">`; rendition übernehmen, id siehe Behelfs-ids
@@ -132,6 +132,8 @@ Wenn del oder deselection über id/next verbunden sind, aber unterschiedliche ch
 - `sic` (mit correction) → `<choice resp="#edHdR"><sic>[Textknoten]</sic><corr type="[cat des sic, sonst emen]">[Wert aus correction]</corr></choice>`
   - `choice` bekommt immer `resp="#edHdR"`; der `cat`-Wert des `sic`-Blocks wird als `@type` an `corr` übernommen, ohne `cat` ist `type="emen"` (Default).
   - `choice`, `sic` und `corr` bekommen kein `@change` (und damit auch keine change-abhängige rendition).
+- `abbr-und` → `<choice resp="#edHdR"><abbr type="brevigraph">[Textknoten]</abbr><corr>und</corr></choice>`
+  - wie bei `sic`: `choice` bekommt immer `resp="#edHdR"`; `choice`, `abbr` und `corr` bekommen kein `@change`.
 - `metamark` (mit function, target, id, corresp) → `<metamark function="..." target="[siehe ID-Regeln]" xml:id="[siehe ID-Regeln]" corresp="[siehe ID-Regeln]">`
 
 - `head-run-in` → `<seg type="head-run-in">`, ggf. auch rendition übernehmen
@@ -178,7 +180,9 @@ Analog zu `metamark-add`: die in `target` referenzierte `add`-Region wird hier a
 
 → `<subst>`, Container, der zusammengehörige del und add umfasst (Standard-TEI-Muster für Streichung+Ersetzung: `<subst><del>..</del><add>..</add></subst>`). Eine `id` am `subst`-Block wird zur `xml:id` des `<subst>` (Behelfs-ID, Präfix `subst`, z. B. `subst-0108-0001`).
 
-Zusatzregel: wenn ein `add` und ein anderes Element als `del` dieselben Zeichen beinhalten (also vom Inhalt her identisch sind), ist immer das `add` das äußere.
+Zusatzregel: wenn ein `add` und ein anderes Element als `del` dieselben Zeichen beinhalten (also vom Inhalt her identisch sind), ist immer das `add` das äußere. Das gilt auch für `subst`: deckt ein `add` denselben Bereich ab wie ein `subst`, ist das `add` außen und das `subst` (samt seinem `del`/`add`) innen, unabhängig von der Reihenfolge in `@custom`.
+
+**`subst` über den Zeilenumbruch:** Ein `subst` mit `continued:true`, dessen Fortsetzung auf der Folgezeile bei `offset:0` steht (z. B. `del` vor, `add` nach dem Umbruch oder umgekehrt), wird **ein** durchgehendes `<subst>` mit dem `<lb/>` zwischen `del` und `add`: `<subst><del>…</del><lb/><add>…</add></subst>`. Dafür gilt bei exakt gleichem Bereich: ein `subst`-Stück umschließt das `del`, und es umschließt das `add`, wenn es kein `del` enthält (nur so steht das Zeilenstück nicht im `add`).
 
 ### `subst` mit child `del`, ohne child `add`, dafür mit Attribut `add-id`
 
@@ -201,13 +205,13 @@ Blöcke können sich überlappen/verschachteln (z. B. ein `del` innerhalb eines 
 - **Fortsetzung erkannt**, wenn die Angabe bis zum Zeilenende reicht (dahinter höchstens Leerzeichen) und die Folgezeile bei `offset:0` eine Angabe mit gleichem Element und gleichen Attributen hat (`id`, `prev`, `next` zählen dabei nicht).
 - **Mit Kindern:** Auch Angaben mit verschachtelten Angaben (Kindern) laufen über die Zeilengrenze, **wenn die Kinder immer sowohl innerhalb des Elements beginnen als auch enden**: Eine verschachtelte Angabe läuft nur mit, wenn auch ihr Elternelement weiterläuft und ihr Fortsetzungsstück im Fortsetzungsstück des Elternelements liegt (oberste Angaben: beide Stücke ohne Elternteil). Beispiel: `bold` ⊃ `mod-underline` ⊃ `undo`, alle mit `continued:true`, ergibt je EIN `<hi>` und EIN `<mod>` mit `<lb/>` darin.
 - **Sonst** (ein Kind läuft über das Zeilenende, sein Elternelement aber nicht; oder die Fortsetzung hat andere Attribute oder liegt in einem anderen Elternbereich): ein eigenes Element pro Zeile.
-- **Ausnahmen**, die nie zu einem Element zusammengefasst werden: `undo` und `del`/`deselection`-Ketten (Meilensteinpaare, siehe dort) sowie `subst`, `gap` und die Sonderformen `metamark-add` und `sic`. (`subst-del` läuft dagegen mit, siehe dort.)
+- **Ausnahmen**, die nie zu einem Element zusammengefasst werden: `undo` und `del`/`deselection`-Ketten (Meilensteinpaare, siehe dort) sowie `gap` und die Sonderformen `metamark-add` und `sic` (`subst` läuft mit, siehe dort). (`subst-del` läuft dagegen mit, siehe dort.)
 
 ### Bekannte Datenlücke (kein Code-Fehler)
 
 Wenn die del/add-Kinder eines `subst` nicht die ganze deklarierte subst-Spanne abdecken, landet der Rest als nackter Text direkt in `<subst>`, was TEI dort verbietet. Muss im Einzelfall manuell nachkorrigiert werden.
 
-**Ausnahme Leerzeichen:** Besteht der Rest direkt im `<subst>` (z. B. zwischen `del` und `add`) nur aus Leerzeichen, wird er automatisch in `<del subtype="implicit">` gesetzt, z. B. `<subst><del>Ei</del><del subtype="implicit"> </del><add>Die</add></subst>`. Anderer Resttext bleibt nackt stehen und ist weiterhin manuell nachzukorrigieren.
+**Ausnahme Leerzeichen:** Besteht der Rest direkt im `<subst>` (z. B. zwischen `del` und `add`) nur aus Leerzeichen, wird er automatisch in `<del evidence="internal">` gesetzt, z. B. `<subst><del>Ei</del><del evidence="internal"> </del><add>Die</add></subst>`. Anderer Resttext bleibt nackt stehen und ist weiterhin manuell nachzukorrigieren.
 
 ## 7a. Textstring-Transformationen
 
@@ -261,6 +265,26 @@ Behelfs-IDs können auch an Zeilen-Blöcken deklariert sein (`add`, `del`, `mod`
 - Gilt für `id` auf Regionen (add-block, add, metamark, paragraph, …) und auf Zeilen-Blöcken (add `id`, subst-del `del-id`).
 - Die Eindeutigkeit der xml:id (und dass sie nicht mit generierten IDs wie `add-0003-0004` kollidiert) liegt in der Verantwortung der Eingabe.
 
+## 8a. Verantwortlichkeiten (`respStmt` im `titleStmt`)
+Für jedes `<Property>` in `Metadata/TranskribusMetadata`, dessen `key` ein bekanntes Personen-Kürzel ist, werden im `titleStmt` (nach `title`) `respStmt`-Elemente gebaut, in der Reihenfolge der Properties und Werte.
+
+Personen-Kürzel:
+- `BO` → `<persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>`
+- `IS` → `<persName key="https://orcid.org/0000-0003-3487-3611">Isabella Schwentner</persName>`
+
+Rollen-Kürzel (MARC Relators) → `<resp ref="http://id.loc.gov/vocabulary/relators/[kürzel]">[Rolle]</resp>`:
+- `trc` → Transkription
+- `mrk` → Markup
+- `pfr` → Korrektur und Nachbearbeitung
+- `led` → Hauptverantwortliche:r
+
+`value` besteht aus kommagetrennten Teilen; jeder Teil hat ein oder zwei (leerzeichengetrennte) Rollen-Kürzel. Pro Teil entsteht ein eigenes `respStmt` (mit wiederholtem `persName`), darin pro Rollen-Kürzel ein `resp`. Beispiel: `<Property key="BO" value="trc, mrk led"/>` →
+```xml
+<respStmt><persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName><resp ref="http://id.loc.gov/vocabulary/relators/trc">Transkription</resp></respStmt>
+<respStmt><persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName><resp ref="http://id.loc.gov/vocabulary/relators/mrk">Markup</resp><resp ref="http://id.loc.gov/vocabulary/relators/led">Hauptverantwortliche:r</resp></respStmt>
+```
+Leere Teile und überzählige Leerzeichen werden ignoriert; ein unbekanntes Rollen-Kürzel wird mit einer WARNUNG übersprungen. Andere Property-Keys (`base-change`, `damage`, …) erzeugen kein `respStmt`.
+
 ## 9. Change-Werte
 
 Vorläufiger Mechanismus:
@@ -269,12 +293,13 @@ Für jeden distinct-value aus den change-Werten (ggf. auch mehrere, leerzeicheng
 ### 2. Element in tei:text
 #### change selbst
 In den jeweiligen Elementen werden die change-Werte (ggf. auch mehrere pro Attribut!) beibehalten, davor aber jeweils ein # eingefügt
+#### Default-change-Wert (`base-change`)
+Hat die PAGE-XML in `Metadata/TranskribusMetadata` ein `<Property key="base-change" value="…"/>`, ist dieser Wert der Default-change-Wert der Seite. Er wird (mit `#`) folgenden Elementen im Text gegeben, wenn sie im Markup selbst keinen change-Wert haben: `mod`, `seg`, `metamark`, `del` und `add` (jeweils nicht als Kind eines `subst`), `subst` (nur wenn auch dessen direktes `add`/`del` keinen Wert hat) sowie `p` und `fw`. Der Wert erscheint auch in der `listChange` im Header, und die change-abhängigen renditions gelten für ihn wie für jeden anderen Wert.
+
 ##### Zusätzlich: change-abhängige renditions
 Enthält ein Element (außer mod, undo, del, delSpan, div, subst, gap, unclear, seg) in change den hier erstgenannten Wert, erhält es im Attribut "rendition" zusätzlich den hier zweitgenannten Wert (immer mit # davor) – außer, in rendition steht schon einer der hier angegebenen Werte (dann passiert nix):
 
 kk - kurrent
-
-pr - latin
 
 ar - latin
 
@@ -284,7 +309,7 @@ fp - antiqua
 
 op - antiqua
 
-Sonderfall `subst`: Das `subst` selbst bekommt keine change-abhängige rendition, nur das darin enthaltene `add`. Hat das `add` selbst ein change, gilt dieses (das change des `subst` fällt für die rendition raus); hat es keins, wird das change des `subst` herangezogen. Das `@change` selbst bleibt an `subst` und `add` unverändert.
+Sonderfall `subst`: Hat ein `subst` direkte Kinder `add` und `del`, trägt **nur das `subst`** ein `@change`; `add` und `del` verlieren ihres. Der Wert: der des `subst`; hat das `subst` keinen, der des `add`; hat auch das keinen, der des `del` (im Zweifel sticht also `subst` vor `add` vor `del`). Das `subst` selbst bekommt keine change-abhängige rendition, nur das `add` darin, abgeleitet aus diesem Wert.
 
 Eine an der Region (`add`, `add-block`, `metamark`, `metamark-deleatur`) angegebene `rendition` bleibt erhalten; die durch `change` ergänzten Werte kommen dahinter (oder entfallen, wenn schon ein Schriftwert in der `rendition` steht). Fehlt bei einem Wert das `#`, wird es ergänzt.
 

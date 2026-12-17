@@ -971,7 +971,7 @@
       <!-- metamark-add: traegt id denselben Wert wie die add-Region, auf die
            add-id zeigt (so in den Daten), ist das KEINE eigene Deklaration -
            sonst gaebe es zwei Elemente mit derselben xml:id -->
-      <xsl:if test="not(@element='metamark-add-synth' and ($regions[@behelfsId=$lnIdVal] or my:attr[@name='cat']/@value='implicit'))">
+      <xsl:if test="not(@element='metamark-add-synth' and ($regions[@behelfsId=$lnIdVal] or my:attr[@name='cat']/@value='implicit' or my:attr[@name='evidence']))">
         <my:d behelfs="{$lnIdVal}">
           <xsl:attribute name="tag">
             <xsl:choose>
@@ -1464,9 +1464,70 @@
        rendition (rechts, mit "#") - ausser in rendition steht schon einer
        der Zielwerte (dann passiert nichts). Gilt nicht fuer <div>/<mod>/<undo>/<del>/<delSpan>/<gap>/<unclear>/<seg>/<subst> (im <subst>
        nur das <add>, siehe unten). -->
+  <!-- Abschnitt 9 respStmt: Personen-Kuerzel (Property/@key) und Rollen-Kuerzel
+       (MARC relators) fuer respStmt im titleStmt -->
+  <xsl:variable name="respPersonsRTF">
+    <my:p key="BO" ref="https://orcid.org/0000-0001-8609-2433" name="Bernhard Oberreither"/>
+    <my:p key="IS" ref="https://orcid.org/0000-0003-3487-3611" name="Isabella Schwentner"/>
+  </xsl:variable>
+  <xsl:variable name="respPersons" select="exsl:node-set($respPersonsRTF)/my:p"/>
+  <xsl:variable name="respRolesRTF">
+    <my:r code="trc" label="Transkription"/>
+    <my:r code="mrk" label="Markup"/>
+    <my:r code="pfr" label="Korrektur und Nachbearbeitung"/>
+    <my:r code="led" label="Hauptverantwortliche:r"/>
+  </xsl:variable>
+  <xsl:variable name="respRoles" select="exsl:node-set($respRolesRTF)/my:r"/>
+
+  <!-- pro kommagetrenntem Wert ein respStmt (persName wiederholt),
+       darin pro Rollen-Kuerzel (1 oder 2, leerzeichengetrennt) ein resp -->
+  <xsl:template name="resp-groups">
+    <xsl:param name="pers"/>
+    <xsl:param name="rest"/>
+    <xsl:if test="contains($rest, ',')">
+      <xsl:variable name="grp" select="normalize-space(substring-before($rest, ','))"/>
+      <xsl:if test="$grp != ''">
+        <xsl:variable name="codesRTF">
+          <xsl:call-template name="resp-codes"><xsl:with-param name="rest" select="concat($grp, ' ')"/><xsl:with-param name="pers" select="$pers"/></xsl:call-template>
+        </xsl:variable>
+        <xsl:if test="exsl:node-set($codesRTF)/*">
+          <respStmt>
+            <persName key="{$pers/@ref}"><xsl:value-of select="$pers/@name"/></persName>
+            <xsl:copy-of select="exsl:node-set($codesRTF)/*"/>
+          </respStmt>
+        </xsl:if>
+      </xsl:if>
+      <xsl:call-template name="resp-groups">
+        <xsl:with-param name="pers" select="$pers"/>
+        <xsl:with-param name="rest" select="substring-after($rest, ',')"/>
+      </xsl:call-template>
+    </xsl:if>
+  </xsl:template>
+
+  <xsl:template name="resp-codes">
+    <xsl:param name="rest"/>
+    <xsl:param name="pers"/>
+    <xsl:if test="contains($rest, ' ')">
+      <xsl:variable name="code" select="substring-before($rest, ' ')"/>
+      <xsl:if test="$code != ''">
+        <xsl:choose>
+          <xsl:when test="$respRoles[@code = $code]">
+            <resp ref="http://id.loc.gov/vocabulary/relators/{$code}"><xsl:value-of select="$respRoles[@code = $code]/@label"/></resp>
+          </xsl:when>
+          <xsl:otherwise>
+            <xsl:message>WARNUNG: unbekanntes Rollen-Kuerzel "<xsl:value-of select="$code"/>" bei Property <xsl:value-of select="$pers/@key"/> (ignoriert)</xsl:message>
+          </xsl:otherwise>
+        </xsl:choose>
+      </xsl:if>
+      <xsl:call-template name="resp-codes">
+        <xsl:with-param name="rest" select="substring-after($rest, ' ')"/>
+        <xsl:with-param name="pers" select="$pers"/>
+      </xsl:call-template>
+    </xsl:if>
+  </xsl:template>
+
   <xsl:variable name="changeScriptMapRTF">
     <my:m code="kk" val="kurrent"/>
-    <my:m code="pr" val="latin"/>
     <my:m code="ar" val="latin"/>
     <my:m code="np" val="black-letter"/>
     <my:m code="fp" val="antiqua"/>
@@ -1509,8 +1570,46 @@
 
   <!-- kopiert das aktuelle Element und setzt die change-abhaengige rendition
        (aus dem uebergebenen change-String); das @change selbst bleibt wie es ist -->
+  <!-- subst mit direkten Kindern add UND del (Abschnitt 9): nur das <subst>
+       traegt @change. Wert: der des subst; hat es keinen, der des (ersten) add;
+       sonst der des (ersten) del. add und del verlieren ihr @change; das add
+       bekommt die change-abhaengige rendition aus diesem Wert. -->
+  <xsl:template name="subst-eff-change">
+    <xsl:choose>
+      <xsl:when test="normalize-space(@change) != ''"><xsl:value-of select="@change"/></xsl:when>
+      <xsl:when test="normalize-space(*[local-name()='add'][@change][1]/@change) != ''"><xsl:value-of select="*[local-name()='add'][@change][1]/@change"/></xsl:when>
+      <xsl:otherwise><xsl:value-of select="*[local-name()='del'][@change][1]/@change"/></xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
+  <xsl:template match="*[local-name()='subst' and *[local-name()='add'] and *[local-name()='del']]" mode="tp-post" priority="2">
+    <xsl:variable name="effChange"><xsl:call-template name="subst-eff-change"/></xsl:variable>
+    <xsl:copy>
+      <xsl:apply-templates select="@*[local-name()!='change']" mode="tp-post"/>
+      <xsl:if test="normalize-space($effChange) != ''"><xsl:attribute name="change"><xsl:value-of select="$effChange"/></xsl:attribute></xsl:if>
+      <xsl:apply-templates select="node()" mode="tp-post"/>
+    </xsl:copy>
+  </xsl:template>
+  <xsl:template match="*[(local-name()='add' or local-name()='del') and parent::*[local-name()='subst' and *[local-name()='add'] and *[local-name()='del']]]" mode="tp-post" priority="2">
+    <xsl:variable name="effChange"><xsl:for-each select=".."><xsl:call-template name="subst-eff-change"/></xsl:for-each></xsl:variable>
+    <xsl:choose>
+      <xsl:when test="local-name()='add'">
+        <xsl:call-template name="copy-with-change-rendition">
+          <xsl:with-param name="change" select="string($effChange)"/>
+          <xsl:with-param name="dropChange" select="true()"/>
+        </xsl:call-template>
+      </xsl:when>
+      <xsl:otherwise>
+        <xsl:copy>
+          <xsl:apply-templates select="@*[local-name()!='change']" mode="tp-post"/>
+          <xsl:apply-templates select="node()" mode="tp-post"/>
+        </xsl:copy>
+      </xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
+
   <xsl:template name="copy-with-change-rendition">
     <xsl:param name="change"/>
+    <xsl:param name="dropChange" select="false()"/>
     <xsl:variable name="mergedRend">
       <xsl:call-template name="change-rendition-merge">
         <xsl:with-param name="rendition" select="string(@rendition)"/>
@@ -1523,6 +1622,7 @@
           <xsl:when test="local-name()='rendition'">
             <xsl:attribute name="rendition"><xsl:value-of select="normalize-space($mergedRend)"/></xsl:attribute>
           </xsl:when>
+          <xsl:when test="local-name()='change' and $dropChange"/>
           <xsl:otherwise><xsl:copy/></xsl:otherwise>
         </xsl:choose>
       </xsl:for-each>
@@ -1642,7 +1742,15 @@
        Alle einzelnen change-Werte des Dokuments (Regionen: structure{change:..};
        Zeilen: Wert auf irgendeinem Block), jeder Wert genau einmal, fuer die
        change-Eintraege im teiHeader. -->
+  <!-- Abschnitt 9: Default-change-Wert der Seite aus
+       Metadata/TranskribusMetadata/Property[@key='base-change']/@value -->
+  <xsl:variable name="baseChange" select="normalize-space(/*[local-name()='PcGts']/*[local-name()='Metadata']/*[local-name()='TranskribusMetadata']/*[local-name()='Property'][@key='base-change'][1]/@value)"/>
+  <xsl:variable name="baseChangeHashed"><xsl:if test="$baseChange != ''"><xsl:call-template name="change-hashed"><xsl:with-param name="s" select="$baseChange"/></xsl:call-template></xsl:if></xsl:variable>
+
   <xsl:variable name="changeTokensRTF">
+    <xsl:if test="$baseChange != ''">
+      <xsl:call-template name="change-token-list"><xsl:with-param name="s" select="$baseChange"/></xsl:call-template>
+    </xsl:if>
     <xsl:for-each select="$regions[@change != '']">
       <xsl:call-template name="change-token-list"><xsl:with-param name="s" select="string(@change)"/></xsl:call-template>
     </xsl:for-each>
@@ -1715,10 +1823,38 @@
            bauen, dann im Nachlauf (Modus tp-post) fertigstellen -->
       <xsl:when test="true()">
         <xsl:variable name="teiRTF"><xsl:call-template name="build-tei"/></xsl:variable>
-        <xsl:apply-templates select="exsl:node-set($teiRTF)/*" mode="tp-post"/>
+        <xsl:choose>
+          <!-- base-change: erst den Default-change-Wert setzen (Modus base-change),
+               dann den Nachlauf -->
+          <xsl:when test="$baseChange != ''">
+            <xsl:variable name="teiBaseRTF"><xsl:apply-templates select="exsl:node-set($teiRTF)/*" mode="base-change"/></xsl:variable>
+            <xsl:apply-templates select="exsl:node-set($teiBaseRTF)/*" mode="tp-post"/>
+          </xsl:when>
+          <xsl:otherwise>
+            <xsl:apply-templates select="exsl:node-set($teiRTF)/*" mode="tp-post"/>
+          </xsl:otherwise>
+        </xsl:choose>
       </xsl:when>
       <xsl:otherwise><xsl:call-template name="build-tei"/></xsl:otherwise>
     </xsl:choose>
+  </xsl:template>
+
+  <!-- Abschnitt 9 base-change: mod, seg, metamark, p, fw, subst sowie del und
+       add (nicht als Kind eines subst) im text, die kein eigenes change haben,
+       bekommen den Default-Wert. Ein subst nur, wenn auch sein direktes add/del
+       keinen Wert hat (sonst gilt dessen Wert, siehe Sonderfall subst). -->
+  <xsl:template match="*|@*|text()|comment()|processing-instruction()" mode="base-change">
+    <xsl:copy><xsl:apply-templates select="@*|node()" mode="base-change"/></xsl:copy>
+  </xsl:template>
+  <xsl:template match="*[ancestor::*[local-name()='text'] and not(@change) and (
+                         local-name()='mod' or local-name()='seg' or local-name()='metamark' or local-name()='p' or local-name()='fw'
+                         or ((local-name()='del' or local-name()='add') and not(parent::*[local-name()='subst']))
+                         or (local-name()='subst' and not(*[(local-name()='add' or local-name()='del') and @change])))]" mode="base-change">
+    <xsl:copy>
+      <xsl:apply-templates select="@*" mode="base-change"/>
+      <xsl:attribute name="change"><xsl:value-of select="$baseChangeHashed"/></xsl:attribute>
+      <xsl:apply-templates select="node()" mode="base-change"/>
+    </xsl:copy>
   </xsl:template>
 
   <xsl:template name="build-tei">
@@ -1727,6 +1863,12 @@
         <fileDesc>
           <titleStmt>
             <title>Diplomatische Transkription: <xsl:value-of select="$page/@imageFilename"/></title>
+            <xsl:for-each select="*[local-name()='Metadata']/*[local-name()='TranskribusMetadata']/*[local-name()='Property'][@key = $respPersons/@key]">
+              <xsl:call-template name="resp-groups">
+                <xsl:with-param name="pers" select="$respPersons[@key = current()/@key]"/>
+                <xsl:with-param name="rest" select="concat(@value, ',')"/>
+              </xsl:call-template>
+            </xsl:for-each>
           </titleStmt>
           <publicationStmt>
             <p>Automatisch erzeugt aus PAGE-XML (eScriptorium-/Transkribus-Export) per XSLT.</p>
@@ -3136,7 +3278,7 @@
     <xsl:variable name="mlText" select="$mlLine/*[local-name()='TextEquiv'][1]/*[local-name()='Unicode']"/>
     <xsl:if test="$mlX/@continued='true' and $index &lt; count($lines)
                   and normalize-space(substring($mlText, number($mlX/@end) + 1)) = ''
-                  and not($mlX/@element='undo' or $mlX/@element='subst' or $mlX/@element='metamark-add-synth' or $mlX/@element='choice-sic-synth' or $mlX/@element='gap')
+                  and not($mlX/@element='undo' or $mlX/@element='metamark-add-synth' or $mlX/@element='choice-sic-synth' or $mlX/@element='choice-abbr-synth' or $mlX/@element='gap')
                   and not($mlX/@element='del' and $deselMarkers[@line=$mlLine/@id and number(@offset)=number($mlX/@offset)])
                   and not($mlX/@element='add' and $consumedLineAdds[@line=$mlLine/@id and number(@offset)=number($mlX/@offset)])
                   and not($mlX/@element='metamark' and $mlX/my:attr[@name='function']/@value='insertion' and $mlX/my:attr[@name='target'])">
@@ -3345,6 +3487,7 @@
           <xsl:with-param name="spanEnd" select="number($mlLastKid/@offset)"/>
           <xsl:with-param name="text" select="$mlText"/>
           <xsl:with-param name="lineId" select="$mlLine/@id"/>
+          <xsl:with-param name="wrapSpaces" select="$mlP/@element='subst'"/>
         </xsl:call-template>
         <xsl:call-template name="ml-render-open">
           <xsl:with-param name="lines" select="$lines"/>
@@ -3390,6 +3533,7 @@
           </xsl:with-param>
           <xsl:with-param name="text" select="$mlText"/>
           <xsl:with-param name="lineId" select="$mlLine/@id"/>
+          <xsl:with-param name="wrapSpaces" select="$mlP/@element='subst'"/>
         </xsl:call-template>
         <xsl:if test="$mlPOpen = 'yes'">
           <xsl:variable name="mlContIdx"><xsl:call-template name="ml-cont"><xsl:with-param name="lines" select="$lines"/><xsl:with-param name="index" select="$index"/><xsl:with-param name="rangeIdx" select="$rangeIdx"/></xsl:call-template></xsl:variable>
@@ -3424,7 +3568,7 @@
     </xsl:variable>
     <xsl:variable name="blocks" select="exsl:node-set($blocksRTF)/my:block"/>
     <xsl:variable name="text" select="$line/*[local-name()='TextEquiv'][1]/*[local-name()='Unicode']"/>
-    <xsl:for-each select="$blocks[not(@name='head-run-in' and not(contains(@content,'offset'))) and (@name='head-run-in' or @name='dateline' or @name='seg-relocation' or @name='hi' or @name='retrace' or @name='spacing' or @name='hi-spacing' or @name='bold' or @name='hi-bold' or @name='underline' or @name='hi-underline' or @name='hi-latin' or @name='mod-underline' or @name='del' or @name='deselection' or @name='mod' or @name='seg-transposition' or @name='seg' or @name='gap' or @name='gap-cut' or @name='gap-ill' or @name='add' or @name='metamark' or @name='metamark-add' or @name='unclear' or @name='subst' or @name='subst-del' or @name='sic' or @name='undo')]">
+    <xsl:for-each select="$blocks[not(@name='head-run-in' and not(contains(@content,'offset'))) and (@name='head-run-in' or @name='dateline' or @name='seg-relocation' or @name='hi' or @name='retrace' or @name='spacing' or @name='hi-spacing' or @name='bold' or @name='hi-bold' or @name='underline' or @name='hi-underline' or @name='hi-latin' or @name='mod-underline' or @name='del' or @name='deselection' or @name='mod' or @name='seg-transposition' or @name='seg' or @name='gap' or @name='gap-cut' or @name='gap-ill' or @name='add' or @name='metamark' or @name='metamark-add' or @name='unclear' or @name='subst' or @name='subst-del' or @name='sic' or @name='abbr-und' or @name='undo')]">
       <xsl:variable name="name" select="@name"/>
       <xsl:variable name="content" select="@content"/>
       <xsl:variable name="offset"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'offset'"/></xsl:call-template></xsl:variable>
@@ -3446,6 +3590,7 @@
           <xsl:when test="$name='subst'">subst</xsl:when>
           <xsl:when test="$name='subst-del'">subst-del-synth</xsl:when>
           <xsl:when test="$name='sic'">choice-sic-synth</xsl:when>
+          <xsl:when test="$name='abbr-und'">choice-abbr-synth</xsl:when>
           <xsl:when test="$name='undo'">undo</xsl:when>
         </xsl:choose>
       </xsl:variable>
@@ -3492,15 +3637,20 @@
               <xsl:when test="$catV != ''"><my:attr name="type" value="{$catV}"/></xsl:when>
               <xsl:when test="$typeV != ''"><my:attr name="type" value="{$typeV}"/></xsl:when>
             </xsl:choose>
-            <!-- subcat wird 1:1 zu @subtype (z.B. subcat:implicit = nicht in der Vorlage markiert, erschlossen) -->
+            <!-- subcat wird 1:1 zu @subtype, ausser "implicit" (wird ignoriert; das
+                 Erschlossene steht jetzt in evidence -> @evidence) -->
             <xsl:variable name="delSubcat"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'subcat'"/></xsl:call-template></xsl:variable>
-            <xsl:if test="$delSubcat != ''"><my:attr name="subtype" value="{$delSubcat}"/></xsl:if>
+            <xsl:if test="$delSubcat != '' and $delSubcat != 'implicit'"><my:attr name="subtype" value="{$delSubcat}"/></xsl:if>
+            <xsl:variable name="delEvidence"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'evidence'"/></xsl:call-template></xsl:variable>
+            <xsl:if test="$delEvidence != ''"><my:attr name="evidence" value="{$delEvidence}"/></xsl:if>
           </xsl:when>
           <xsl:when test="$name='deselection'">
             <my:attr name="type" value="deselection"/>
-            <!-- subcat wird 1:1 zu @subtype (wie bei del) -->
+            <!-- subcat wird 1:1 zu @subtype (wie bei del, ausser "implicit") -->
             <xsl:variable name="desSubcat"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'subcat'"/></xsl:call-template></xsl:variable>
-            <xsl:if test="$desSubcat != ''"><my:attr name="subtype" value="{$desSubcat}"/></xsl:if>
+            <xsl:if test="$desSubcat != '' and $desSubcat != 'implicit'"><my:attr name="subtype" value="{$desSubcat}"/></xsl:if>
+            <xsl:variable name="desEvidence"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'evidence'"/></xsl:call-template></xsl:variable>
+            <xsl:if test="$desEvidence != ''"><my:attr name="evidence" value="{$desEvidence}"/></xsl:if>
           </xsl:when>
           <xsl:when test="$name='seg'">
             <!-- cat wird zu @type (frueher "type" - bleibt als Rueckfall lesbar); rendition uebernehmen -->
@@ -3590,6 +3740,8 @@
             <xsl:variable name="mabCat"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'cat'"/></xsl:call-template></xsl:variable>
             <my:attr name="add-id" value="{$addId}"/>
             <xsl:if test="$mabCat != ''"><my:attr name="cat" value="{$mabCat}"/></xsl:if>
+            <xsl:variable name="mabEvidence"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'evidence'"/></xsl:call-template></xsl:variable>
+            <xsl:if test="$mabEvidence != ''"><my:attr name="evidence" value="{$mabEvidence}"/></xsl:if>
           </xsl:when>
           <xsl:when test="$name='subst-del'">
             <xsl:variable name="addId"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'add-id'"/></xsl:call-template></xsl:variable>
@@ -3621,6 +3773,8 @@
             <xsl:if test="$undoRendition != ''"><my:attr name="rendition" value="{$undoRendition}"/></xsl:if>
             <xsl:if test="$target != ''"><my:attr name="target" value="{$target}"/></xsl:if>
             <xsl:if test="$undoCorresp != ''"><my:attr name="corresp" value="{$undoCorresp}"/></xsl:if>
+            <xsl:variable name="undoEvidence"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'evidence'"/></xsl:call-template></xsl:variable>
+            <xsl:if test="$undoEvidence != ''"><my:attr name="evidence" value="{$undoEvidence}"/></xsl:if>
           </xsl:when>
           <xsl:when test="$name='unclear'">
             <xsl:variable name="reason"><xsl:call-template name="token-value"><xsl:with-param name="tokens" select="$content"/><xsl:with-param name="key" select="'reason'"/></xsl:call-template></xsl:variable>
@@ -3816,6 +3970,14 @@
         <xsl:variable name="qualifies">
           <xsl:choose>
             <xsl:when test="$candSize &gt; $mySize">true</xsl:when>
+            <!-- subst und add/del mit exakt gleichem Bereich: ein subst, das KEIN del
+                 enthaelt (z.B. das Stueck eines ueber den Zeilenumbruch laufenden
+                 subst, auf dieser Zeile nur add), umschliesst das add; ein del
+                 umschliesst es immer. Enthaelt das subst ein del, gilt weiter "add aussen". -->
+            <xsl:when test="@element='subst' and $me/@element='del'">true</xsl:when>
+            <xsl:when test="$me/@element='subst' and @element='del'">false</xsl:when>
+            <xsl:when test="@element='subst' and $me/@element='add' and not($ranges[@element='del' and number(@offset) &gt;= number(current()/@offset) and number(@end) &lt;= number(current()/@end)])">true</xsl:when>
+            <xsl:when test="$me/@element='subst' and @element='add' and not($ranges[@element='del' and number(@offset) &gt;= number($me/@offset) and number(@end) &lt;= number($me/@end)])">false</xsl:when>
             <xsl:when test="@element='add' and $me/@element != 'add' and $me/@element != 'del'">true</xsl:when>
             <xsl:when test="$me/@element='add' and @element != 'add' and @element != 'del'">false</xsl:when>
             <!-- gap-ill (Abschnitt 7): faellt eine gap-erzeugende Angabe
@@ -3834,14 +3996,43 @@
         <xsl:if test="$qualifies='true'">
           <xsl:variable name="priority">
             <xsl:choose>
+              <xsl:when test="@element='subst' and $candSize = $mySize and ($me/@element='del' or $me/@element='add')">0</xsl:when>
               <xsl:when test="@element='add' and $candSize = $mySize and $me/@element != 'add' and $me/@element != 'del'">0</xsl:when>
               <xsl:when test="(@element='del' or @element='subst-del-synth') and $candSize = $mySize and $me/@element='gap'">0</xsl:when>
               <xsl:when test="@element='undo' and $candSize = $mySize and $me/@element='metamark-add-synth'">0</xsl:when>
               <xsl:otherwise>1</xsl:otherwise>
             </xsl:choose>
           </xsl:variable>
-          <my:pidx val="{@idx}" size="{$candSize}" priority="{$priority}"/>
+          <xsl:variable name="candR" select="."/>
+          <my:pidx val="{@idx}" el="{@element}" size="{$candSize}" priority="{$priority}" nodel="{boolean(@element='subst' and not($ranges[@element='del' and number(@offset) &gt;= number($candR/@offset) and number(@end) &lt;= number($candR/@end)]))}"/>
         </xsl:if>
+      </xsl:for-each>
+    </xsl:variable>
+    <!-- Bei gleich grossen Kandidaten (gleicher Bereich) gewinnt der INNERSTE:
+         depth = wie viele der anderen gleich grossen Kandidaten nach denselben
+         Regeln wie oben (add aussen, del/subst-del um gap, undo um metamark-add,
+         sonst zuerst deklariert aussen) ausserhalb von ihm liegen. -->
+    <xsl:variable name="candsNS" select="exsl:node-set($candidatesRTF)/my:pidx"/>
+    <xsl:variable name="rankedRTF">
+      <xsl:for-each select="$candsNS">
+        <xsl:variable name="cEl" select="string(@el)"/>
+        <xsl:variable name="cVal" select="number(@val)"/>
+        <xsl:variable name="cSize" select="number(@size)"/>
+        <xsl:variable name="cNoDel" select="string(@nodel)"/>
+        <my:pidx val="{@val}" size="{@size}" priority="{@priority}">
+          <xsl:attribute name="depth">
+            <xsl:value-of select="count($candsNS[number(@size)=$cSize and number(@val) != $cVal][
+                (@el='subst' and $cEl='add' and @nodel='true')
+                or (@el='add' and $cEl!='add' and $cEl!='del' and not($cEl='subst' and $cNoDel='true'))
+                or ((@el='del' or @el='subst-del-synth') and $cEl='gap')
+                or (@el='undo' and $cEl='metamark-add-synth')
+                or (not(($cEl='add' and @el!='add' and @el!='del' and not(@el='subst' and @nodel='true'))
+                        or ($cEl='subst' and @el='add' and $cNoDel='true')
+                        or (($cEl='del' or $cEl='subst-del-synth') and @el='gap')
+                        or ($cEl='undo' and @el='metamark-add-synth'))
+                    and number(@val) &lt; $cVal)])"/>
+          </xsl:attribute>
+        </my:pidx>
       </xsl:for-each>
     </xsl:variable>
     <!-- winnerRTF liefert hoechstens EIN my:winner-Element; wichtig: der
@@ -3852,9 +4043,10 @@
          "xsl:when test=RTF-Variable" wuerde deshalb nie den 0-Fallback
          erreichen. -->
     <xsl:variable name="winnerRTF">
-      <xsl:for-each select="exsl:node-set($candidatesRTF)/my:pidx">
+      <xsl:for-each select="exsl:node-set($rankedRTF)/my:pidx">
         <xsl:sort select="number(@size)" data-type="number" order="ascending"/>
         <xsl:sort select="number(@priority)" data-type="number" order="ascending"/>
+        <xsl:sort select="number(@depth)" data-type="number" order="descending"/>
         <!-- gleich grosse Kandidaten mit gleicher Prioritaet (Bloecke mit 
           exakt gleichem Bereich): der zuletzt deklarierte ist der INNERSTE 
           und damit das unmittelbare Elternelement -->
@@ -3901,7 +4093,7 @@
 
   <!-- Text direkt in einem Elternelement. wrapSpaces (nur fuer <subst>,
        Abschnitt 7 "Bekannte Datenluecke"): besteht der Text nur aus
-       Leerzeichen, wird er als <del subtype="implicit"> ausgegeben, damit
+       Leerzeichen, wird er als <del evidence="internal"> ausgegeben, damit
        kein nackter Text in <subst> steht. suppressGap: kein #-Zusammenfassen. -->
   <xsl:template name="seq-text">
     <xsl:param name="txt"/>
@@ -3909,7 +4101,7 @@
     <xsl:param name="suppressGap" select="false()"/>
     <xsl:choose>
       <xsl:when test="$wrapSpaces and $txt != '' and normalize-space($txt) = ''">
-        <del subtype="implicit"><xsl:value-of select="$txt"/></del>
+        <del evidence="internal"><xsl:value-of select="$txt"/></del>
       </xsl:when>
       <xsl:when test="$suppressGap"><xsl:value-of select="$txt"/></xsl:when>
       <xsl:otherwise><xsl:call-template name="text-with-gaps"><xsl:with-param name="txt" select="$txt"/></xsl:call-template></xsl:otherwise>
@@ -4069,8 +4261,8 @@
             <xsl:if test="$regions[@id=$behelfsMap[@behelfs=current()/@val][1]/@region]/@type='add-block'"><my:b val="{@val}"/></xsl:if>
           </xsl:for-each>
         </xsl:variable>
-        <!-- cat:implicit: keine <metamark> (das add folgt trotzdem) -->
-        <xsl:if test="not($range/my:attr[@name='cat']/@value='implicit')">
+        <!-- cat:implicit oder evidence: keine <metamark> (das add folgt trotzdem) -->
+        <xsl:if test="not($range/my:attr[@name='cat']/@value='implicit' or $range/my:attr[@name='evidence'])">
         <metamark function="addition">
           <!-- id (Behelfs-ID-Deklaration, z.B. als Ziel eines undo) wird zur xml:id -->
           <xsl:if test="$range/my:attr[@name='id']">
@@ -4089,11 +4281,27 @@
           </xsl:if>
         </metamark>
         </xsl:if>
-        <xsl:for-each select="exsl:node-set($addIdsRTF)/my:tok">
-          <xsl:call-template name="render-imported-add">
-            <xsl:with-param name="behelfsId" select="@val"/>
-            <xsl:with-param name="lineId" select="$lineId"/>
-          </xsl:call-template>
+        <!-- evidence der metamark-add steht am eingesogenen <add> (an <metamark>
+             erlaubt TEI kein @evidence) -->
+        <xsl:variable name="mabImportsRTF">
+          <xsl:for-each select="exsl:node-set($addIdsRTF)/my:tok">
+            <xsl:call-template name="render-imported-add">
+              <xsl:with-param name="behelfsId" select="@val"/>
+              <xsl:with-param name="lineId" select="$lineId"/>
+            </xsl:call-template>
+          </xsl:for-each>
+        </xsl:variable>
+        <xsl:for-each select="exsl:node-set($mabImportsRTF)/node()">
+          <xsl:choose>
+            <xsl:when test="self::*[local-name()='add'] and $range/my:attr[@name='evidence']">
+              <xsl:copy>
+                <xsl:copy-of select="@*"/>
+                <xsl:attribute name="evidence"><xsl:value-of select="$range/my:attr[@name='evidence']/@value"/></xsl:attribute>
+                <xsl:copy-of select="node()"/>
+              </xsl:copy>
+            </xsl:when>
+            <xsl:otherwise><xsl:copy-of select="."/></xsl:otherwise>
+          </xsl:choose>
         </xsl:for-each>
       </xsl:when>
 
@@ -4184,6 +4392,33 @@
         </choice>
       </xsl:when>
 
+      <!-- abbr-und (Abschnitt 7): Kuerzel fuer "und" -> <choice><abbr type="brevigraph">[Text]</abbr><corr>und</corr></choice> -->
+      <xsl:when test="$range/@element='choice-abbr-synth'">
+        <choice resp="#edHdR">
+          <abbr type="brevigraph">
+            <xsl:choose>
+              <xsl:when test="$hasChildren">
+                <xsl:call-template name="render-span-children">
+                  <xsl:with-param name="ranges" select="$ranges"/>
+                  <xsl:with-param name="rangeParents" select="$rangeParents"/>
+                  <xsl:with-param name="parentIdx" select="$range/@idx"/>
+                  <xsl:with-param name="spanStart" select="number($range/@offset)"/>
+                  <xsl:with-param name="spanEnd" select="number($range/@end)"/>
+                  <xsl:with-param name="text" select="$text"/>
+                  <xsl:with-param name="lineId" select="$lineId"/>
+                </xsl:call-template>
+              </xsl:when>
+              <xsl:otherwise>
+                <xsl:call-template name="text-with-gaps">
+                  <xsl:with-param name="txt" select="substring($text, number($range/@offset) + 1, number($range/@end) - number($range/@offset))"/>
+                </xsl:call-template>
+              </xsl:otherwise>
+            </xsl:choose>
+          </abbr>
+          <corr>und</corr>
+        </choice>
+      </xsl:when>
+
       <!-- undo (Abschnitt 7): kein umschliessendes Element - stattdessen ein
            leeres Meilenstein-Paar <undo spanTo="#X"/> ... <anchor xml:id="X"/>
            VOR und NACH dem unveraendert weitergerenderten Inhalt. Stuecke mit
@@ -4197,6 +4432,7 @@
         <xsl:variable name="anchorId" select="concat('anchor-', $pageNumPadded, '-', $seqPadded)"/>
         <xsl:if test="$uqRole='single' or $uqRole='start'">
         <undo spanTo="{concat('#',$anchorId)}">
+          <xsl:if test="$range/my:attr[@name='evidence']"><xsl:attribute name="evidence"><xsl:value-of select="$range/my:attr[@name='evidence']/@value"/></xsl:attribute></xsl:if>
           <xsl:call-template name="range-change-attr"><xsl:with-param name="range" select="$range"/></xsl:call-template>
           <xsl:if test="$range/my:attr[@name='corresp']">
             <xsl:attribute name="corresp">
@@ -4269,6 +4505,7 @@
             </xsl:if>
             <xsl:if test="$range/my:attr[@name='type']"><xsl:attribute name="type"><xsl:value-of select="$range/my:attr[@name='type']/@value"/></xsl:attribute></xsl:if>
             <xsl:if test="$range/my:attr[@name='subtype']"><xsl:attribute name="subtype"><xsl:value-of select="$range/my:attr[@name='subtype']/@value"/></xsl:attribute></xsl:if>
+            <xsl:if test="$range/my:attr[@name='evidence']"><xsl:attribute name="evidence"><xsl:value-of select="$range/my:attr[@name='evidence']/@value"/></xsl:attribute></xsl:if>
             <!-- change: nur der Wert des ersten Kettenglieds (dieses Range), die
                  uebrigen Glieder rendern kein eigenes Element und entfallen -->
             <xsl:if test="$range/my:attr[@name='change']"><xsl:attribute name="change"><xsl:value-of select="$range/my:attr[@name='change']/@value"/></xsl:attribute></xsl:if>

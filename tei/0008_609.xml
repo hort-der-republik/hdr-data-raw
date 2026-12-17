@@ -13,7 +13,7 @@
             <p>
               Quelle: 0008_609.jpg.
               Erstellt: 2026-10-02T15:12:26.264+02:00,
-              zuletzt geaendert: 2026-11-20T13:34:43.662+01:00.
+              zuletzt geaendert: 2026-12-01T11:40:21.445+01:00.
             </p>
          </sourceDesc>
       </fileDesc>
@@ -21,6 +21,7 @@
          <creation>
             <listChange>
                <change xml:id="fp-pencil-1">[tbd]</change>
+               <change xml:id="kk-ink-02">[tbd]</change>
                <change xml:id="kk-ink-1">[tbd]</change>
                <change xml:id="kk-ink-2">[tbd]</change>
             </listChange>
@@ -466,77 +467,77 @@
    <text>
       <body>
          <div facs="#surface_0008_609.jpg">
-            <fw facs="#zone_r">
+            <fw facs="#zone_r" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_r_tl_1"/>1
             </fw>
-            <fw facs="#zone_r_1">
+            <fw facs="#zone_r_1" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_r_1_tl_1"/>301
             </fw>
-            <metamark xml:id="metamark-0609-0001" facs="#zone_r_17">
+            <metamark xml:id="metamark-0609-0001" facs="#zone_r_17" change="#kk-ink-02" rendition="#kurrent">
             </metamark>
-            <metamark xml:id="metamark-0609-0002" facs="#zone_r_20" function="paragraph" target="#metamark-0609-0013">
+            <metamark xml:id="metamark-0609-0002" facs="#zone_r_20" function="paragraph" target="#metamark-0609-0013" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_l_9"/><g ref="#intervention"/>
             </metamark>
-            <metamark xml:id="metamark-0609-0003" facs="#zone_r_23">
+            <metamark xml:id="metamark-0609-0003" facs="#zone_r_23" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_l_17"/>t
             </metamark>
-            <metamark xml:id="metamark-0609-0004" facs="#zone_r_29" function="deletion" target="#del-0609-0002">
+            <metamark xml:id="metamark-0609-0004" facs="#zone_r_29" function="deletion" target="#del-0609-0002" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_l_18"/><g ref="#intervention"/> <g ref="#deleatur"/>
             </metamark>
-            <metamark xml:id="metamark-0609-0005" facs="#zone_r_31" function="deletion">
+            <metamark xml:id="metamark-0609-0005" facs="#zone_r_31" function="deletion" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_l_19"/>m d
             </metamark>
-            <metamark xml:id="metamark-0609-0006" facs="#zone_r_33" function="deletion">
+            <metamark xml:id="metamark-0609-0006" facs="#zone_r_33" function="deletion" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_r_33_tl_1"/>4d
             </metamark>
-            <metamark xml:id="metamark-0609-0007" facs="#zone_r_40">
+            <metamark xml:id="metamark-0609-0007" facs="#zone_r_40" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_l_23"/>+
             </metamark>
-            <metamark xml:id="metamark-0609-0008" facs="#zone_r_41">
+            <metamark xml:id="metamark-0609-0008" facs="#zone_r_41" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_l_24"/>.
             </metamark>
-            <metamark xml:id="metamark-0609-0009" facs="#zone_r_36" function="insertion" target="0003_406.xml#add-0003-0004">
+            <metamark xml:id="metamark-0609-0009" facs="#zone_r_36" function="insertion" target="0003_406.xml#add-0003-0004" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_l_21"/><g ref="#intervention"/> <hi rendition="#underline">33</hi>
             </metamark>
-            <metamark xml:id="metamark-0609-0010" facs="#zone_r_15" function="deletion">
+            <metamark xml:id="metamark-0609-0010" facs="#zone_r_15" function="deletion" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_l_5"/><g ref="#intervention"/> <g ref="#deleatur"/>
             </metamark>
-            <metamark xml:id="metamark-0609-0011" facs="#zone_r_9" function="deletion" target="#del-0609-0003">
+            <metamark xml:id="metamark-0609-0011" facs="#zone_r_9" function="deletion" target="#del-0609-0003" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_l_1"/><g ref="#intervention"/> <g ref="#deleatur"/>
             </metamark>
-            <metamark xml:id="metamark-0609-0012" facs="#zone_r_7" function="deletion" target="#del-0609-0001">
+            <metamark xml:id="metamark-0609-0012" facs="#zone_r_7" function="deletion" target="#del-0609-0001" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_l_2"/><g ref="#intervention"/> <g ref="#deleatur"/>
             </metamark>
-            <p facs="#zone_r_2">
+            <p facs="#zone_r_2" change="#kk-ink-02" rendition="#kurrent">
                <lb facs="#zone_r_2_tl_1"/>Luftgeschäfts viertausend Polizisten bereitet haben, die
                <lb facs="#zone_r_2_tl_2"/>ihre Tatkraft mangels anderer Enthusiasten an vierzig
                <lb facs="#zone_r_2_tl_3"/>journalistischen Freunden der Polizeidirektion schad<pc force="weak">-</pc>
-               <lb facs="#zone_r_2_tl_4" break="no"/>los halten m<subst change="#fp-pencil-1"><del>ü</del><add facs="#zone_r_3" change="#fp-pencil-1" xml:id="add-0609-0017" rendition="#antiqua"><lb facs="#zone_r_3_tl_1"/>tu</add></subst>ßten. Sie haben es einer Amtsführung,
+               <lb facs="#zone_r_2_tl_4" break="no"/>los halten m<subst change="#fp-pencil-1"><del>ü</del><add facs="#zone_r_3" xml:id="add-0609-0017" rendition="#antiqua"><lb facs="#zone_r_3_tl_1"/>tu</add></subst>ßten. Sie haben es einer Amtsführung,
                <lb facs="#zone_r_2_tl_5"/>die mit der Herstellung des Pallawatsch geradezu
                <lb facs="#zone_r_2_tl_6"/>begrifflich verbunden ist, nicht weiter übelgenommen
                <lb facs="#zone_r_2_tl_7"/>und sich nach dessen blutiger Fortsetzung versöhnt
                <lb facs="#zone_r_2_tl_8"/>gezeigt. Und wir haben es erlebt, daß eine Bestialität
-               <lb facs="#zone_r_2_tl_9"/>in Lettern gegossen w<subst><del>erden konnte</del><add facs="#zone_r_18" xml:id="add-0609-0001"><lb facs="#zone_l_25"/><metamark function="intervention"><g ref="#intervention"/></metamark> ard</add></subst> und zu ihrer
+               <lb facs="#zone_r_2_tl_9"/>in Lettern gegossen w<subst change="#kk-ink-02"><del>erden konnte</del><add facs="#zone_r_18" xml:id="add-0609-0001" rendition="#kurrent"><lb facs="#zone_l_25"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> ard</add></subst> und zu ihrer
                <lb facs="#zone_r_2_tl_10"/>Deckung eine Unwahrhaftigkeit, vor denen das
-               <lb facs="#zone_r_2_tl_11"/>Geistesarsenal des Weltkriegs zusperren k<subst><del>ann.</del><add facs="#zone_r_19" xml:id="add-0609-0002"><lb facs="#zone_r_19_tl_1"/><metamark function="intervention"><g ref="#intervention"/></metamark> onnte.</add></subst> <metamark xml:id="metamark-0609-0013" function="paragraph"><g ref="#intervention"/></metamark> Aber
+               <lb facs="#zone_r_2_tl_11"/>Geistesarsenal des Weltkriegs zusperren k<subst change="#kk-ink-02"><del>ann.</del><add facs="#zone_r_19" xml:id="add-0609-0002" rendition="#kurrent"><lb facs="#zone_r_19_tl_1"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> onnte.</add></subst> <metamark xml:id="metamark-0609-0013" function="paragraph" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> Aber
                <lb facs="#zone_r_2_tl_12"/>im Angesicht der Wortschande, die wie einst für
-               <lb facs="#zone_l_11"/>das Vaterland, nunmehr <metamark function="addition" change="#kk-ink-2" rendition="#kurrent"/><add facs="#zone_r_21" xml:id="add-0609-0003"><lb facs="#zone_l_10"/><metamark function="intervention"><g ref="#intervention"/></metamark> bloß</add> für dessen Hotelgeschäft
+               <lb facs="#zone_l_11"/>das Vaterland, nunmehr <metamark function="addition" change="#kk-ink-2" rendition="#kurrent"/><add facs="#zone_r_21" xml:id="add-0609-0003" change="#kk-ink-02" rendition="#kurrent"><lb facs="#zone_l_10"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> bloß</add> für dessen Hotelgeschäft
                <lb facs="#zone_r_2_tl_14"/>dem Menschenmord zugejauchzt hat; im Milieu
-               <lb facs="#zone_l_27"/>einer <metamark function="addition"/><add facs="#zone_r_4" xml:id="add-0609-0018"><lb facs="#zone_r_4_tl_1"/><metamark function="intervention"><g ref="#intervention"/></metamark> <del>wasklaps<lb facs="#zone_r_4_tl_2"/>Migill<lb facs="#zone_r_4_tl_3"/>entlichen</del><lb facs="#zone_r_4_tl_4"/>behördlichen</add> Geistesgegenwart, die <subst><del>durch die Konsulate</del><add facs="#zone_r_22" change="#kk-ink-1" xml:id="add-0609-0004" rendition="#kurrent"><lb facs="#zone_l_26"/><metamark function="intervention"><g ref="#intervention"/></metamark> <subst><del>im Chaos</del><del subtype="implicit"> </del><add>zu solche<del>r</del>m Schauspiel</add></subst></add></subst>
+               <lb facs="#zone_l_27"/>einer <metamark function="addition" change="#kk-ink-02" rendition="#kurrent"/><add facs="#zone_r_4" xml:id="add-0609-0018" change="#kk-ink-02" rendition="#kurrent"><lb facs="#zone_r_4_tl_1"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> <del change="#kk-ink-02">wasklaps<lb facs="#zone_r_4_tl_2"/>Migill<lb facs="#zone_r_4_tl_3"/>entlichen</del><lb facs="#zone_r_4_tl_4"/>behördlichen</add> Geistesgegenwart, die <subst change="#kk-ink-1"><del>durch die Konsulate</del><add facs="#zone_r_22" xml:id="add-0609-0004" rendition="#kurrent"><lb facs="#zone_l_26"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> <subst change="#kk-ink-02"><del>im Chaos</del><del evidence="internal"> </del><add rendition="#kurrent">zu solche<del change="#kk-ink-02">r</del>m Schauspiel</add></subst></add></subst>
                <lb facs="#zone_r_2_tl_16"/>den Fremden köstlichen Frieden, heitere Geselligkeit,
                <lb facs="#zone_r_2_tl_17"/>bezaubernde österreichische Musik, Salzburger Fest
                <lb facs="#zone_r_2_tl_18"/>spiele, den Vollbetrieb eines Freudentags, schöne
                <lb facs="#zone_r_2_tl_19"/>Frauen und die feste Haltung der Bundesregierung
                <lb facs="#zone_r_2_tl_20"/>verhieß — an diesem Ende aller Scham gelüstet's
-               <lb facs="#zone_r_2_tl_21"/>mich, voll und ganz <metamark function="addition" change="#kk-ink-1" rendition="#kurrent"/><add facs="#zone_r_24" xml:id="add-0609-0015"><lb facs="#zone_l_13"/><metamark function="intervention"><g ref="#intervention"/></metamark> ,</add> die Gefahr einzugehen, die der
-               <lb facs="#zone_r_2_tl_22"/>Zustand dem Bewahrer <subst><del><subst><del>eines</del><add facs="#zone_r_25" xml:id="add-0609-0005"><lb facs="#zone_l_12"/><del change="#kk-ink-1"><metamark function="intervention"><g ref="#intervention"/></metamark> vo</del></add></subst> natürlichen Gefühls</del><add facs="#zone_r_26" xml:id="add-0609-0016"><lb facs="#zone_l_14"/>der<lb facs="#zone_l_15"/>ersetze<lb facs="#zone_l_16"/>Naturempfindung</add></subst>
-               <lb facs="#zone_r_2_tl_23"/>eröffnet. <metamark function="addition"/><add facs="#zone_r_5" xml:id="add-0609-0019"><lb facs="#zone_r_5_tl_1"/><metamark function="intervention"><g ref="#intervention"/></metamark> Es ist doch, nach dem<lb facs="#zone_r_5_tl_2"/>dreißigjährigen Krieg gegen<lb facs="#zone_l_7"/>eine Gesellschaft, die <del>dem<lb facs="#zone_l_8"/>Hohn auf jene</del> ihre Ordnung<lb facs="#zone_r_5_tl_6"/>dem Hohn auf jene verdankt,<lb facs="#zone_r_5_tl_7"/>endlich nimmt eine<lb facs="#zone_r_5_tl_9"/>Entscheidung, für die ich<lb facs="#zone_r_5_tl_11"/>gerüstet bin wie am ersten<lb facs="#zone_r_5_tl_10"/>Tag. In allen Stellungen<lb facs="#zone_r_5_tl_12"/>gerüstet.</add> Als Ankläger werde ich mich dagegen zu
+               <lb facs="#zone_r_2_tl_21"/>mich, voll und ganz <metamark function="addition" change="#kk-ink-1" rendition="#kurrent"/><add facs="#zone_r_24" xml:id="add-0609-0015" change="#kk-ink-02" rendition="#kurrent"><lb facs="#zone_l_13"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> ,</add> die Gefahr einzugehen, die der
+               <lb facs="#zone_r_2_tl_22"/>Zustand dem Bewahrer <subst change="#kk-ink-02"><del><subst change="#kk-ink-02"><del>eines</del><add facs="#zone_r_25" xml:id="add-0609-0005" rendition="#kurrent"><lb facs="#zone_l_12"/><del change="#kk-ink-1"><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> vo</del></add></subst> natürlichen Gefühls</del><add facs="#zone_r_26" xml:id="add-0609-0016" rendition="#kurrent"><lb facs="#zone_l_14"/>der<lb facs="#zone_l_15"/>ersetze<lb facs="#zone_l_16"/>Naturempfindung</add></subst>
+               <lb facs="#zone_r_2_tl_23"/>eröffnet. <metamark function="addition" change="#kk-ink-02" rendition="#kurrent"/><add facs="#zone_r_5" xml:id="add-0609-0019" change="#kk-ink-02" rendition="#kurrent"><lb facs="#zone_r_5_tl_1"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> Es ist doch, nach dem<lb facs="#zone_r_5_tl_2"/>dreißigjährigen Krieg gegen<lb facs="#zone_l_7"/>eine Gesellschaft, die <del change="#kk-ink-02">dem<lb facs="#zone_l_8"/>Hohn auf jene</del> ihre Ordnung<lb facs="#zone_r_5_tl_6"/>dem Hohn auf jene verdankt,<lb facs="#zone_r_5_tl_7"/>endlich nimmt eine<lb facs="#zone_r_5_tl_9"/>Entscheidung, für die ich<lb facs="#zone_r_5_tl_11"/>gerüstet bin wie am ersten<lb facs="#zone_r_5_tl_10"/>Tag. In allen Stellungen<lb facs="#zone_r_5_tl_12"/>gerüstet.</add> Als Ankläger werde ich mich dagegen zu
                <lb facs="#zone_r_2_tl_24"/>schützen wissen, daß mein Wort angetastet wird
                <lb facs="#zone_r_2_tl_25"/>innerhalb und außerhalb der Grenzen dieses Staates,
                <lb facs="#zone_r_2_tl_26"/>und wenn's sein muß auf eine Art, die dem durch
                <lb facs="#zone_r_2_tl_27"/>die Ereignisse ungestörten Fremdenverkehr abträglich
                <lb facs="#zone_r_2_tl_28"/>wäre. Als Zeuge stehe ich jedem gekränkten Recht
-               <lb facs="#zone_r_2_tl_29"/>zu<subst change="#kk-ink-1"><del>r Verfügung.</del><add facs="#zone_r_28" xml:id="add-0609-0014" rendition="#kurrent"><lb facs="#zone_r_28_tl_1"/><metamark function="intervention"><g ref="#intervention"/></metamark> <gap reason="illegible" extent="2"/> Gebote.</add></subst> Als Angeklager jedem <subst><del>Z</del><add facs="#zone_r_27" change="#fp-pencil-1" xml:id="add-0609-0006" rendition="#antiqua"><lb facs="#zone_r_27_tl_1"/>N</add></subst>nrecht. Als
+               <lb facs="#zone_r_2_tl_29"/>zu<subst change="#kk-ink-1"><del>r Verfügung.</del><add facs="#zone_r_28" xml:id="add-0609-0014" rendition="#kurrent"><lb facs="#zone_r_28_tl_1"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> <gap reason="illegible" extent="2"/> Gebote.</add></subst> Als Angeklager jedem <subst change="#fp-pencil-1"><del>Z</del><add facs="#zone_r_27" xml:id="add-0609-0006" rendition="#antiqua"><lb facs="#zone_r_27_tl_1"/>N</add></subst>nrecht. Als
                <lb facs="#zone_r_2_tl_30"/>Republikaner begehre ich, dem festes'en Hort der
                <lb facs="#zone_r_2_tl_31"/>Republik gegenüberzustehen. Meinetwegen vor den
                <lb facs="#zone_r_2_tl_32"/>Schattendorfer Geschwornen. Nicht auf den Ausgang
@@ -544,24 +545,24 @@
                <lb facs="#zone_r_2_tl_34"/>sagen, » wie alles dies geschah«, sie wieder einmal von
                <lb facs="#zone_r_2_tl_35"/>Taten hören zu lassen, fleischlich, blutig, unnatürlich
                <lb facs="#zone_r_2_tl_36"/>zufälligen Gerichten, blindem Mord; von Planen, die
-               <lb facs="#zone_r_2_tl_37"/>verfehlt <metamark function="addition"/><add facs="#zone_r_6" xml:id="add-0609-0020"><lb facs="#zone_l_6"/><metamark function="intervention"><g ref="#intervention"/></metamark> ,</add> zurückgefallen auf der Erfinder Haupt. Und
+               <lb facs="#zone_r_2_tl_37"/>verfehlt <metamark function="addition" change="#kk-ink-02" rendition="#kurrent"/><add facs="#zone_r_6" xml:id="add-0609-0020" change="#kk-ink-02" rendition="#kurrent"><lb facs="#zone_l_6"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> ,</add> zurückgefallen auf der Erfinder Haupt. Und
                <lb facs="#zone_r_2_tl_38"/>von einem Aktenstück, vor dem ihr die Augen über
                <lb facs="#zone_r_2_tl_39"/>gehen werden, wenn ich es mit einem Steckbrief
                <lb facs="#zone_r_2_tl_40"/>konfrontiere. Die unbeglaubigte Aussage des ange<pc force="weak">-</pc>
-               <lb facs="#zone_r_2_tl_41" break="no"/>klagten Privatmann<del xml:id="del-0609-0001">e</del>s will es mit einem Amts<del xml:id="del-0609-0002">kl</del>eid
+               <lb facs="#zone_r_2_tl_41" break="no"/>klagten Privatmann<del xml:id="del-0609-0001" change="#kk-ink-02">e</del>s will es mit einem Amts<del xml:id="del-0609-0002" change="#kk-ink-02">kl</del>eid
                <lb facs="#zone_r_2_tl_42"/>aufnehmen, womöglich unter Zuziehung eines unga<pc force="weak">-</pc>
                <lb facs="#zone_r_2_tl_43" break="no"/>rischen von gleichem Range. Die Wahrheit zu sagen
-               <lb facs="#zone_r_2_tl_44"/><subst><del>in</del><add facs="#zone_r_8" xml:id="add-0609-0021"><lb facs="#zone_l"/><metamark function="intervention"><g ref="#intervention"/></metamark> gegen</add></subst> eine<del xml:id="del-0609-0003">r </del>Welt <subst><del>der Lüge</del><add facs="#zone_r_32" xml:id="add-0609-0013"><lb facs="#zone_r_32_tl_1"/><metamark function="intervention"><g ref="#intervention"/></metamark>, der mit dem Sonnenaufgang<lb facs="#zone_r_32_tl_2"/>die Lüge erscheint</add></subst> — wäre man <subst xml:id="subst-0609-0001"><del><undo spanTo="#anchor-0609-0001" rendition="#dotted-line" target="#subst-0609-0001"/>sie<anchor type="undo" xml:id="anchor-0609-0001"/></del><add facs="#zone_r_30" xml:id="add-0609-0007"><lb facs="#zone_l_20"/><del><metamark function="intervention"><g ref="#intervention"/></metamark> es</del></add></subst> nicht den
-               <lb facs="#zone_r_2_tl_45"/>Toten schuldig, so wäre <subst xml:id="subst-0609-0002"><del><undo spanTo="#anchor-0609-0002" rendition="#dotted-line" target="#subst-0609-0002"/>sie<anchor type="undo" xml:id="anchor-0609-0002"/></del><add facs="#zone_r_10" xml:id="add-0609-0027"><lb facs="#zone_r_10_tl_1"/><del><metamark function="intervention"><g ref="#intervention"/></metamark> <gap reason="illegible" extent="2"/></del></add></subst> doch die geringste
+               <lb facs="#zone_r_2_tl_44"/><subst change="#kk-ink-02"><del>in</del><add facs="#zone_r_8" xml:id="add-0609-0021" rendition="#kurrent"><lb facs="#zone_l"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> gegen</add></subst> eine<del xml:id="del-0609-0003" change="#kk-ink-02">r </del>Welt <subst change="#kk-ink-02"><del>der Lüge</del><add facs="#zone_r_32" xml:id="add-0609-0013" rendition="#kurrent"><lb facs="#zone_r_32_tl_1"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark>, der mit dem Sonnenaufgang<lb facs="#zone_r_32_tl_2"/>die Lüge erscheint</add></subst> — wäre man <subst xml:id="subst-0609-0001" change="#kk-ink-02"><del><undo spanTo="#anchor-0609-0001" rendition="#dotted-line" target="#subst-0609-0001"/>sie<anchor type="undo" xml:id="anchor-0609-0001"/></del><add facs="#zone_r_30" xml:id="add-0609-0007" rendition="#kurrent"><lb facs="#zone_l_20"/><del change="#kk-ink-02"><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> es</del></add></subst> nicht den
+               <lb facs="#zone_r_2_tl_45"/>Toten schuldig, so wäre <subst xml:id="subst-0609-0002" change="#kk-ink-02"><del><undo spanTo="#anchor-0609-0002" rendition="#dotted-line" target="#subst-0609-0002"/>sie<anchor type="undo" xml:id="anchor-0609-0002"/></del><add facs="#zone_r_10" xml:id="add-0609-0027" rendition="#kurrent"><lb facs="#zone_r_10_tl_1"/><del change="#kk-ink-02"><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> <gap reason="illegible" extent="2"/></del></add></subst> doch die geringste
                <lb facs="#zone_r_2_tl_46"/>Erkenntlichkeit für den Glücksfall, daß man nicht
                <lb facs="#zone_r_2_tl_47"/>zu ihnen zählt. Und an derselben Stelle, wo die
-               <lb facs="#zone_l_29"/><subst><del>Menschen,</del><add facs="#zone_r_11" xml:id="add-0609-0022"><lb facs="#zone_l_3"/><metamark function="intervention"><g ref="#intervention"/></metamark> diejenige,</add></subst> die <subst><del>dem Transport der</del><add facs="#zone_r_34" xml:id="add-0609-0008"><lb facs="#zone_l_28"/>den</add></subst> Verwundeten
-               <lb facs="#zone_r_2_tl_49"/>Automobile <subst><del>bestimmt</del><add facs="#zone_r_35" xml:id="add-0609-0009"><lb facs="#zone_r_35_tl_1"/><metamark function="intervention"><g ref="#intervention"/></metamark> zugedacht</add></subst> hatten, als Erpresser gebrand¬
+               <lb facs="#zone_l_29"/><subst change="#kk-ink-02"><del>Menschen,</del><add facs="#zone_r_11" xml:id="add-0609-0022" rendition="#kurrent"><lb facs="#zone_l_3"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> diejenige,</add></subst> die <subst change="#kk-ink-02"><del>dem Transport der</del><add facs="#zone_r_34" xml:id="add-0609-0008" rendition="#kurrent"><lb facs="#zone_l_28"/>den</add></subst> Verwundeten
+               <lb facs="#zone_r_2_tl_49"/>Automobile <subst change="#kk-ink-02"><del>bestimmt</del><add facs="#zone_r_35" xml:id="add-0609-0009" rendition="#kurrent"><lb facs="#zone_r_35_tl_1"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> zugedacht</add></subst> hatten, als Erpresser gebrand¬
                <lb facs="#zone_r_2_tl_50"/>markt wurden, dort will ich die Frage aufwerfen,
-               <lb facs="#zone_r_2_tl_51"/>ob d<subst><del>ie</del><add facs="#zone_r_12" xml:id="add-0609-0023"><lb facs="#zone_l_32"/><metamark function="intervention"><g ref="#intervention"/></metamark> er</add></subst> Polize<subst><del>i</del><add facs="#zone_r_13" xml:id="add-0609-0024"><lb facs="#zone_l_31"/><metamark function="intervention"><g ref="#intervention"/></metamark> izeipräsident</add></subst> diesen Fall als den ersten erkannt
-               <lb facs="#zone_r_2_tl_52"/>hat, <subst><del>auf</del><add facs="#zone_r_14" xml:id="add-0609-0026"><lb facs="#zone_l_4"/><metamark function="intervention"><g ref="#intervention"/></metamark> für</add></subst> den die <subst><del>Gesetzes</del><add facs="#zone_r_37" xml:id="add-0609-0010"><lb facs="#zone_l_22"/><metamark function="intervention"><g ref="#intervention"/></metamark> Verbrechens</add></subst>merkmale zutreffen. <metamark function="insertion"><g ref="#intervention"/></metamark><subst><del> Mißling<subst><del>t</del><add facs="#zone_r_38" xml:id="add-0609-0011"><lb facs="#zone_l_30"/><del><metamark function="intervention"><g ref="#intervention"/></metamark> t’s</del></add></subst></del><add facs="#zone_r_39" xml:id="add-0609-0012"><lb facs="#zone_r_39_tl_1"/><metamark function="intervention"><g ref="#intervention"/></metamark> <del>Es wird</del> Gelingen wird's<lb facs="#zone_r_39_tl_2"/>auch wenn’s<lb facs="#zone_r_39_tl_3"/><subst><del>nicht glückt. Dann</del><add facs="#zone_r_39_tl_4" xml:id="add-0609-0028" place="below">mißglückt. <metamark function="addition"/><add facs="#zone_r_39_tl_5" xml:id="add-0609-0029" place="below">In diesem Fall</add> <del>Dann</del></add></subst><lb facs="#zone_r_39_tl_4"/><lb facs="#zone_r_39_tl_5"/></add></subst>
+               <lb facs="#zone_r_2_tl_51"/>ob d<subst change="#kk-ink-02"><del>ie</del><add facs="#zone_r_12" xml:id="add-0609-0023" rendition="#kurrent"><lb facs="#zone_l_32"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> er</add></subst> Polize<subst change="#kk-ink-02"><del>i</del><add facs="#zone_r_13" xml:id="add-0609-0024" rendition="#kurrent"><lb facs="#zone_l_31"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> izeipräsident</add></subst> diesen Fall als den ersten erkannt
+               <lb facs="#zone_r_2_tl_52"/>hat, <subst change="#kk-ink-02"><del>auf</del><add facs="#zone_r_14" xml:id="add-0609-0026" rendition="#kurrent"><lb facs="#zone_l_4"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> für</add></subst> den die <subst change="#kk-ink-02"><del>Gesetzes</del><add facs="#zone_r_37" xml:id="add-0609-0010" rendition="#kurrent"><lb facs="#zone_l_22"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> Verbrechens</add></subst>merkmale zutreffen. <metamark function="insertion" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark><subst change="#kk-ink-02"><del>Mißling<subst change="#kk-ink-02"><del>t</del><add facs="#zone_r_38" xml:id="add-0609-0011" rendition="#kurrent"><lb facs="#zone_l_30"/><del change="#kk-ink-02"><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> t’s</del></add></subst></del><add facs="#zone_r_39" xml:id="add-0609-0012" rendition="#kurrent"><lb facs="#zone_r_39_tl_1"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> <del change="#kk-ink-02">Es wird</del> Gelingen wird's<lb facs="#zone_r_39_tl_2"/>auch wenn’s<lb facs="#zone_r_39_tl_3"/><subst change="#kk-ink-02"><del>nicht glückt. Dann</del><add facs="#zone_r_39_tl_4" xml:id="add-0609-0028" place="below" rendition="#kurrent">mißglückt. <metamark function="addition" change="#kk-ink-02" rendition="#kurrent"/><add facs="#zone_r_39_tl_5" xml:id="add-0609-0029" place="below" change="#kk-ink-02" rendition="#kurrent">In diesem Fall</add> <del change="#kk-ink-02">Dann</del></add></subst><lb facs="#zone_r_39_tl_4"/><lb facs="#zone_r_39_tl_5"/></add></subst>
                <lb facs="#zone_r_2_tl_53"/>der Versuch, so werde ich es als eine Ehre betrachten,
-               <lb facs="#zone_r_2_tl_54"/>verg<subst><del>lichen</del><add facs="#zone_r_16" xml:id="add-0609-0025"><lb facs="#zone_r_16_tl_1"/><metamark function="intervention"><g ref="#intervention"/></metamark> eichbar</add></subst> mit der des Prytaneums, mir den Kerker
+               <lb facs="#zone_r_2_tl_54"/>verg<subst change="#kk-ink-02"><del>lichen</del><add facs="#zone_r_16" xml:id="add-0609-0025" rendition="#kurrent"><lb facs="#zone_r_16_tl_1"/><metamark function="intervention" change="#kk-ink-02" rendition="#kurrent"><g ref="#intervention"/></metamark> eichbar</add></subst> mit der des Prytaneums, mir den Kerker
                <lb facs="#zone_r_2_tl_55"/>geöffnet zu sehen, der dem Sandor Weiß verschlossen
                <lb facs="#zone_r_2_tl_56"/>bleibt!
             </p>

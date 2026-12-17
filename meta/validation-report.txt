@@ -1,18 +1,31 @@
 VALIDIERUNGSREPORT
-Erstellt: 2026-11-25 15:09:25
+Erstellt: 2026-12-17 13:27:25
 Schema 1: Projekt-Schema (hdr-documentary-schema.rng)
 Schema 2: TEI-All (tei_all.rng)
 Verweis-Pruefung: ins Leere zeigende Behelfs-IDs
 ==============================================================
 
 ### 0001_108.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 7 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 12:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 26:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 271:29     element "quote" not allowed here; expected the element end-tag, text or element "add", "anchor", "choice", "del", "delSpan", "g", "gap", "hi", "lb", "listTranspose", "metamark", "mod", "pc", "retrace" [...]
+      Zeile 287:57     element "lb" not allowed here; expected the element end-tag or element "add" or "del"
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
 ### 0002_180.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 6 Verstoesse
+      Zeile 1144:27    attribute "part" not allowed here; expected attribute "change", "facs" or "prev"
+      Zeile 1184:166   value of attribute "function" is invalid; must be equal to "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "print-i [...]
+      Zeile 1184:166   value of attribute "rendition" is invalid; token "#black-letter" invalid; must be equal to "#kurrent" or "#latin"
+      Zeile 1260:27    attribute "part" not allowed here; expected attribute "change", "facs" or "next"
+      Zeile 1377:128   value of attribute "rendition" is invalid; token "#black-letter" invalid; must be equal to "#kurrent" or "#latin"
+      Zeile 1396:110   value of attribute "rendition" is invalid; token "#crosshead" invalid; must be equal to "#antiqua", "#black-letter", "#bold", "#center", "#handwritten", "#indent", "#kurrent", "#latin", "#left" or "#u [...]
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
@@ -24,19 +37,22 @@ Verweis-Pruefung: ins Leere zeigende Behelfs-IDs
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
 ### 0004_539.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 1 Verstoesse
+      Zeile 197:165    attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
 ### 0005_581.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 1 Verstoesse
+      Zeile 394:456    attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
 ### 0006_459.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 1 Verstoesse
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 2 Verstoesse
+      Zeile 231:23     element "quote" not allowed here; expected the element end-tag, text or element "add", "anchor", "choice", "del", "delSpan", "g", "gap", "hi", "lb", "listTranspose", "metamark", "mod", "pc", "retrace" [...]
       Zeile 232:40     element "lg" missing required attribute "rendition"
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
@@ -50,15 +66,16 @@ Verweis-Pruefung: ins Leere zeigende Behelfs-IDs
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
 ### 0008_609.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 1 Verstoesse
+      Zeile 526:845    attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 1
-      Zeile 498        target="0003_406.xml#add-0003-0004"  ->  ID add-0003-0004 existiert in 0003_406.xml nicht
+      Zeile 499        target="0003_406.xml#add-0003-0004"  ->  ID add-0003-0004 existiert in 0003_406.xml nicht
 
 ### 0009_451.xml
   --- gegen Projekt-Schema (hdr-documentary-schema.rng): 2 Verstoesse
-      Zeile 216:178    value of attribute "function" is invalid; must be equal to "add", "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", " [...]
+      Zeile 216:178    value of attribute "function" is invalid; must be equal to "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "print-i [...]
       Zeile 216:178    value of attribute "rendition" is invalid; token "#antiqua" invalid; must be equal to "#kurrent" or "#latin"
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 1
@@ -69,23 +86,31 @@ Verweis-Pruefung: ins Leere zeigende Behelfs-IDs
 
 ==============================================================
 HAEUFIGSTE MELDUNGEN - Projekt-Schema (hdr-documentary-schema.rng)
+  5x  element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+  3x  attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
+  2x  value of attribute "rendition" is invalid; token "#black-letter" invalid; must be equal to "#kurrent" or "#latin"
+  2x  value of attribute "function" is invalid; must be equal to "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "print-i
+  2x  element "quote" not allowed here; expected the element end-tag, text or element "add", "anchor", "choice", "del", "delSpan", "g", "gap", "hi", "lb", "listTranspose", "metamark", "mod", "pc", "retrace"
+  1x  value of attribute "rendition" is invalid; token "#crosshead" invalid; must be equal to "#antiqua", "#black-letter", "#bold", "#center", "#handwritten", "#indent", "#kurrent", "#latin", "#left" or "#u
   1x  value of attribute "rendition" is invalid; token "#antiqua" invalid; must be equal to "#kurrent" or "#latin"
-  1x  value of attribute "function" is invalid; must be equal to "add", "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "
   1x  element "lg" missing required attribute "rendition"
+  1x  element "lb" not allowed here; expected the element end-tag or element "add" or "del"
+  1x  attribute "part" not allowed here; expected attribute "change", "facs" or "prev"
+  1x  attribute "part" not allowed here; expected attribute "change", "facs" or "next"
 
 HAEUFIGSTE MELDUNGEN - TEI-All (tei_all.rng)
   keine
 
 ZUSAMMENFASSUNG (Verstoesse je Datei; in Klammern: Differenz zum letzten Durchgang)
   Datei                     Projekt        TEI-All       Verweise
-  0001_108.xml              0 (-16)        0 (±0)        0 (±0)
-  0002_180.xml              0 (-59)        0 (±0)        0 (±0)
-  0003_406.xml              0 (-19)        0 (±0)        0 (±0)
-  0004_539.xml               0 (-2)        0 (±0)        0 (±0)
-  0005_581.xml              0 (±0)        0 (±0)        0 (±0)
-  0006_459.xml               1 (-4)        0 (±0)        1 (±0)
+  0001_108.xml               7 (+5)        0 (±0)        0 (±0)
+  0002_180.xml              6 (±0)        0 (±0)        0 (±0)
+  0003_406.xml              0 (±0)        0 (±0)        0 (±0)
+  0004_539.xml               1 (+1)        0 (±0)        0 (±0)
+  0005_581.xml               1 (+1)        0 (±0)        0 (±0)
+  0006_459.xml              2 (±0)        0 (±0)        1 (±0)
   0007_603.xml              0 (±0)        0 (±0)        0 (±0)
-  0008_609.xml               0 (-4)        0 (±0)        1 (±0)
-  0009_451.xml              2 (neu)        0 (neu)        2 (neu)
+  0008_609.xml               1 (+1)        0 (±0)        1 (±0)
+  0009_451.xml              2 (±0)        0 (±0)        2 (±0)
   ------------------------------------------------------------
-  Summe                    3 (-102)        0 (±0)         4 (+2)
+  Summe                     20 (+8)        0 (±0)        4 (±0)

@@ -3,12 +3,15 @@
     <Metadata>
         <Creator>Transkribus</Creator>
         <Created>2026-09-14T12:23:48.877+02:00</Created>
-        <LastChange>2026-11-20T13:31:04.253+01:00</LastChange>
-        <TranskribusMetadata docId="18855842" pageId="127360802" pageNr="4" tsid="312390490" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=OOWTVGUKTNQSJDVHWOYKJMMD" xmlUrl="https://files.transkribus.eu/Get?id=GHMBFKVFERXWCAMNVAZDEUTC" imageId="108583558"/>
+        <LastChange>2026-11-30T15:24:39.354+01:00</LastChange>
+        <TranskribusMetadata docId="18855842" pageId="127360802" pageNr="4" tsid="316784202" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=OOWTVGUKTNQSJDVHWOYKJMMD" xmlUrl="https://files.transkribus.eu/Get?id=EBWQWYVVQJRHPAHDBBJJPUHA" imageId="108583558">
+            <Property key="mdSetName" value="defaultMdSet"/>
+            <Property key="base-change" value="kk-ink-03"/>
+        </TranskribusMetadata>
     </Metadata>
     <Page imageFilename="0004_539.jpg" imageWidth="2758" imageHeight="4715">
         <ReadingOrder>
-            <OrderedGroup id="ro_1795178386502" caption="Regions reading order">
+            <OrderedGroup id="ro_1797502876975" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r_5"/>
                 <RegionRefIndexed index="1" regionRef="r_1"/>
                 <RegionRefIndexed index="2" regionRef="r_2"/>
@@ -25,7 +28,7 @@
         </TextRegion>
         <TextRegion id="r_1" custom="readingOrder {index:1;} structure {cat:fol; change:kk-ink-3; type:fw;}">
             <Coords points="2262,192 2451,192 2451,369 2262,369"/>
-            <TextLine id="l" custom="readingOrder {index:0;}">
+            <TextLine id="l" custom="readingOrder {index:0;} hi-underline {offset:0; length:2;}">
                 <Coords points="2275,310 2417,290 2413,260 2271,280"/>
                 <Baseline points="2275,310 2417,290"/>
                 <TextEquiv>
@@ -36,7 +39,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_2" custom="readingOrder {index:2;} structure {cat:fol; type:fw; material-hand:ar-pencil-1;}">
+        <TextRegion id="r_2" custom="readingOrder {index:2;} structure {cat:fol; change:ar-pencil-1; type:fw; material-hand:ar-pencil-1;}">
             <Coords points="2312,392 2548,392 2548,548 2312,548"/>
             <TextLine id="l_1" custom="readingOrder {index:0;}">
                 <Coords points="2319,519 2532,522 2532,492 2319,489"/>
@@ -197,21 +200,21 @@
                     <Unicode>als</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_21" custom="readingOrder {index:19;} gap-ill {offset:27; length:3;} subst-del {offset:27; length:3;add-id:olko;}">
+            <TextLine id="l_21" custom="readingOrder {index:19;} gap-ill {offset:27; length:3;} subst-del {offset:27; length:3;add-id:olko; change:kk-ink-03;}">
                 <Coords points="521,2168 1426,2041 1538,2016 1703,2002 1898,1944 2221,1897 2377,1882 2374,1852 2217,1867 1892,1915 1697,1973 1533,1986 1421,2011 517,2138"/>
                 <Baseline points="521,2168 1426,2041 1538,2016 1703,2002 1898,1944 2221,1897 2377,1882"/>
                 <TextEquiv>
                     <Unicode>ob die Polizei diesen Fall ### den ersten erkannt hat,</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_23" custom="readingOrder {index:20;} del {offset:0; length:5;} gap-ill {offset:0; length:4;} del {offset:49; length:7;} gap-ill {offset:54; length:2;}">
+            <TextLine id="l_23" custom="readingOrder {index:20;} del {offset:0; length:5;change:kk-ink-03;} gap-ill {offset:0; length:4;} del {offset:49; length:7;change:kk-ink-03;} gap-ill {offset:54; length:2;}">
                 <Coords points="567,2285 1036,2214 1279,2182 1622,2114 2015,2050 2198,2003 2191,1974 2009,2021 1617,2084 1274,2152 1032,2184 563,2255"/>
                 <Baseline points="567,2285 1036,2214 1279,2182 1622,2114 2015,2050 2198,2003"/>
                 <TextEquiv>
-                    <Unicode>####, auf den die Verbrechensmerkmale zutreffen. Wer d##</Unicode>
+                    <Unicode>####, auf den die Verbrechensmerkmale zutreffen. Was d##</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_24" custom="readingOrder {index:21;} del {offset:0; length:29;}">
+            <TextLine id="l_24" custom="readingOrder {index:21;} del {offset:0; length:29;change:kk-ink-03;}">
                 <Coords points="456,2393 605,2405 769,2387 1109,2325 1278,2305 1396,2272 1388,2243 1272,2276 1105,2295 765,2357 605,2375 458,2363"/>
                 <Baseline points="456,2393 605,2405 769,2387 1109,2325 1278,2305 1396,2272"/>
                 <TextEquiv>
@@ -232,28 +235,28 @@
                     <Unicode>eine Ehre betrachten, verglichen mit der</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_27" custom="readingOrder {index:24;} subst {offset:10; length:2;} del {offset:10; length:1;} add {offset:11; length:1;place:overwritten;} del {offset:17; length:15;} gap-ill {offset:25; length:4;}">
+            <TextLine id="l_27" custom="readingOrder {index:24;} hi-latin {offset:4; length:11;} subst {offset:10; length:2;change:kk-ink-03;} del {offset:10; length:1;change:kk-ink-03;} add {offset:11; length:1;change:kk-ink-03; place:overwritten;} del {offset:17; length:15;change:kk-ink-03;}">
                 <Coords points="660,2740 742,2740 796,2714 955,2678 1321,2641 1472,2602 1539,2579 1607,2572 1743,2521 2020,2486 2016,2456 1736,2492 1600,2543 1533,2550 1463,2573 1316,2611 950,2648 786,2686 735,2711 660,2710"/>
                 <Baseline points="660,2740 742,2740 796,2714 955,2678 1321,2641 1472,2602 1539,2579 1607,2572 1743,2521 2020,2486"/>
                 <TextEquiv>
                     <Unicode>der Prytanäeums, in dem K#### zu</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_28" custom="readingOrder {index:25;} del {offset:0; length:6;} gap-ill {offset:0; length:5;}">
+            <TextLine id="l_28" custom="readingOrder {index:25;} del {offset:0; length:6;change:kk-ink-03;}">
                 <Coords points="553,2885 804,2857 926,2805 1232,2752 1452,2722 2119,2589 2113,2560 1447,2692 1227,2722 918,2776 796,2828 550,2855"/>
                 <Baseline points="553,2885 804,2857 926,2805 1232,2752 1452,2722 2119,2589"/>
                 <TextEquiv>
                     <Unicode>#####, nur den Kerker geöffnet zu haben,</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_29" custom="readingOrder {index:26;} del {offset:4; length:3;} subst-del {offset:8; length:5;add-id:rdfr;} hi {offset:14; length:11;rendition:latin; rend:latin;}">
+            <TextLine id="l_29" custom="readingOrder {index:26;} del {offset:4; length:3;change:kk-ink-03;} subst-del {offset:8; length:5;add-id:rdfr; change:kk-ink-03;} hi {offset:14; length:11;rendition:latin; rend:latin;}">
                 <Coords points="840,2951 1103,2899 1309,2872 1643,2822 1929,2758 1922,2729 1638,2793 1305,2842 1098,2869 834,2922"/>
                 <Baseline points="840,2951 1103,2899 1309,2872 1643,2822 1929,2758"/>
                 <TextEquiv>
                     <Unicode>der dem Herrn Sandor Weiß</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_31" custom="readingOrder {index:27;} add {offset:0; length:3;place:below; id:rdfr;}">
+            <TextLine id="l_31" custom="readingOrder {index:27;} add {offset:0; length:3;change:kk-ink-03; place:below; id:rdfr;}">
                 <Coords points="1165,2985 1228,2979 1275,2994 1284,2965 1231,2949 1162,2955"/>
                 <Baseline points="1165,2985 1228,2979 1275,2994"/>
                 <TextEquiv>
@@ -280,21 +283,21 @@
                     <Unicode>Die Wahrheit zu sagen in einer Welt der Lüge – wäre man</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_39" custom="readingOrder {index:1;} add {offset:0; length:2;place:above; id:wasw;}">
+            <TextLine id="l_39" custom="readingOrder {index:1;} add {offset:0; length:2;change:kk-ink-03; place:above; id:wasw;}">
                 <Coords points="240,3494 296,3492 295,3462 239,3464"/>
                 <Baseline points="240,3494 296,3492"/>
                 <TextEquiv>
                     <Unicode>es</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_33" custom="readingOrder {index:2;} gap-ill {offset:0; length:3;} subst-del {offset:0; length:3;add-id:wasw;} gap-ill {offset:33; length:4;} subst-del {offset:33; length:4;add-id:wase;}">
+            <TextLine id="l_33" custom="readingOrder {index:2;} gap-ill {offset:0; length:3;} subst-del {offset:0; length:3;add-id:wasw; change:kk-ink-03;} gap-ill {offset:33; length:4;} subst-del {offset:33; length:4;add-id:wase; change:kk-ink-03;}">
                 <Coords points="311,3566 427,3562 553,3551 669,3551 785,3539 1043,3520 1266,3489 1403,3466 1540,3446 1874,3417 1938,3404 1932,3375 1870,3387 1537,3416 1398,3436 1261,3459 1040,3490 782,3509 667,3521 552,3521 425,3532 310,3536"/>
                 <Baseline points="311,3566 427,3562 553,3551 669,3551 785,3539 1043,3520 1266,3489 1403,3466 1540,3446 1874,3417 1938,3404"/>
                 <TextEquiv>
                     <Unicode>### nicht den Toten schuldig, so #### doch die geringste</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_40" custom="readingOrder {index:3;} add {offset:0; length:11;place:below; id:wase;} del {offset:5; length:3;}">
+            <TextLine id="l_40" custom="readingOrder {index:3;} add {offset:0; length:11;change:kk-ink-03; place:below; id:wase;} del {offset:5; length:3;change:kk-ink-03;}">
                 <Coords points="1174,3561 1309,3555 1366,3530 1397,3527 1394,3497 1358,3501 1302,3526 1173,3531"/>
                 <Baseline points="1174,3561 1309,3555 1366,3530 1397,3527"/>
                 <TextEquiv>
@@ -308,14 +311,14 @@
                     <Unicode>Erkenntlichkeit für den Glücksfall, daß man nicht zu ihnen zählt. Und</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_35" custom="readingOrder {index:5;} subst {offset:44; length:2;} del {offset:44; length:1;} add {offset:45; length:1;place:overwritten;} metamark {offset:47; length:1;function:addition; target:123;}">
+            <TextLine id="l_35" custom="readingOrder {index:5;} subst {offset:44; length:2;change:kk-ink-03;} del {offset:44; length:1;} add {offset:45; length:1;place:overwritten;} metamark {offset:47; length:1;function:addition; change:kk-ink-03; target:123;}">
                 <Coords points="451,3810 534,3808 797,3781 1462,3725 1582,3709 1724,3683 1774,3667 2105,3634 2102,3604 1768,3638 1717,3654 1577,3679 1459,3695 794,3751 532,3778 450,3780"/>
                 <Baseline points="451,3810 534,3808 797,3781 1462,3725 1582,3709 1724,3683 1774,3667 2105,3634"/>
                 <TextEquiv>
                     <Unicode>an derselben Stelle, wo die Menschen, die denm |Verwundeten</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_41" custom="readingOrder {index:6;} add {offset:0; length:13;place:below; id:123;}">
+            <TextLine id="l_41" custom="readingOrder {index:6;} add {offset:0; length:13;change:kk-ink-03; place:below; id:123;}">
                 <Coords points="1748,3757 1838,3755 1868,3760 2019,3741 2015,3711 1869,3730 1840,3725 1747,3727"/>
                 <Baseline points="1748,3757 1838,3755 1868,3760 2019,3741"/>
                 <TextEquiv>

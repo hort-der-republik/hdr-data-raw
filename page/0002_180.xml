@@ -3,40 +3,43 @@
     <Metadata>
         <Creator>prov=READ-COOP:name=TrHtr:version=2.51.0:model_id=579509:date=23_09_2026_16:04</Creator>
         <Created>2026-09-14T12:23:48.661+02:00</Created>
-        <LastChange>2026-11-20T09:20:57.595+01:00</LastChange>
-        <TranskribusMetadata docId="18855842" pageId="127360801" pageNr="2" tsid="312296602" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=EORFRSHXNUNHFOBQGXRRGTVW" xmlUrl="https://files.transkribus.eu/Get?id=CFOHIHVLHWCDZWNVBQZFETUZ" imageId="108583540"/>
+        <LastChange>2026-12-17T11:18:29.438+01:00</LastChange>
+        <TranskribusMetadata docId="18855842" pageId="127360801" pageNr="2" tsid="318779804" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=EORFRSHXNUNHFOBQGXRRGTVW" xmlUrl="https://files.transkribus.eu/Get?id=UMLLNEXPVAZCPWVTMDTCQBVF" imageId="108583540">
+            <Property key="mdSetName" value="defaultMdSet"/>
+            <Property key="base-change" value="np-print-01"/>
+        </TranskribusMetadata>
     </Metadata>
     <Page imageFilename="0002_180.jpg" imageWidth="6792" imageHeight="9961">
         <ReadingOrder>
-            <OrderedGroup id="ro_1795178385612" caption="Regions reading order">
-                <RegionRefIndexed index="1" regionRef="r_11"/>
-                <RegionRefIndexed index="2" regionRef="r_1"/>
-                <RegionRefIndexed index="3" regionRef="r_41"/>
-                <RegionRefIndexed index="4" regionRef="r_42"/>
-                <RegionRefIndexed index="5" regionRef="tr_1"/>
-                <RegionRefIndexed index="6" regionRef="r_12"/>
-                <RegionRefIndexed index="7" regionRef="r_13"/>
-                <RegionRefIndexed index="8" regionRef="r_14"/>
-                <RegionRefIndexed index="9" regionRef="r_15"/>
-                <RegionRefIndexed index="10" regionRef="r_17"/>
-                <RegionRefIndexed index="11" regionRef="r_18"/>
-                <RegionRefIndexed index="12" regionRef="r_19"/>
-                <RegionRefIndexed index="13" regionRef="r_20"/>
-                <RegionRefIndexed index="14" regionRef="r_37"/>
-                <RegionRefIndexed index="15" regionRef="r_2"/>
-                <RegionRefIndexed index="16" regionRef="r_38"/>
-                <RegionRefIndexed index="17" regionRef="r"/>
-                <RegionRefIndexed index="18" regionRef="r_21"/>
-                <RegionRefIndexed index="19" regionRef="r_9"/>
-                <RegionRefIndexed index="20" regionRef="r_8"/>
-                <RegionRefIndexed index="21" regionRef="r_22"/>
-                <RegionRefIndexed index="22" regionRef="r_23"/>
-                <RegionRefIndexed index="23" regionRef="r_24"/>
-                <RegionRefIndexed index="24" regionRef="r_25"/>
-                <RegionRefIndexed index="25" regionRef="r_26"/>
-                <RegionRefIndexed index="26" regionRef="r_27"/>
-                <RegionRefIndexed index="27" regionRef="r_6"/>
-                <RegionRefIndexed index="28" regionRef="r_39"/>
+            <OrderedGroup id="ro_1797502876911" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_11"/>
+                <RegionRefIndexed index="1" regionRef="r_1"/>
+                <RegionRefIndexed index="2" regionRef="r_41"/>
+                <RegionRefIndexed index="3" regionRef="r_42"/>
+                <RegionRefIndexed index="4" regionRef="tr_1"/>
+                <RegionRefIndexed index="5" regionRef="r_12"/>
+                <RegionRefIndexed index="6" regionRef="r_13"/>
+                <RegionRefIndexed index="7" regionRef="r_14"/>
+                <RegionRefIndexed index="8" regionRef="r_15"/>
+                <RegionRefIndexed index="9" regionRef="r_17"/>
+                <RegionRefIndexed index="10" regionRef="r_18"/>
+                <RegionRefIndexed index="11" regionRef="r_19"/>
+                <RegionRefIndexed index="12" regionRef="r_20"/>
+                <RegionRefIndexed index="13" regionRef="r_37"/>
+                <RegionRefIndexed index="14" regionRef="r_2"/>
+                <RegionRefIndexed index="15" regionRef="r_38"/>
+                <RegionRefIndexed index="16" regionRef="r"/>
+                <RegionRefIndexed index="17" regionRef="r_21"/>
+                <RegionRefIndexed index="18" regionRef="r_9"/>
+                <RegionRefIndexed index="19" regionRef="r_8"/>
+                <RegionRefIndexed index="20" regionRef="r_22"/>
+                <RegionRefIndexed index="21" regionRef="r_23"/>
+                <RegionRefIndexed index="22" regionRef="r_24"/>
+                <RegionRefIndexed index="23" regionRef="r_25"/>
+                <RegionRefIndexed index="24" regionRef="r_26"/>
+                <RegionRefIndexed index="25" regionRef="r_27"/>
+                <RegionRefIndexed index="26" regionRef="r_6"/>
+                <RegionRefIndexed index="27" regionRef="r_39"/>
                 <RegionRefIndexed index="29" regionRef="r_4"/>
                 <RegionRefIndexed index="30" regionRef="r_28"/>
                 <RegionRefIndexed index="31" regionRef="r_29"/>
@@ -100,10 +103,7 @@
                 <RegionRef regionRef="r_9"/>
             </Relation>
         </Relations>
-        <ImageRegion id="r_3" custom="readingOrder {index:0;}">
-            <Coords points="4280,758 6282,758 6287,2167 4280,2221"/>
-        </ImageRegion>
-        <TextRegion id="r_11" custom="readingOrder {index:1;} structure {material:newspaper; change:np-1; type:surface;}">
+        <TextRegion id="r_11" custom="readingOrder {index:0;} structure {material:newspaper; change:np-1; type:surface;}">
             <Coords points="107,116 6672,108 6636,9831 119,9882"/>
             <TextLine id="l_89" custom="readingOrder {index:0;}">
                 <Coords points="4198,775 4317,775 4317,745 4198,745"/>
@@ -130,13 +130,13 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_1" custom="readingOrder {index:2;} structure {change:kk-ink-1; type:add-block;}">
+        <TextRegion id="r_1" custom="readingOrder {index:1;} structure {change:kk-ink-1; type:add-block;}">
             <Coords points="624,232 1927,226 1932,623 619,615"/>
             <TextEquiv>
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_41" custom="readingOrder {index:3;} structure {function:font; change:kk-ink-1; type:metamark;}">
+        <TextRegion id="r_41" custom="readingOrder {index:2;} structure {function:font; change:kk-ink-1; type:metamark;}">
             <Coords points="682,281 941,281 941,461 682,461"/>
             <TextLine id="l_58" custom="readingOrder {index:0;} hi-underline {offset:0; length:3;}">
                 <Coords points="719,385 746,385 762,397 770,389 790,409 829,385 853,409 880,409 880,287 849,279 829,287 719,287"/>
@@ -149,7 +149,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_42" custom="readingOrder {index:4;} structure {change:kk-ink-1; type:paragraph;}">
+        <TextRegion id="r_42" custom="readingOrder {index:3;} structure {change:kk-ink-1; type:paragraph;}">
             <Coords points="693,465 1887,415 1887,590 698,590"/>
             <TextLine id="tr_1_tl_1" custom="readingOrder {index:0;}">
                 <Coords points="676,585 849,609 923,566 1116,613 1293,566 1725,644 1839,601 1847,424 1638,405 1324,456 1155,409 966,507 680,456"/>
@@ -162,7 +162,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion orientation="0.0" id="tr_1" custom="readingOrder {index:5;} structure {level:1; rendition:#center\u0020#large\u0020#bold; cat:main; change:np-1; type:head;}">
+        <TextRegion orientation="0.0" id="tr_1" custom="readingOrder {index:4;} structure {level:1; rendition:#center\u0020#large\u0020#bold; cat:main; change:np-print-01; type:head;}">
             <Coords points="400,730 407,940 2335,957 2345,745"/>
             <TextLine id="tr_1_tl_4" custom="readingOrder {index:0;} deselection {offset:0; length:39;next:del123; part:i; change:kk-ink-2; id:del122;}">
                 <Coords points="432,959 636,919 1253,966 1320,911 1638,963 2255,951 2251,825 2173,805 428,825"/>
@@ -175,7 +175,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_12" custom="readingOrder {index:6;} structure {level:1; rendition:#bold\u0020#center; cat:sub; change:np-1; type:head;}">
+        <TextRegion id="r_12" custom="readingOrder {index:5;} structure {level:1; rendition:#bold\u0020#center; cat:sub; change:np-print-01; type:head;}">
             <Coords points="415,947 2329,957 2329,1170 409,1170"/>
             <TextLine id="tr_1_tl_6" custom="readingOrder {index:0;} deselection {offset:0; length:54; continued:true;part:f; prev:del122; change:kk-ink-2; id:del123;}">
                 <Coords points="413,1080 2294,1080 2294,935 413,943"/>
@@ -195,7 +195,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_13" custom="readingOrder {index:7;} structure {rendition:#indent; change:np-1; type:paragraph;}">
+        <TextRegion id="r_13" custom="readingOrder {index:6;} structure {rendition:#indent; change:np-print-01; type:paragraph;}">
             <Coords points="410,1173 2324,1166 2324,1379 403,1379"/>
             <TextLine id="tr_1_tl_11" custom="readingOrder {index:0;} spacing {offset:10; length:29;} mod-underline {offset:10; length:28;change:kk-ink-2;}">
                 <Coords points="503,1234 2287,1253 2287,1131 2098,1183 1957,1124 1737,1194 1583,1135 1296,1179 1194,1139 1092,1194 911,1131 503,1151"/>
@@ -222,7 +222,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_14" custom="readingOrder {index:8;} structure {change:np-1; type:paragraph-indent;}">
+        <TextRegion id="r_14" custom="readingOrder {index:7;} structure {change:np-print-01; type:paragraph-indent;}">
             <Coords points="406,1384 2329,1378 2329,2621 400,2621"/>
             <TextLine id="l_90" custom="readingOrder {index:0;} add {offset:0; length:2;change:kk-ink-2; place:above; id:1;}">
                 <Coords points="1296,1370 1357,1370 1357,1340 1296,1340"/>
@@ -361,7 +361,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_15" custom="readingOrder {index:9;} structure {change:np-1; type:paragraph-indent;}">
+        <TextRegion id="r_15" custom="readingOrder {index:8;} structure {change:np-1; type:paragraph-indent;}">
             <Coords points="398,2612 2329,2621 2329,3106 389,3106"/>
             <TextLine id="tr_1_tl_60" custom="readingOrder {index:0;}">
                 <Coords points="511,2687 2283,2707 2283,2613 2212,2589 511,2620"/>
@@ -423,7 +423,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_17" custom="readingOrder {index:10;} structure {change:np-1; type:paragraph-indent;}">
+        <TextRegion id="r_17" custom="readingOrder {index:9;} structure {change:np-1; type:paragraph-indent;}">
             <Coords points="384,3096 2327,3106 2327,4072 389,4072"/>
             <TextLine id="tr_1_tl_74" custom="readingOrder {index:0;} add {offset:29; length:4;place:below;} deselection {offset:33; length:31; continued:true;}">
                 <Coords points="526,3194 2271,3171 2275,3057 2047,3112 1748,3049 1603,3108 1328,3041 1120,3123 530,3108"/>
@@ -527,7 +527,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_18" custom="readingOrder {index:11;} structure {type:paragraph-indent;}">
+        <TextRegion id="r_18" custom="readingOrder {index:10;} structure {type:paragraph-indent;}">
             <Coords points="390,4085 2341,4067 2369,6139 436,6180"/>
             <TextLine id="tr_1_tl_112" custom="readingOrder {index:0;}">
                 <Coords points="503,4129 2290,4133 2290,4039 503,4082"/>
@@ -750,7 +750,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_19" custom="readingOrder {index:12;} structure {change:np-1; type:paragraph-indent;}">
+        <TextRegion id="r_19" custom="readingOrder {index:11;} structure {change:np-1; type:paragraph-indent;}">
             <Coords points="432,6175 2369,6145 2387,6767 461,6809"/>
             <TextLine id="tr_1_tl_211" custom="readingOrder {index:0;}">
                 <Coords points="538,6243 2318,6211 2318,6148 2196,6121 1697,6145 1591,6082 1344,6176 542,6176"/>
@@ -819,7 +819,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_20" custom="readingOrder {index:13;} structure {change:np-1; type:paragraph-indent;}">
+        <TextRegion id="r_20" custom="readingOrder {index:12;} structure {change:np-1; type:paragraph-indent;}">
             <Coords points="460,6797 2380,6766 2384,7058 477,7093"/>
             <TextLine id="tr_1_tl_236" custom="readingOrder {index:0;}">
                 <Coords points="558,6871 2294,6840 2345,6765 558,6789"/>
@@ -853,25 +853,25 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_37" custom="readingOrder {index:14;} structure {block-extent:1/3; type:column-block;}">
+        <TextRegion id="r_37" custom="readingOrder {index:13;} structure {block-extent:1/3; type:column-block;}">
             <Coords points="362,3906 361,699 2364,728 2363,2300 2363,4938 2403,7088 444,7119"/>
             <TextEquiv>
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_2" custom="readingOrder {index:15;} structure {change:kk-ink-2; id:qwer; type:add;}">
+        <TextRegion id="r_2" custom="readingOrder {index:14;} structure {change:kk-ink-2; id:qwer; type:add;}">
             <Coords points="4182,684 4335,684 4335,792 4182,792"/>
             <TextEquiv>
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_38" custom="readingOrder {index:16;} structure {block-extent:2/3; type:column-block;}">
+        <TextRegion id="r_38" custom="readingOrder {index:15;} structure {block-extent:2/3; type:column-block;}">
             <Coords points="2349,4605 2337,2294 2353,747 4256,744 4262,1158 4301,2848 4330,4254 4349,5837 4372,7047 2412,7086"/>
             <TextEquiv>
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r" custom="readingOrder {index:17;} structure {part:F; change:np-1; type:paragraph;}">
+        <TextRegion id="r" custom="readingOrder {index:16;} structure {part:F; change:fp-print-01; type:paragraph;}">
             <Coords points="2344,748 4257,748 4257,1254 3683,1266 3416,1255 2940,1283 2359,1297"/>
             <TextLine id="tr_1_tl_2" custom="readingOrder {index:0;} metamark-add {offset:46; length:1;add-id:qwer; change:kk-ink-2;}">
                 <Coords points="2365,868 3108,880 3465,821 4184,872 4212,770 3308,715 2954,794 2746,739 2514,762 2369,699"/>
@@ -926,7 +926,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_21" custom="readingOrder {index:18;} structure {type:paragraph-indent;}">
+        <TextRegion id="r_21" custom="readingOrder {index:17;} structure {change:fp-print-01; type:paragraph-indent;}">
             <Coords points="2357,1291 3425,1260 3659,1269 4250,1258 4246,2249 2357,2249"/>
             <TextLine id="tr_1_tl_14" custom="readingOrder {index:0;}">
                 <Coords points="2467,1355 3092,1359 3343,1304 4212,1332 4212,1265 3854,1222 3646,1281 2467,1281"/>
@@ -1030,13 +1030,13 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_9" custom="readingOrder {index:19;} structure {reason:cut; change:kk-cut-1; id:gap01; type:gap;}">
+        <TextRegion id="r_9" custom="readingOrder {index:18;} structure {reason:cut; change:kk-cut-1; id:gap01; type:gap;}">
             <Coords points="2345,2280 4270,2259 4338,4269 2369,4316"/>
             <TextEquiv>
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_8" custom="readingOrder {index:20;} structure {level:1; rendition:#bold\u0020#center\u0020#large; cat:main; change:np-1; type:head;}">
+        <TextRegion id="r_8" custom="readingOrder {index:19;} structure {level:1; rendition:#bold\u0020#center\u0020#large; cat:main; change:np-print-01; type:head;}">
             <Coords points="2653,4330 4092,4294 4090,4477 2648,4512"/>
             <TextLine id="tr_1_tl_124" custom="readingOrder {index:0;}">
                 <Coords points="2672,4498 2919,4522 3002,4487 3053,4522 3288,4479 3552,4522 3850,4475 4007,4506 4007,4365 3960,4357 2672,4369"/>
@@ -1049,7 +1049,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_22" custom="readingOrder {index:21;} structure {level:2; rendition:#bold\u0020#center; cat:sub; change:np-1; type:head;}">
+        <TextRegion id="r_22" custom="readingOrder {index:20;} structure {level:2; rendition:#bold\u0020#center; cat:sub; change:np-print-01; type:head;}">
             <Coords points="2525,4522 4185,4489 4188,4581 2525,4605"/>
             <TextLine id="tr_1_tl_128" custom="readingOrder {index:0;}">
                 <Coords points="2526,4604 2919,4632 3787,4573 3992,4612 4141,4573 4145,4491 2530,4518"/>
@@ -1062,9 +1062,9 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_23" custom="readingOrder {index:22;} structure {change:np-1; type:byline;}">
+        <TextRegion id="r_23" custom="readingOrder {index:21;} structure {change:np-1; type:byline;}">
             <Coords points="2588,4623 4122,4595 4129,4675 2589,4697"/>
-            <TextLine id="tr_1_tl_132" custom="readingOrder {index:0;}">
+            <TextLine id="tr_1_tl_132" custom="readingOrder {index:0;} hi-spacing {offset:0; length:36;}">
                 <Coords points="2577,4711 4086,4675 4086,4597 2577,4624"/>
                 <Baseline points="2597,4675 2675,4669 2754,4669 2833,4669 2912,4664 2991,4663 3070,4663 3149,4661 3228,4658 3307,4658 3385,4658 3464,4658 3543,4658 3622,4658 3701,4654 3780,4652 3859,4652 3938,4652 4017,4652 4096,4652"/>
                 <TextEquiv>
@@ -1075,7 +1075,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_24" custom="readingOrder {index:23;} structure {change:np-1; type:dateline;}">
+        <TextRegion id="r_24" custom="readingOrder {index:22;} structure {change:fp-print-01; type:dateline;}">
             <Coords points="3555,4695 4213,4686 4208,4767 3556,4772"/>
             <TextLine id="tr_1_tl_138" custom="readingOrder {index:0;}">
                 <Coords points="3544,4773 3917,4773 3948,4746 4023,4762 4043,4742 4117,4773 4188,4758 4192,4675 4058,4671 4023,4703 3948,4679 3740,4703 3666,4675 3548,4675"/>
@@ -1088,7 +1088,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_25" custom="readingOrder {index:24;} structure {change:np-1; type:paragraph-indent;}">
+        <TextRegion id="r_25" custom="readingOrder {index:23;} structure {change:np-1; type:paragraph-indent;}">
             <Coords points="2366,4781 4326,4762 4345,5692 2384,5709"/>
             <TextLine id="tr_1_tl_144" custom="readingOrder {index:0;}">
                 <Coords points="2475,4852 4263,4832 4263,4746 3583,4777 3229,4695 2907,4773 2479,4770"/>
@@ -1192,9 +1192,9 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_26" custom="readingOrder {index:25;} structure {type:paragraph-indent; single-p-article:y;}">
+        <TextRegion id="r_26" custom="readingOrder {index:24;} structure {type:paragraph-indent; single-p-article:y;}">
             <Coords points="2383,5738 4341,5729 4342,6138 2383,6145"/>
-            <TextLine id="tr_1_tl_197" custom="readingOrder {index:0;} hi-bold {offset:0; length:9;}">
+            <TextLine id="tr_1_tl_197" custom="readingOrder {index:0;} seg {offset:0; length:28;cat:run-in-heading;} hi-bold {offset:0; length:9;}">
                 <Coords points="2487,5838 4290,5815 4267,5705 4082,5748 3658,5693 3434,5775 3049,5720 2487,5740"/>
                 <Baseline points="2508,5834 2597,5822 2687,5816 2776,5816 2866,5816 2955,5816 3045,5810 3134,5810 3224,5810 3313,5804 3403,5804 3493,5810 3582,5804 3672,5804 3761,5804 3851,5798 3940,5804 4030,5804 4119,5798 4209,5798 4299,5798"/>
                 <TextEquiv>
@@ -1233,7 +1233,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_27" custom="readingOrder {index:26;} structure {type:paragraph-indent; single-p-article:y;}">
+        <TextRegion id="r_27" custom="readingOrder {index:25;} structure {type:paragraph-indent; single-p-article:y;}">
             <Coords points="2396,6155 4342,6160 4363,7027 2421,7052"/>
             <TextLine id="tr_1_tl_212" custom="readingOrder {index:0;} head-run-in {offset:0; length:33;rendition:bold;}">
                 <Coords points="2518,6262 4294,6239 4294,6164 2754,6172 2656,6113 2518,6168"/>
@@ -1323,7 +1323,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_6" custom="readingOrder {index:27;} structure {cat:fol; change:ar-pencil-1; type:fw;}">
+        <TextRegion id="r_6" custom="readingOrder {index:26;} structure {cat:fol; change:ar-pencil-1; type:fw;}">
             <Coords points="5911,335 6199,335 6199,668 5911,668"/>
             <TextLine id="l_59" custom="readingOrder {index:0;}">
                 <Coords points="5940,613 5964,613 5983,589 6003,601 6019,585 6050,581 6101,621 6145,617 6113,279 6074,271 5987,299 5968,287 5936,322 5913,322"/>
@@ -1336,7 +1336,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_39" custom="readingOrder {index:28;} structure {block-extent:3/3; type:column-block;}">
+        <TextRegion id="r_39" custom="readingOrder {index:27;} structure {block-extent:3/3; type:column-block;}">
             <Coords points="4325,4181 4268,1904 4268,745 6312,736 6320,7065 4364,7057"/>
             <TextLine id="tr_1_tl_109" custom="readingOrder {index:0;}">
                 <Coords points="4636,4082 5956,4058 5956,3996 5771,3968 4636,4007"/>
@@ -1517,6 +1517,9 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
+        <ImageRegion id="r_3" custom="readingOrder {index:28;}">
+            <Coords points="4280,758 6282,758 6287,2167 4280,2221"/>
+        </ImageRegion>
         <TextRegion id="r_4" custom="readingOrder {index:29;} structure {rendition:#center; change:np-1; type:paragraph;}">
             <Coords points="4282,2239 6278,2187 6282,2338 4288,2381"/>
             <TextLine id="tr_1_tl_48" custom="readingOrder {index:0;}">
@@ -1631,7 +1634,7 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_10" custom="readingOrder {index:34;} structure {fixed-lines:y; function:print-instruction; change:kk-ink-2; target:gap01; type:metamark;}">
+        <TextRegion id="r_10" custom="readingOrder {index:34;} structure {fixed-lines:y; change:kk-ink-02; function:print-instruction; target:gap01; type:metamark;}">
             <Coords points="4584,2789 5752,2808 5699,3246 4584,3246"/>
             <TextLine id="l_56" custom="readingOrder {index:0;}">
                 <Coords points="4569,2943 4911,2939 4935,2958 5013,2939 5041,2962 5213,2947 5213,2899 5170,2884 5143,2907 5123,2888 5021,2915 4569,2899"/>
