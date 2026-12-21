@@ -1529,8 +1529,10 @@
   <xsl:variable name="changeScriptMapRTF">
     <my:m code="kk" val="kurrent"/>
     <my:m code="ar" val="latin"/>
+    <my:m code="np-print" val="antiqua"/>
     <my:m code="np" val="black-letter"/>
-    <my:m code="fp" val="antiqua"/>
+    <my:m code="fp-print" val="antiqua"/>
+    <my:m code="fp-pencil" val="latin"/>
     <my:m code="op" val="antiqua"/>
   </xsl:variable>
   <xsl:variable name="changeScriptMap" select="exsl:node-set($changeScriptMapRTF)/my:m"/>
@@ -1543,9 +1545,17 @@
     <xsl:variable name="hasScript" select="boolean($changeScriptMap[contains($rn, concat(' ', @val, ' '))])"/>
     <xsl:value-of select="normalize-space($rendition)"/>
     <xsl:if test="not($hasScript)">
-      <xsl:for-each select="$changeScriptMap[contains($change, @code)]">
+      <!-- ein spezifischerer Code sticht einen kuerzeren, in ihm enthaltenen
+           (np-print vor np): der kuerzere wirkt dann nicht -->
+      <xsl:variable name="hitsRTF">
+        <xsl:for-each select="$changeScriptMap[contains($change, @code)]">
+          <xsl:variable name="c" select="@code"/>
+          <xsl:if test="not($changeScriptMap[contains($change, @code) and @code != $c and contains(@code, $c)])"><xsl:copy-of select="."/></xsl:if>
+        </xsl:for-each>
+      </xsl:variable>
+      <xsl:for-each select="exsl:node-set($hitsRTF)/my:m">
         <xsl:variable name="mapVal" select="@val"/>
-        <xsl:if test="not(preceding-sibling::my:m[@val=$mapVal and contains($change, @code)])">
+        <xsl:if test="not(preceding-sibling::my:m[@val=$mapVal])">
           <xsl:if test="normalize-space($rendition) != '' or position() &gt; 1"><xsl:text> </xsl:text></xsl:if>
           <xsl:value-of select="concat('#', @val)"/>
         </xsl:if>
@@ -1881,19 +1891,19 @@
             </p>
           </sourceDesc>
         </fileDesc>
-        <!-- Abschnitt 9: ein change-Element je distinct change-Wert -->
-        <xsl:if test="$changeValues">
-          <profileDesc>
-            <creation>
-              <listChange>
-                <xsl:for-each select="$changeValues">
-                  <xsl:sort select="@v"/>
-                  <change xml:id="{@v}">[tbd]</change>
-                </xsl:for-each>
-              </listChange>
-            </creation>
-          </profileDesc>
-        </xsl:if>
+        <!-- Abschnitt 9: ein change-Element je distinct change-Wert; profileDesc
+             wird immer angelegt, ohne change-Werte mit einem leeren <change/> -->
+        <profileDesc>
+          <creation>
+            <listChange>
+              <xsl:for-each select="$changeValues">
+                <xsl:sort select="@v"/>
+                <change xml:id="{@v}">[tbd]</change>
+              </xsl:for-each>
+              <xsl:if test="not($changeValues)"><change/></xsl:if>
+            </listChange>
+          </creation>
+        </profileDesc>
       </teiHeader>
 
       <facsimile>
@@ -2048,6 +2058,9 @@
        sind. <metamark>, <gap> und <fw> brauchen das nicht (dürfen direkt neben
        <div> stehen). -->
   <xsl:template name="render-children-text">
+    <!-- true: das umgebende Element (div) traegt die Behelfs-ID der Region schon;
+         das <p> mit dem eigenen Text bekommt sie dann nicht noch einmal -->
+    <xsl:param name="ownIdOnParent" select="false()"/>
     <xsl:param name="id"/>
     <xsl:param name="depth" select="4"/>
     <xsl:param name="ownText" select="false()"/>
@@ -2167,7 +2180,7 @@
           </xsl:when>
           <xsl:when test="$u/@own='yes'">
             <p>
-              <xsl:call-template name="behelfs-id-attr-if-any"><xsl:with-param name="regionId" select="$ownTextRegionId"/></xsl:call-template>
+              <xsl:if test="not($ownIdOnParent)"><xsl:call-template name="behelfs-id-attr-if-any"><xsl:with-param name="regionId" select="$ownTextRegionId"/></xsl:call-template></xsl:if>
               <xsl:call-template name="region-change-attr"><xsl:with-param name="regionId" select="$ownTextRegionId"/></xsl:call-template>
               <xsl:call-template name="rendition-attr-if-any"><xsl:with-param name="value" select="$regions[@id=$ownTextRegionId]/@rendition"/></xsl:call-template>
               <xsl:call-template name="render-lines">
@@ -2614,6 +2627,7 @@
           <xsl:if test="$type='add-block'"><xsl:call-template name="rendition-attr-if-any"><xsl:with-param name="value" select="$region/@rendition"/></xsl:call-template></xsl:if>
           <xsl:call-template name="render-children-text">
             <xsl:with-param name="id" select="$id"/>
+            <xsl:with-param name="ownIdOnParent" select="true()"/>
             <xsl:with-param name="depth" select="$depth + 1"/>
             <xsl:with-param name="ownText" select="$hasOwnTextV='true'"/>
             <xsl:with-param name="ownTextRegionId" select="$id"/>
@@ -4392,7 +4406,7 @@
         </choice>
       </xsl:when>
 
-      <!-- abbr-und (Abschnitt 7): Kuerzel fuer "und" -> <choice><abbr type="brevigraph">[Text]</abbr><corr>und</corr></choice> -->
+      <!-- abbr-und (Abschnitt 7): Kuerzel fuer "und" -> <choice><abbr type="brevigraph">[Text]</abbr><expan>und</expan></choice> -->
       <xsl:when test="$range/@element='choice-abbr-synth'">
         <choice resp="#edHdR">
           <abbr type="brevigraph">
@@ -4415,7 +4429,7 @@
               </xsl:otherwise>
             </xsl:choose>
           </abbr>
-          <corr>und</corr>
+          <expan>und</expan>
         </choice>
       </xsl:when>
 

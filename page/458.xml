@@ -3,8 +3,8 @@
     <Metadata>
         <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=579509:date=12_11_2026_14:32</Creator>
         <Created>2026-11-05T10:12:57.320+01:00</Created>
-        <LastChange>2026-12-21T09:50:20.688+01:00</LastChange>
-        <TranskribusMetadata docId="21018024" pageId="134772386" pageNr="15" tsid="319239678" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=FEOBINLXGLICVGXNAVHQYOXM" xmlUrl="https://files.transkribus.eu/Get?id=DAKDBTPVOCXIBGPNKGPOCLFT" imageId="115672367">
+        <LastChange>2026-12-21T10:47:30.143+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772386" pageNr="15" tsid="319245668" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=FEOBINLXGLICVGXNAVHQYOXM" xmlUrl="https://files.transkribus.eu/Get?id=XLRSMTCCCZNUHBKOUDOMSHDF" imageId="115672367">
             <Property key="mdSetName" value="defaultMdSet"/>
             <Property key="IS" value="trc led, mrk"/>
             <Property key="BO" value="trc, mrk, pfr"/>
@@ -12,7 +12,7 @@
     </Metadata>
     <Page imageFilename="458.jpg" imageWidth="2746" imageHeight="4732">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844435835" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849008087" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r"/>
                 <RegionRefIndexed index="1" regionRef="r_1"/>
                 <RegionRefIndexed index="2" regionRef="r_2"/>
@@ -250,7 +250,7 @@
                     <Unicode>Dschingiskhane flüchten, als die Bravheit des Muſterschülers ſich</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_30" custom="readingOrder {index:29;} metamark-add {offset:41; length:1;change:kk-ink-01; id:doc;}">
+            <TextLine id="l_30" custom="readingOrder {index:29;} metamark-add {offset:41; length:1;add-id:doc; change:kk-ink-01; id:;}">
                 <Coords points="357,3246 495,3274 816,3155 1315,3086 1666,2911 1724,2950 2062,2845 2098,2723 2012,2701 1605,2884 805,3111 390,3130"/>
                 <Baseline points="377,3234 584,3198 691,3167 715,3170 801,3140 942,3129 1007,3084 1050,3093 1113,3064 1255,3047 1308,3032 1346,2993 1411,2982 1452,2957 1562,2942 1582,2917 1670,2892 1788,2858 1880,2831 1909,2803 1995,2785 2049,2744 2098,2743"/>
                 <TextEquiv>

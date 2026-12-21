@@ -3,8 +3,8 @@
     <Metadata>
         <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=265149:date=19_11_2026_10:13</Creator>
         <Created>2026-11-05T10:12:58.860+01:00</Created>
-        <LastChange>2026-12-21T09:50:21.856+01:00</LastChange>
-        <TranskribusMetadata docId="21018024" pageId="134772358" pageNr="25" tsid="319239688" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=HPCQURZVHLUNTQKWTSFGWJXI" xmlUrl="https://files.transkribus.eu/Get?id=SNNQDYPHCBUNVICOESGOUNCN" imageId="115672339">
+        <LastChange>2026-12-21T10:56:55.512+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772358" pageNr="25" tsid="319246760" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=HPCQURZVHLUNTQKWTSFGWJXI" xmlUrl="https://files.transkribus.eu/Get?id=SQWHMKNUGZWSYYZZHBHMOGYK" imageId="115672339">
             <Property key="mdSetName" value="defaultMdSet"/>
             <Property key="IS" value="trc led, mrk"/>
             <Property key="BO" value="trc, mrk, pfr"/>
@@ -13,7 +13,7 @@
     </Metadata>
     <Page imageFilename="468.jpg" imageWidth="2746" imageHeight="4727">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844436153" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849008483" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r_1"/>
                 <RegionRefIndexed index="1" regionRef="r_3"/>
                 <RegionRefIndexed index="2" regionRef="r"/>
@@ -83,7 +83,7 @@
                     <Unicode>daß er mehr getan hat als Autoinsaſſen zum Verwundetentranſport</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_6" custom="readingOrder {index:4;} hi-latin {offset:36; length:8;} subst {offset:36; length:2;} del {offset:36; length:1;id:cri;} add {offset:37; length:1;place:overwritten; id:cri;} hi-latin {offset:55; length:8;}">
+            <TextLine id="r_2_tl_6" custom="readingOrder {index:4;} hi-latin {offset:36; length:8;} subst {offset:36; length:2;} del {offset:36; length:1;id:;} add {offset:37; length:1;place:overwritten; id:;} hi-latin {offset:55; length:8;}">
                 <Coords points="309,907 1730,682 2127,690 2380,640 2391,540 323,796"/>
                 <Baseline points="332,844 468,829 513,823 558,820 602,823 647,820 692,817 737,808 781,802 826,796 871,787 916,781 960,775 1005,769 1050,763 1095,760 1139,757 1184,755 1229,749 1274,746 1319,743 1363,740 1408,734 1453,728 1498,725 1542,716 1587,704 1632,698 1677,689 1721,683 1766,677 1811,674 1856,674 1900,674 1945,668 1990,662 2035,656 2079,647 2124,641 2169,632 2214,629 2259,623 2303,617 2348,611 2393,608"/>
                 <TextEquiv>
@@ -139,11 +139,11 @@
                     <Unicode>erhält, um nur im Nebenamt für Blätter tätig zu sein. Denn das iſt ja</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_15" custom="readingOrder {index:12;} subst-del {offset:0; length:10;add-id:for;} add {offset:11; length:1;place:below; id:for;} metamark-add {offset:25; length:1;add-id:tum; id:;} del {offset:40; length:6;}">
+            <TextLine id="r_2_tl_15" custom="readingOrder {index:12;} subst-del {offset:0; length:10;add-id:for;} metamark-add {offset:23; length:1;add-id:tum; id:;} del {offset:38; length:6;}">
                 <Coords points="270,1756 1836,1502 2121,1439 2135,1365 1939,1328 836,1584 780,1542 468,1629 299,1592"/>
                 <Baseline points="292,1712 301,1709 346,1701 390,1692 435,1686 480,1680 525,1668 569,1659 614,1653 659,1641 704,1635 749,1632 793,1626 838,1623 883,1614 928,1608 972,1602 1017,1596 1062,1587 1107,1578 1151,1575 1196,1572 1241,1563 1286,1545 1330,1533 1375,1524 1420,1515 1465,1507 1510,1501 1554,1495 1599,1489 1644,1489 1689,1477 1733,1471 1778,1465 1823,1462 1868,1450 1912,1438 1957,1432 2002,1423 2047,1414 2091,1405 2136,1405"/>
                 <TextEquiv>
-                    <Unicode>Format des | Blutregenten| vom 15. Juli überſt, daß deſſen Format</Unicode>
+                    <Unicode>Format des Blutregenten| vom 15. Juli überſt, daß deſſen Format</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextLine id="r_2_tl_19" custom="readingOrder {index:13;} add {offset:0; length:19;place:below; id:for;}">
@@ -328,7 +328,7 @@
                     <Unicode>alte Ära doch über Persönlichkeiten</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_89" custom="readingOrder {index:39;} metamark {offset:18; length:1;function:relocation; target:lan;}">
+            <TextLine id="r_2_tl_89" custom="readingOrder {index:39;} metamark-add {offset:18; length:1;add-id:lan;}">
                 <Coords points="1336,4383 2034,4198 2116,4015 1434,4206"/>
                 <Baseline points="1354,4383 1390,4374 1435,4362 1480,4348 1530,4326 1566,4312 1670,4266 1698,4263 1764,4211 1826,4184 1890,4168 1911,4120 1996,4071 2036,4020 2156,3970"/>
                 <TextEquiv>

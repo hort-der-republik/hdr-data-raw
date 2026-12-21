@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../meta/hdr-documentary-schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Diplomatische Transkription: 488.jpg</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>Automatisch erzeugt aus PAGE-XML (eScriptorium-/Transkribus-Export) per XSLT.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>
+              Quelle: 488.jpg.
+              Erstellt: 2026-11-05T10:13:01.497+01:00,
+              zuletzt geaendert: 2026-12-21T09:50:24.701+01:00.
+            </p>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <creation>
+            <listChange>
+               <change/>
+            </listChange>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic url="488.jpg" width="2754px" height="4732px"/>
+      <surface lrx="2754" lry="4732" xml:id="surface_488.jpg">
+         <zone xml:id="zone_r" points="1922,233 2202,233 2202,404 1922,404">
+            <zone type="line"
+                  xml:id="zone_r_tl_1"
+                  points="2041,347 2063,349 2076,338 2103,333 2127,353 2149,355 2149,272 2135,274 2113,260 2087,256 2078,260 2071,256 2065,261 2060,256 2041,258"/>
+         </zone>
+         <zone xml:id="zone_r_1" points="2242,286 2520,286 2520,449 2242,449">
+            <zone type="line"
+                  xml:id="zone_r_1_tl_1"
+                  points="2255,418 2365,428 2403,442 2440,417 2482,422 2489,300 2390,302 2354,289 2317,300 2290,281 2264,281"/>
+         </zone>
+         <zone xml:id="zone_r_2"
+               points="521,3416 355,2619 415,2201 136,743 136,288 1253,350 1382,631 1722,612 1882,1036 1887,1330 1731,1486 2170,2862 2407,3638 2295,4484 2132,4576 1505,4494 419,3805 358,3594">
+            <zone type="line"
+                  xml:id="zone_l"
+                  points="170,431 210,420 239,435 260,428 269,435 281,429 305,435 303,305 285,311 254,292 228,300 199,278 168,272"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_1"
+                  points="137,561 364,548 435,581 698,559 864,488 1148,508 1159,413 963,418 883,369 766,422 402,446 296,503 150,450"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_2"
+                  points="152,689 570,682 1093,572 1235,634 1252,484 894,537 777,514 481,620 159,625"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_3"
+                  points="196,806 428,821 579,758 685,773 998,691 1080,705 1166,680 1175,618 207,726"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_6"
+                  points="265,927 313,927 431,883 504,892 543,881 559,895 610,885 630,768 570,771 468,832 435,815 376,815 333,842 281,826"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_5"
+                  points="1001,760 1011,762 1025,779 1042,775 1075,788 1086,780 1100,793 1117,797 1140,693 1113,689 1075,709 1064,700 1047,704 1018,694"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_4"
+                  points="278,1031 947,901 1076,832 1563,786 1690,735 1709,647 300,928"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_7"
+                  points="274,1106 570,1086 1224,894 1420,901 1442,802 1235,802 1076,888 451,1044 298,1003"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_8"
+                  points="302,1188 477,1181 627,1234 941,1054 1327,1027 1356,903 709,1016 559,1093 325,1086"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_13"
+                  points="457,1270 473,1276 515,1255 521,1265 526,1261 557,1279 561,1287 572,1287 585,1206 577,1204 554,1219 543,1204 508,1230 492,1206 468,1201"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_9"
+                  points="890,1139 934,1131 1014,1093 1033,1111 1042,1106 1076,1115 1091,1031 1014,1060 980,1027 943,1047 936,1036 905,1047"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_11"
+                  points="302,1371 345,1398 563,1356 813,1257 1000,1254 1126,1206 1213,1259 1259,1053 552,1276 331,1268"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_14"
+                  points="338,1522 376,1542 775,1387 1016,1332 1113,1343 1133,1274 1012,1266 877,1334 663,1330 479,1396 426,1358 382,1367"/>
+            <zone type="line"
+                  xml:id="zone_l_2"
+                  points="387,1632 627,1601 1597,1235 1736,1259 1806,1080 1678,1073 879,1404 439,1495"/>
+            <zone type="line"
+                  xml:id="zone_l_3"
+                  points="420,1749 568,1745 1457,1416 1542,1425 1594,1294 1544,1266 786,1561 461,1643"/>
+            <zone type="line"
+                  xml:id="zone_l_4"
+                  points="402,1884 620,1868 1435,1592 1601,1575 1687,1614 1822,1298 753,1692 462,1743"/>
+            <zone type="line"
+                  xml:id="zone_l_1"
+                  points="506,1959 680,1963 1193,1747 1243,1751 1266,1687 1186,1678 656,1870 535,1882"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_28"
+                  points="451,2078 503,2096 740,2061 1135,1924 1193,1966 1259,1793 1135,1780 641,1979 541,1992 497,1957"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_27"
+                  points="499,2208 563,2230 1005,2063 1089,2074 1142,1946 1098,1943 740,2058 557,2069"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_30"
+                  points="514,2295 554,2315 715,2288 1164,2105 1204,2114 1255,1994 1197,1979 545,2220"/>
+            <zone type="line"
+                  xml:id="zone_l_5"
+                  points="534,2412 1469,2160 1515,2193 1608,2003 609,2277"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_36"
+                  points="400,2569 484,2586 1447,2273 1524,2100 541,2423 493,2381"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_35"
+                  points="440,2719 1477,2423 1557,2255 528,2557"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_40"
+                  points="501,2800 616,2796 1427,2571 1502,2414 572,2672"/>
+            <zone type="line"
+                  xml:id="zone_l_6"
+                  points="740,2833 1506,2644 1581,2515 815,2703"/>
+            <zone type="line"
+                  xml:id="zone_l_7"
+                  points="649,3003 1520,2772 1625,2579 753,2811"/>
+            <zone type="line"
+                  xml:id="zone_l_8"
+                  points="550,3147 1449,2878 1517,2719 663,3001 634,2981"/>
+            <zone type="line"
+                  xml:id="zone_l_9"
+                  points="1731,2482 1736,2487 1753,2485 1754,2491 1767,2491 1771,2498 1775,2496 1780,2500 1780,2506 1789,2509 1851,2414 1838,2409 1829,2398 1817,2396 1800,2376"/>
+            <zone type="line"
+                  xml:id="zone_l_10"
+                  points="674,3218 1444,2995 1510,2844 757,3063"/>
+            <zone type="line"
+                  xml:id="zone_l_11"
+                  points="704,3355 1510,3200 1639,2979 839,3145"/>
+            <zone type="line"
+                  xml:id="zone_l_12"
+                  points="810,3399 1579,3216 1683,3019 1033,3187 998,3083"/>
+            <zone type="line"
+                  xml:id="zone_l_13"
+                  points="424,3708 433,3715 442,3745 448,3745 448,3750 461,3748 479,3766 565,3620 537,3618 530,3600 514,3598 510,3589 497,3584"/>
+            <zone type="line"
+                  xml:id="zone_l_14"
+                  points="810,3428 844,3507 1586,3299 1650,3162 832,3388"/>
+            <zone type="line"
+                  xml:id="zone_l_15"
+                  points="771,3653 1711,3448 1846,3215 1034,3406 1000,3286"/>
+            <zone type="line"
+                  xml:id="zone_l_16"
+                  points="1036,3469 1082,3635 1751,3481 1875,3264 1199,3427 1153,3279"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_58"
+                  points="724,3925 764,3942 1676,3699 1789,3487 925,3723 863,3684"/>
+            <zone type="line"
+                  xml:id="zone_l_17"
+                  points="1080,3894 1703,3759 1798,3580 1179,3730"/>
+            <zone type="line"
+                  xml:id="zone_l_18"
+                  points="1228,3763 1274,3929 1913,3799 1985,3688 1173,3849"/>
+            <zone type="line"
+                  xml:id="zone_l_19"
+                  points="1095,4163 1658,4064 1806,3821 1243,3935"/>
+            <zone type="line"
+                  xml:id="zone_l_20"
+                  points="1210,4203 1694,4119 1837,3900 1469,3969 1440,3858"/>
+            <zone type="line"
+                  xml:id="zone_l_21"
+                  points="1294,4271 1716,4212 1901,3944 1555,4002 1535,3922"/>
+            <zone type="line"
+                  xml:id="zone_l_22"
+                  points="1420,4324 1809,4295 2330,3637 2213,3611 2184,3564 2158,3392"/>
+            <zone type="line"
+                  xml:id="zone_l_23"
+                  points="1500,4401 1519,4410 1769,4379 1996,4070 1765,4099 1753,4057"/>
+            <zone type="line"
+                  xml:id="zone_l_24"
+                  points="1679,4417 1725,4459 1727,4474 1776,4494 2010,4190 1999,4174 1985,4176 1979,4163 1908,4123"/>
+            <zone type="line"
+                  xml:id="zone_l_25"
+                  points="1828,4472 1857,4479 1866,4496 1924,4501 1959,4529 2230,4178 2200,4152 2177,4152 2166,4126 2118,4092"/>
+            <zone type="line"
+                  xml:id="zone_l_26"
+                  points="2001,4505 2010,4514 2029,4516 2047,4536 2208,4348 2200,4342 2195,4320 2173,4306"/>
+            <zone type="line"
+                  xml:id="zone_l_27"
+                  points="2113,4521 2122,4530 2125,4561 2133,4567 2244,4432 2237,4426 2233,4413 2217,4410 2209,4402"/>
+         </zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body>
+         <div facs="#surface_488.jpg">
+            <p facs="#zone_r">
+               <lb facs="#zone_r_tl_1"/>21
+            </p>
+            <p facs="#zone_r_1">
+               <lb facs="#zone_r_1_tl_1"/>240
+            </p>
+            <p facs="#zone_r_2">
+               <lb facs="#zone_l"/>C
+               <lb facs="#zone_r_2_tl_1"/>Denn woran sie die Reichspost
+               <lb facs="#zone_r_2_tl_2"/>nicht erinnerte die k das kannige
+               <lb facs="#zone_r_2_tl_3"/>die Erfolgungen solcher Forderungen
+               <lb facs="#zone_r_2_tl_6"/>fangestens, dess
+               <lb facs="#zone_r_2_tl_5"/>seit
+               <lb facs="#zone_r_2_tl_4"/>fangsstellend, das sie die Erde Samuel Weibergedacht
+               <lb facs="#zone_r_2_tl_7"/>hat, nicht erinnert, ist die Tatsache,
+               <lb facs="#zone_r_2_tl_8"/>daß sich die Reichspost gedacht hat
+               <lb facs="#zone_r_2_tl_13"/>nus
+               <lb facs="#zone_r_2_tl_9"/>seit Tomat
+               <lb facs="#zone_r_2_tl_11"/>der das dahler ganz anders
+               <lb facs="#zone_r_2_tl_14"/>geartete Dillen einen
+               <lb facs="#zone_l_2"/>begrühterogständene veröschigt hat. Waar die: Wien
+               <lb facs="#zone_l_3"/>Undessen bezeigt, xxx xxx d
+               <lb facs="#zone_l_4"/>das in großdrucken große anhaltige begeren zu
+               <lb facs="#zone_l_1"/>blüfft, so mühle 7,
+               <lb facs="#zone_r_2_tl_28"/>wenn ich sicher aufste,
+               <lb facs="#zone_r_2_tl_27"/>sagt der Gewinnst noch
+               <lb facs="#zone_r_2_tl_30"/>dula isam spiritus
+               <lb facs="#zone_l_5"/>ahnbruch wir, sie zu einem
+               <lb facs="#zone_r_2_tl_36"/>wie sie zu der Pension kommen werden.
+               <lb facs="#zone_r_2_tl_35"/>ich an Ihr Lithupsfälle, dann wie sie sondern
+               <lb facs="#zone_r_2_tl_40"/>4 kommt Söner, denn nicht nicht
+               <lb facs="#zone_l_6"/>Kokst, daraus auch die
+               <lb facs="#zone_l_7"/>hope och selvst afplichtet
+               <lb facs="#zone_l_8"/>diese Pension ist nämmehr, vor dem
+               <lb facs="#zone_l_9"/>a
+               <lb facs="#zone_l_10"/>Südelandischen verbrennten
+               <lb facs="#zone_l_11"/>„Filosia“ fel – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – – –
+               <lb facs="#zone_l_12"/>plorin l. Spanien, zu verleitet.
+               <lb facs="#zone_l_13"/>pili
+               <lb facs="#zone_l_14"/>Ich dürfte statt nennen wir ein
+               <lb facs="#zone_l_15"/>e
+               <lb facs="#zone_l_16"/>1. Ueber das Mihrth der heusut, daß er nicht
+               <lb facs="#zone_r_2_tl_58"/>e
+               <lb facs="#zone_l_17"/>die diese für von diesen Hauptschulden
+               <lb facs="#zone_l_18"/>einige Leben. Die ich zu einem
+               <lb facs="#zone_l_19"/>überrascht mich als ein
+               <lb facs="#zone_l_20"/>dem Inventar des
+               <lb facs="#zone_l_21"/>Leistungen
+               <lb facs="#zone_l_22"/>und die eines Reklums-Kreis.
+               <lb facs="#zone_l_23"/>da er dog tilsen m. m.
+               <lb facs="#zone_l_24"/>bekennet aan,
+               <lb facs="#zone_l_25"/>einer begleitet
+               <lb facs="#zone_l_26"/>in Ulli
+               <lb facs="#zone_l_27"/>rede,
+            </p>
+         </div>
+      </body>
+   </text>
+</TEI>

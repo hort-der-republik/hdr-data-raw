@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../meta/hdr-documentary-schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Diplomatische Transkription: 456.jpg</title>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0003-3487-3611">Isabella Schwentner</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/trc">Transkription</resp>
+               <resp ref="http://id.loc.gov/vocabulary/relators/led">Hauptverantwortliche:r</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0003-3487-3611">Isabella Schwentner</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/mrk">Markup</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/trc">Transkription</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/mrk">Markup</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/pfr">Korrektur und Nachbearbeitung</resp>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Automatisch erzeugt aus PAGE-XML (eScriptorium-/Transkribus-Export) per XSLT.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>
+              Quelle: 456.jpg.
+              Erstellt: 2026-11-05T10:12:57.003+01:00,
+              zuletzt geaendert: 2026-12-21T10:47:43.210+01:00.
+            </p>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <creation>
+            <listChange>
+               <change xml:id="ar-fol-01">[tbd]</change>
+               <change xml:id="kk-ink-01">[tbd]</change>
+            </listChange>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic url="456.jpg" width="2754px" height="4723px"/>
+      <surface xml:id="surface_r_3" points="81,83 2645,83 2645,4608 81,4608">
+         <zone xml:id="zone_r_1" points="1723,199 1896,199 1896,449 1723,449">
+            <zone type="line"
+                  xml:id="zone_l"
+                  points="1735,398 1790,401 1827,380 1843,396 1853,385 1866,385 1866,225 1853,225 1832,210 1811,220 1782,249 1764,249 1754,257 1735,254"/>
+         </zone>
+         <zone xml:id="zone_r_2" points="2226,167 2539,167 2539,371 2226,371">
+            <zone type="line"
+                  xml:id="zone_l_1"
+                  points="2223,367 2291,372 2315,388 2341,364 2388,380 2427,354 2511,364 2511,186 2464,181 2438,197 2422,181 2341,178 2254,228 2223,225"/>
+         </zone>
+         <zone xml:id="zone_r"
+               points="388,1727 180,655 192,350 1070,289 1286,191 1678,346 1833,585 2344,656 2448,1133 2430,1872 2356,2169 1659,2317 1506,2434 490,2645 332,2321">
+            <zone type="line"
+                  xml:id="zone_l_2"
+                  points="1187,304 1224,299 1242,312 1274,299 1298,315 1305,301 1332,304 1368,291 1363,194 1337,191 1332,199 1316,199 1284,183 1266,197 1248,183 1232,199 1216,197 1182,212"/>
+            <zone type="line"
+                  xml:id="zone_l_3"
+                  points="186,532 270,548 359,485 448,482 519,543 655,480 828,514 886,464 999,506 1101,464 1332,488 1657,440 1625,354 818,406 566,349 485,398 191,383"/>
+            <zone type="line"
+                  xml:id="zone_l_4"
+                  points="176,626 1505,540 1507,477 1405,456 1182,506 1043,474 917,537 674,488 524,550 414,506 265,550 183,522"/>
+            <zone type="line"
+                  xml:id="zone_l_5"
+                  points="212,765 372,716 446,758 529,716 571,758 668,716 729,750 844,676 1064,695 1562,632 1662,663 1672,556 1533,527 1431,574 223,624"/>
+            <zone type="line"
+                  xml:id="zone_l_6"
+                  points="254,849 1402,726 1840,758 1851,624 925,679 726,750 265,729"/>
+            <zone type="line"
+                  xml:id="zone_l_7"
+                  points="286,931 624,941 1568,797 1921,828 2142,737 2288,768 2299,647 1460,786 1279,739 1109,823 889,771 291,873"/>
+            <zone type="line"
+                  xml:id="zone_l_8"
+                  points="280,1051 933,1022 1138,941 1646,891 1756,928 1890,865 2029,907 2173,878 2186,744 1903,828 291,946"/>
+            <zone type="line"
+                  xml:id="zone_l_9"
+                  points="278,1156 440,1182 553,1119 1180,1046 1277,1101 1856,959 2189,975 2204,847 2029,904 1837,875 1730,946 1345,920 957,1035 831,996 291,1054"/>
+            <zone type="line"
+                  xml:id="zone_l_10"
+                  points="322,1274 1093,1145 1193,1206 1615,1075 2047,1038 2097,1077 2110,988 1869,959 1321,1088 1182,1046 815,1088 535,1198 338,1151"/>
+            <zone type="line"
+                  xml:id="zone_l_11"
+                  points="362,1347 907,1305 1046,1237 1392,1229 1615,1151 1911,1159 2071,1122 2084,1038 1476,1098 1190,1201 920,1164 813,1222 372,1261"/>
+            <zone type="line"
+                  xml:id="zone_l_12"
+                  points="320,1460 739,1397 828,1450 1630,1250 2315,1214 2417,1190 2435,1075 1751,1151 1573,1242 1313,1195 993,1311 336,1342"/>
+            <zone type="line"
+                  xml:id="zone_l_13"
+                  points="388,1557 813,1557 972,1486 1038,1523 1229,1434 2094,1321 2157,1261 2060,1203 1971,1261 1872,1222 1756,1282 1248,1313 834,1447 404,1463"/>
+            <zone type="line"
+                  xml:id="zone_l_14"
+                  points="401,1696 708,1691 1135,1552 1311,1568 1646,1463 1916,1450 2170,1376 2184,1305 2024,1353 1969,1313 1780,1413 1224,1429 999,1531 422,1583"/>
+            <zone type="line"
+                  xml:id="zone_l_15"
+                  points="401,1840 896,1712 1520,1664 2045,1484 2270,1549 2309,1353 1644,1463 1376,1568 1117,1570 941,1654 427,1696"/>
+            <zone type="line"
+                  xml:id="zone_l_16"
+                  points="844,1788 886,1785 899,1801 912,1798 936,1819 978,1793 986,1803 1004,1788 1020,1788 1028,1725 1004,1720 988,1727 972,1712 941,1714 928,1725 917,1714 891,1712 865,1733 852,1733"/>
+            <zone type="line"
+                  xml:id="zone_l_17"
+                  points="401,1955 1096,1864 2068,1599 2223,1615 2241,1531 2063,1510 1699,1628 1405,1651 938,1819 831,1780 427,1832"/>
+            <zone type="line"
+                  xml:id="zone_l_18"
+                  points="1958,1720 1971,1722 1990,1709 2003,1727 2031,1730 2060,1767 2084,1761 2115,1777 2147,1657 2131,1649 2115,1654 2100,1630 2055,1649 1979,1628"/>
+            <zone type="line"
+                  xml:id="zone_l_19"
+                  points="412,2058 852,2029 1101,1914 1256,1948 1835,1788 1966,1793 1979,1725 1549,1722 1083,1872 912,1866 537,1963 435,1937"/>
+            <zone type="line"
+                  xml:id="zone_l_20"
+                  points="341,2202 556,2197 870,2079 1187,2079 1641,1927 2181,1874 2194,1803 2026,1769 1607,1837 503,2081 370,2042"/>
+            <zone type="line"
+                  xml:id="zone_l_21"
+                  points="493,2257 1523,2107 2163,1927 2401,1937 2417,1853 1644,1924 1182,2073 865,2081 506,2181"/>
+            <zone type="line"
+                  xml:id="zone_l_22"
+                  points="367,2362 750,2354 1292,2189 1730,2157 1945,2060 2291,2029 2307,1953 2194,1924 742,2265 485,2294 393,2239"/>
+            <zone type="line"
+                  xml:id="zone_l_23"
+                  points="425,2495 613,2506 1714,2218 1898,2246 2123,2163 2283,2241 2315,2079 2241,2034 2034,2100 1948,2060 1727,2160 750,2354 453,2354"/>
+            <zone type="line"
+                  xml:id="zone_l_24"
+                  points="469,2577 755,2608 1035,2477 1502,2417 1526,2296 1290,2315 621,2506 490,2469"/>
+         </zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body>
+         <div facs="#surface_r_3">
+            <fw facs="#zone_r_1" change="#kk-ink-01" type="fol" rendition="#kurrent">
+               <lb facs="#zone_l"/><hi rendition="#underline">6a</hi>
+            </fw>
+            <fw facs="#zone_r_2" change="#ar-fol-01" type="fol" rendition="#latin">
+               <lb facs="#zone_l_1"/>224
+            </fw>
+            <p change="#kk-ink-01" facs="#zone_r" part="M" rendition="#kurrent">
+               <lb facs="#zone_l_2"/>
+               <lb facs="#zone_l_3"/>ſich einer Ziviliſation berühmt. <choice resp="#edHdR"><sic>„</sic><corr type="emen"/></choice><metamark function="addition" change="#kk-ink-01" rendition="#kurrent"/><add facs="#zone_l_2" xml:id="add-0456-0001" place="above" change="#kk-ink-01" rendition="#kurrent">Soll ihn</add><choice resp="#edHdR"><sic>Kopfloſigkeit“</sic><corr type="emen">„Kopfloſigkeit“</corr></choice>
+               <lb facs="#zone_l_4"/><del change="#kk-ink-01">XXX</del> entſchuldigen, dann hinreichend
+               <lb facs="#zone_l_5"/>Grund zur <seg xml:id="seg-0456-0001" type="transposition" change="#kk-ink-01" rendition="#transposition-sign">Buße</seg><seg xml:id="seg-0456-0002" type="transposition" change="#kk-ink-01" rendition="#transposition-sign">, </seg><seg xml:id="seg-0456-0003" type="transposition" change="#kk-ink-01" rendition="#transposition-sign">Demut</seg><listTranspose><transpose><ptr target="#seg-0456-0003"/><ptr target="#seg-0456-0002"/><ptr target="#seg-0456-0001"/></transpose></listTranspose> und <del change="#kk-ink-01">XXXeit</del> Opferung
+               <lb facs="#zone_l_6"/>der Verantwortlichen. Aber das für eine Tat des Grauens,
+               <lb facs="#zone_l_7"/>vor der ſelbst das Maſſacer von Dinan, mit zehn Verſailles nicht
+               <lb facs="#zone_l_8"/>genug gebüßt, an Ehre, Raiſon und Menſchlichkeit gewinnt, die
+               <lb facs="#zone_l_9"/>Täter dekoriert werden, Kriegshelden in neuer Adjuſtierung,
+               <lb facs="#zone_l_10"/>deren aktiver Anteil durch Zeugenausſagen bewieſen iſt,
+               <lb facs="#zone_l_11"/>und denen der Eifer, das an der Front Verſäumte auf der
+               <lb facs="#zone_l_12"/>Ringſtraße nachzuholen, den Abſcheu einer republikaniſchen Gemeinſchaft
+               <lb facs="#zone_l_13"/>ſichern müßte; daß höchſte Würdenträger, deren Stirn kein
+               <lb facs="#zone_l_14"/>Geiſtesblitz erhellt, des Einfalls habhaft wurden, die Ehren des
+               <lb facs="#zone_l_15"/>Freiſtaats für <subst change="#kk-ink-01"><del>ſeine</del><add facs="#zone_l_16" xml:id="add-0456-0002" place="below" rendition="#kurrent">deſſen</add></subst> Proſtituierung zur Freistatt der Menſchenjagd
+               <lb facs="#zone_l_16"/>
+               <lb facs="#zone_l_17"/>auszuteilen und deren Opfer die Milde zu verſagen, der <metamark function="addition" change="#kk-ink-01" rendition="#kurrent"/><add facs="#zone_l_18" xml:id="add-0456-0003" place="below" change="#kk-ink-01" rendition="#kurrent">großen</add> Trauer
+               <lb facs="#zone_l_18"/>
+               <lb facs="#zone_l_19"/>den <del change="#kk-ink-01"><unclear reason="illegible" cert="low" resp="#edHdR">Kranz XXX</unclear></del> Kranz, dem himmelſtürmenden
+               <lb facs="#zone_l_20"/>Schmerz den einen letzten Gruß – das mit lebendigen Nerven zu
+               <lb facs="#zone_l_21"/>erleben iſt wohl die quälendſte Zumutung, die dieſes unreine
+               <lb facs="#zone_l_22"/>Staatsweſen jemals an die Menschen geſtellt hat, die durch den Zufall
+               <lb facs="#zone_l_23"/>ihrer Geburt ihm verbunden sind und den Zufall ihres Sterbens ihm
+               <lb facs="#zone_l_24"/>biſher nicht zu verdanken hatten. <metamark function="continued-text" change="#kk-ink-01" rendition="#kurrent"><g ref="#intervention"/></metamark>
+            </p>
+         </div>
+      </body>
+   </text>
+</TEI>

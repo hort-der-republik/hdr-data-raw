@@ -3,8 +3,8 @@
     <Metadata>
         <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=265149:date=09_11_2026_13:59</Creator>
         <Created>2026-11-05T10:12:55.850+01:00</Created>
-        <LastChange>2026-12-21T09:50:19.154+01:00</LastChange>
-        <TranskribusMetadata docId="21018024" pageId="134772381" pageNr="5" tsid="319239667" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=JOCBQKQBGENOZPUNWGMDHQKK" xmlUrl="https://files.transkribus.eu/Get?id=CBPTGVRLTJDSGLCWAPKCTIBN" imageId="115672362">
+        <LastChange>2026-12-21T10:32:20.637+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772381" pageNr="5" tsid="319244453" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=JOCBQKQBGENOZPUNWGMDHQKK" xmlUrl="https://files.transkribus.eu/Get?id=OTLUPBITOSNLIRNGGWPOEMZN" imageId="115672362">
             <Property key="mdSetName" value="defaultMdSet"/>
             <Property key="IS" value="trc led, mrk"/>
             <Property key="BO" value="trc, mrk, pfr"/>
@@ -12,7 +12,7 @@
     </Metadata>
     <Page imageFilename="448.jpg" imageWidth="2750" imageHeight="4732">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844435190" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849007768" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r_3"/>
                 <RegionRefIndexed index="1" regionRef="r"/>
                 <RegionRefIndexed index="2" regionRef="r_1"/>
@@ -305,7 +305,7 @@
                     <Unicode>Erbarmungslosigkeit</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_36" custom="readingOrder {index:36;} subst {offset:0; length:14; continued:true;change:kk-ink-01;} add {offset:0; length:14;place:inline;} del {offset:15; length:2;change:kk-ink-01;} subst {offset:22; length:18;change:kk-ink-01; id:tri;} del {offset:22; length:8;} add {offset:31; length:9;place:inline; id:tri;}">
+            <TextLine id="l_36" custom="readingOrder {index:36;} subst {offset:0; length:14; continued:true;change:kk-ink-01;} add {offset:0; length:14;place:inline;} del {offset:15; length:2;change:kk-ink-01;} subst {offset:22; length:18;change:kk-ink-01; id:;} del {offset:22; length:8;} add {offset:31; length:9;place:inline; id:tri;}">
                 <Coords points="393,3323 961,3154 1202,3154 2171,2820 2407,2800 2421,2730 2281,2702 1472,2989 430,3180"/>
                 <Baseline points="421,3281 591,3221 754,3194 886,3168 1137,3107 1296,3070 1507,3022 1634,2989 1757,2950 1845,2926 2004,2875 2076,2841 2256,2802 2418,2779"/>
                 <TextEquiv>

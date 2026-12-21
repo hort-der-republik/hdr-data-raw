@@ -3,12 +3,12 @@
     <Metadata>
         <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=579509:date=19_11_2026_11:53</Creator>
         <Created>2026-11-05T10:13:00.146+01:00</Created>
-        <LastChange>2026-12-21T09:50:23.238+01:00</LastChange>
-        <TranskribusMetadata docId="21018024" pageId="134772397" pageNr="35" tsid="319239699" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=PIOONSLICSGHVJHMBWMFLEPJ" xmlUrl="https://files.transkribus.eu/Get?id=HLBRLLTWXVBWPZREHBLSSKOW" imageId="115672378"/>
+        <LastChange>2026-12-21T11:03:16.803+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772397" pageNr="35" tsid="319247123" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=PIOONSLICSGHVJHMBWMFLEPJ" xmlUrl="https://files.transkribus.eu/Get?id=CJADNBUGDPFMBVGSYOFBVGFI" imageId="115672378"/>
     </Metadata>
     <Page imageFilename="478.jpg" imageWidth="2742" imageHeight="4732">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844436541" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849008823" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r"/>
                 <RegionRefIndexed index="1" regionRef="r_2"/>
                 <RegionRefIndexed index="2" regionRef="r_1"/>
@@ -113,7 +113,7 @@
                     <Unicode>keinen Gebrauch machen und die darum brachliegt, und verſichere Herrn</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_1" custom="readingOrder {index:11;} hi-latin {offset:0; length:7;} subst {offset:27; length:12;} del {offset:34; length:2;} add {offset:37; length:2;place:overwritten; id:exe;} abbr-und {offset:67; length:1;}">
+            <TextLine id="l_1" custom="readingOrder {index:11;} hi-latin {offset:0; length:7;} subst {offset:34; length:5;} del {offset:34; length:2;} add {offset:37; length:2;place:overwritten; id:exe;} abbr-und {offset:67; length:1;}">
                 <Coords points="315,1512 703,1539 1072,1398 2132,1229 2229,1202 2244,1132 2187,1097 983,1326 544,1475 325,1457"/>
                 <Baseline points="328,1513 361,1513 406,1513 450,1513 495,1510 540,1501 585,1495 629,1489 674,1480 719,1468 764,1462 809,1450 853,1430 898,1418 943,1412 988,1403 1032,1397 1077,1391 1122,1379 1167,1370 1212,1361 1256,1355 1301,1349 1346,1337 1391,1328 1436,1319 1480,1310 1525,1304 1570,1298 1615,1289 1659,1280 1704,1268 1749,1256 1794,1247 1839,1244 1883,1241 1928,1235 1973,1227 2018,1221 2062,1215 2107,1212 2137,1167 2182,1173 2227,1182 2239,1182"/>
                 <TextEquiv>
@@ -218,7 +218,7 @@
                     <Unicode>gewährleiſten, wenn man nicht gerade über die Ringſtraße geht,</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_37" custom="readingOrder {index:26;} subst {offset:3; length:6;} del {offset:7; length:1;} add {offset:8; length:1;}">
+            <TextLine id="r_2_tl_37" custom="readingOrder {index:26;} subst {offset:7; length:2;} del {offset:7; length:1;} add {offset:8; length:1;}">
                 <Coords points="462,3076 1318,2885 1586,2753 1837,2698 1857,2634 1733,2619 1328,2780 484,3001"/>
                 <Baseline points="476,3072 566,3054 617,3045 662,3036 707,3021 752,3003 797,2991 841,2979 886,2967 931,2955 976,2934 1021,2919 1065,2910 1110,2895 1155,2880 1200,2866 1244,2854 1290,2837 1337,2821 1382,2815 1427,2800 1471,2788 1516,2767 1561,2755 1606,2740 1650,2725 1695,2710 1740,2704 1785,2695 1830,2686 1848,2683"/>
                 <TextEquiv>

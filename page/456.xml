@@ -3,8 +3,8 @@
     <Metadata>
         <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=579509:date=12_11_2026_14:32</Creator>
         <Created>2026-11-05T10:12:57.003+01:00</Created>
-        <LastChange>2026-12-21T09:50:20.495+01:00</LastChange>
-        <TranskribusMetadata docId="21018024" pageId="134772385" pageNr="13" tsid="319239676" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=UCGFCVMMEJITKYGIVYDGTCQI" xmlUrl="https://files.transkribus.eu/Get?id=ICCFPAYEFCJZJWGGEHJUAGCY" imageId="115672366">
+        <LastChange>2026-12-21T10:47:43.210+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772385" pageNr="13" tsid="319245695" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=UCGFCVMMEJITKYGIVYDGTCQI" xmlUrl="https://files.transkribus.eu/Get?id=ZMAHWMRPXYAVPQXRQUIARWEO" imageId="115672366">
             <Property key="mdSetName" value="defaultMdSet"/>
             <Property key="IS" value="trc led, mrk"/>
             <Property key="BO" value="trc, mrk, pfr"/>
@@ -12,7 +12,7 @@
     </Metadata>
     <Page imageFilename="456.jpg" imageWidth="2754" imageHeight="4723">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844435733" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849008023" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r_1"/>
                 <RegionRefIndexed index="1" regionRef="r_2"/>
                 <RegionRefIndexed index="2" regionRef="r"/>
@@ -54,7 +54,7 @@
                     <Unicode>Soll ihn</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_3" custom="readingOrder {index:1;} sic {offset:33; length:1;cat:emen;} metamark-add {offset:34; length:1;change:kk-ink-01; id:kop;} sic {offset:35; length:14;cat:emen; correction:„Kopfloſigkeit“;}">
+            <TextLine id="l_3" custom="readingOrder {index:1;} sic {offset:33; length:1;cat:emen;} metamark-add {offset:34; length:1;add-id:kop; change:kk-ink-01; id:;} sic {offset:35; length:14;cat:emen; correction:„Kopfloſigkeit“;}">
                 <Coords points="186,532 270,548 359,485 448,482 519,543 655,480 828,514 886,464 999,506 1101,464 1332,488 1657,440 1625,354 818,406 566,349 485,398 191,383"/>
                 <Baseline points="203,472 386,469 722,469 873,469 902,448 1151,449 1269,446 1664,434"/>
                 <TextEquiv>

@@ -757,7 +757,10 @@
             den für seinen Inhalt Verantwortlichen.</desc>
           <classes />
           <content autoPrefix="true">
-            <elementRef key="title" minOccurs="1" maxOccurs="1" />
+            <sequence>
+              <elementRef key="title" minOccurs="1" maxOccurs="1"/>
+              <elementRef key="respStmt" minOccurs="0" maxOccurs="unbounded"/>
+            </sequence>
           </content>
         </elementSpec>
         <elementSpec xmlns:sch="http://purl.oclc.org/dsdl/schematron" xmlns:xi="http://www.w3.org/2001/XInclude" rend="change" module="header" xml:id="gi-publicationStmt" ident="publicationStmt" ns="http://www.tei-c.org/ns/1.0">

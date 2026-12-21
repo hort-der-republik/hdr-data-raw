@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../meta/hdr-documentary-schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Diplomatische Transkription: 478.jpg</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>Automatisch erzeugt aus PAGE-XML (eScriptorium-/Transkribus-Export) per XSLT.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>
+              Quelle: 478.jpg.
+              Erstellt: 2026-11-05T10:13:00.146+01:00,
+              zuletzt geaendert: 2026-12-21T11:03:16.803+01:00.
+            </p>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <creation>
+            <listChange>
+               <change/>
+            </listChange>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic url="478.jpg" width="2742px" height="4732px"/>
+      <surface lrx="2742" lry="4732" xml:id="surface_478.jpg">
+         <zone xml:id="zone_r" points="2040,168 2197,168 2197,364 2040,364">
+            <zone type="line"
+                  xml:id="zone_l"
+                  points="2056,285 2073,293 2085,288 2098,303 2108,300 2118,308 2152,285 2167,288 2185,161 2170,156 2152,164 2145,156 2130,154 2083,181 2070,179"/>
+         </zone>
+         <zone xml:id="zone_r_2"
+               points="450,3148 312,2162 253,1514 200,449 290,244 1828,148 1889,353 2143,410 2109,671 2380,768 2325,1007 2138,2220 2196,2944 2507,2961 2513,3122 2327,3298 2467,4425 2075,4580 922,4326 603,3952">
+            <zone type="line"
+                  xml:id="zone_r_2_tl_1"
+                  points="305,348 665,375 859,323 1080,367 1534,261 1805,293 1830,164 1725,134 1221,226 1102,179 752,184 665,248 449,226 310,273"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_2"
+                  points="223,501 767,492 993,422 1797,375 1805,293 1539,258 1030,375 854,325 636,387 236,385"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_3"
+                  points="233,616 467,648 596,571 1090,568 1214,506 1547,474 1554,412 1455,380 1169,412 1067,459 688,477 586,529 246,499"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_4"
+                  points="246,762 524,685 797,715 928,636 1447,628 1698,521 2046,524 2041,400 1862,472 1705,442 1455,546 1239,501 1090,568 864,549 673,648 261,645"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_5"
+                  points="303,822 616,834 1730,640 1956,668 1966,586 1847,526 1532,568 1442,628 1264,613 442,780 385,735 313,762"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_6"
+                  points="271,938 901,896 1072,829 1348,844 1539,770 1904,740 1914,665 1728,640 1373,745 1162,722 879,804 784,767 606,854 288,822"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_7"
+                  points="395,1030 1127,921 1321,943 1916,799 2003,819 2021,712 1539,770 1259,874 1058,839 909,911 410,933"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_8"
+                  points="305,1144 462,1169 740,1067 1529,988 1830,886 2023,874 2103,931 2294,871 2311,770 2172,735 1405,931 325,1030"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_9"
+                  points="266,1226 568,1236 722,1167 1028,1159 1837,983 1882,1030 2011,1008 2018,874 1346,1038 745,1065 576,1172 281,1137"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_10"
+                  points="295,1355 866,1313 1206,1194 2041,1055 2051,1008 1882,1030 1835,986 889,1209 315,1249"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_11"
+                  points="261,1457 638,1445 993,1313 1467,1271 1807,1167 2145,1169 2167,1048 1077,1229 854,1323 283,1343"/>
+            <zone type="line"
+                  xml:id="zone_l_1"
+                  points="315,1512 703,1539 1072,1398 2132,1229 2229,1202 2244,1132 2187,1097 983,1326 544,1475 325,1457"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_14"
+                  points="285,1653 613,1651 804,1549 923,1574 1341,1430 2053,1328 2068,1251 988,1422 705,1537 544,1499 305,1557"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_15"
+                  points="300,1777 926,1668 1375,1514 1696,1507 1976,1410 2046,1452 2068,1355 1338,1430 807,1636 330,1636"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_16"
+                  points="293,1909 1949,1514 2140,1549 2165,1442 1974,1418 1403,1569 1343,1529 727,1733 323,1770"/>
+            <zone type="line"
+                  xml:id="zone_l_2"
+                  points="348,1956 750,1926 998,1827 1281,1792 1413,1708 1837,1703 1961,1666 1986,1564 1656,1591 434,1904 370,1864"/>
+            <zone type="line"
+                  xml:id="zone_l_5"
+                  points="353,2080 760,2023 1499,1785 2182,1698 2204,1609 2021,1611 1765,1713 1410,1708 961,1882 380,1959"/>
+            <zone type="line"
+                  xml:id="zone_l_4"
+                  points="328,2175 551,2185 725,2088 1117,2036 1475,1887 1991,1817 1984,1720 1507,1782 1149,1929 948,1934 631,2090 586,2053 350,2088"/>
+            <zone type="line"
+                  xml:id="zone_l_3"
+                  points="370,2264 1020,2155 1420,1996 1974,1899 2085,1859 2108,1770 951,2083 712,2095 549,2185 392,2170"/>
+            <zone type="line"
+                  xml:id="zone_l_7"
+                  points="380,2401 2085,1959 2103,1897 1787,1912 804,2224 420,2254"/>
+            <zone type="line"
+                  xml:id="zone_l_6"
+                  points="385,2492 712,2445 1869,2068 2103,2063 2132,1956 745,2339 425,2356"/>
+            <zone type="line"
+                  xml:id="zone_l_8"
+                  points="405,2567 839,2490 1874,2175 2036,2204 2078,2056 2023,2028 710,2448 432,2475"/>
+            <zone type="line"
+                  xml:id="zone_l_9"
+                  points="434,2651 628,2671 1864,2306 1889,2217 1807,2195 514,2592 462,2559"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_32"
+                  points="489,2778 1864,2398 1864,2336 1681,2339 1117,2552 966,2542 631,2669 524,2651"/>
+            <zone type="line"
+                  xml:id="zone_l_10"
+                  points="439,2865 693,2860 1822,2485 2056,2453 2078,2371 1984,2353 1348,2579 1231,2577 757,2773 477,2743"/>
+            <zone type="line"
+                  xml:id="zone_l_11"
+                  points="516,3001 1316,2780 1755,2594 2046,2609 2090,2460 1678,2542 1221,2741 561,2857"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_37"
+                  points="462,3076 1318,2885 1586,2753 1837,2698 1857,2634 1733,2619 1328,2780 484,3001"/>
+            <zone type="line"
+                  xml:id="zone_l_12"
+                  points="576,3180 626,3215 1701,2825 2063,2753 2108,2617 2043,2599 809,3044 626,3034"/>
+            <zone type="line"
+                  xml:id="zone_l_14"
+                  points="524,3322 591,3339 1584,2964 1956,2902 2003,2766 1701,2823 628,3215 573,3178"/>
+            <zone type="line"
+                  xml:id="zone_l_13"
+                  points="658,3401 708,3418 1606,3068 1979,2972 1984,2847 931,3217 715,3245"/>
+            <zone type="line"
+                  xml:id="zone_l_15"
+                  points="623,3500 708,3538 2063,3073 2123,2919 861,3376 660,3406"/>
+            <zone type="line"
+                  xml:id="zone_l_16"
+                  points="544,3662 2028,3200 2073,3071 708,3538 601,3490"/>
+            <zone type="line"
+                  xml:id="zone_l_18"
+                  points="678,3724 1415,3538 2100,3279 2341,3351 2475,2999 1512,3386 730,3587"/>
+            <zone type="line"
+                  xml:id="zone_l_19"
+                  points="735,3801 1182,3731 1941,3436 1964,3366 1912,3339 1413,3557 1003,3664 777,3669"/>
+            <zone type="line"
+                  xml:id="zone_l_20"
+                  points="608,3937 849,3925 1338,3783 2073,3503 2100,3423 1909,3428 1179,3734 765,3806 660,3778"/>
+            <zone type="line"
+                  xml:id="zone_l_17"
+                  points="782,4024 1179,3967 1979,3624 2222,3575 2284,3418 1090,3868 827,3912"/>
+            <zone type="line"
+                  xml:id="zone_l_21"
+                  points="832,4158 1226,4054 1969,3763 2105,3746 2160,3783 2242,3575 2125,3572 1189,3965 886,4017"/>
+            <zone type="line"
+                  xml:id="zone_l_22"
+                  points="899,4240 1048,4238 1979,3888 2013,3796 1966,3763 1189,4084 943,4121"/>
+            <zone type="line"
+                  xml:id="zone_l_23"
+                  points="1147,4265 1308,4250 2046,3970 2167,3994 2262,3781 1204,4136"/>
+            <zone type="line"
+                  xml:id="zone_l_25"
+                  points="1251,4362 1653,4250 1966,4118 2073,4114 2123,3989 2090,3965 2006,3979 1296,4245"/>
+            <zone type="line"
+                  xml:id="zone_r_2_tl_84"
+                  points="1485,4439 2038,4253 2093,4270 2170,4099 2152,4086 1671,4243 1569,4255"/>
+            <zone type="line"
+                  xml:id="zone_l_24"
+                  points="1723,4449 1750,4459 2125,4349 2197,4364 2311,4151 1812,4282"/>
+            <zone type="line"
+                  xml:id="zone_l_26"
+                  points="1879,4511 1904,4531 2130,4456 2162,4454 2192,4483 2299,4277 2257,4272 2006,4329 1984,4310"/>
+            <zone type="line"
+                  xml:id="zone_l_27"
+                  points="2073,4540 2093,4555 2219,4536 2289,4550 2398,4359 2381,4347 2339,4347 2199,4377 2167,4372"/>
+         </zone>
+         <zone xml:id="zone_r_1" points="2214,247 2606,247 2606,467 2214,467">
+            <zone type="line"
+                  xml:id="zone_r_1_tl_1"
+                  points="2222,452 2279,447 2291,457 2309,447 2329,457 2418,405 2430,417 2497,417 2497,278 2443,293 2406,268 2378,278 2356,261 2304,295 2281,283 2222,293"/>
+         </zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body>
+         <div facs="#surface_478.jpg">
+            <p facs="#zone_r">
+               <lb facs="#zone_l"/><hi rendition="#underline">16</hi>
+            </p>
+            <p facs="#zone_r_2">
+               <lb facs="#zone_r_2_tl_1"/>anbellen? „<del>Und</del> „Ja, Herr!“ Und der Wicht lief
+               <lb facs="#zone_r_2_tl_2"/>vor dem Köter: da konnteſt du das große Bild des
+               <lb facs="#zone_r_2_tl_3"/>Anſehens erblicken; dem Hund im Amt
+               <lb facs="#zone_r_2_tl_4"/>gehorcht man.“ Ich weiß aber freilich nicht, ob der Obmann der
+               <lb facs="#zone_r_2_tl_5"/>Vereinigung der Konzeptsbeamten der Polizeidirektion Wien,
+               <lb facs="#zone_r_2_tl_6"/>namens der Organiſation ſämtlicher Beamtenkategorien
+               <lb facs="#zone_r_2_tl_7"/>dieſer Polizeidirektion, <hi rendition="#latin">Shakespeare</hi> für befugt hält, in dieſer
+               <lb facs="#zone_r_2_tl_8"/>Beziehung als Dolmetſch des Willens der Wiener Bevölkerung aufzutreten.
+               <lb facs="#zone_r_2_tl_9"/>Wiewohl ich der letzte bin, der dazu geneigt iſt, ſo tue ich es
+               <lb facs="#zone_r_2_tl_10"/>mit der Kraft, von der ſo viele, die in Betracht kämen,
+               <lb facs="#zone_r_2_tl_11"/>keinen Gebrauch machen und die darum brachliegt, und verſichere Herrn
+               <lb facs="#zone_l_1"/><hi rendition="#latin">Schober</hi>, daſs ihn auch die Exekuti<subst><del>on</del>i<add xml:id="add-0478-0001" place="overwritten">ve</add></subst> der bürgerlichen Inſtinkte <choice resp="#edHdR"><abbr type="brevigraph">u</abbr><expan>und</expan></choice> dem
+               <lb facs="#zone_r_2_tl_14"/>Lebensgebiet, wo noch der feilſte Sklavenſinn vom „benützen“
+               <lb facs="#zone_r_2_tl_15"/>zu ſprechen wagt – ich meine nicht das der <del>Journaliſten, ſondern</del> der
+               <lb facs="#zone_r_2_tl_16"/>Journaliſten, ſondern der <del>anderen Proſtituier</del> nützlicheren Proſtituirten –,
+               <lb facs="#zone_l_2"/>in meinen Augen amtsunwürdig macht. Aber durch welche
+               <lb facs="#zone_l_5"/>ſeiner Handlungen <choice resp="#edHdR"><abbr type="brevigraph">u</abbr><expan>und</expan></choice> welche ſeine Unterlaſſungen wäre er es nicht?
+               <lb facs="#zone_l_4"/>Seine Syſteme, die Bemäntelung des Kulutrwidrigſten durch die
+               <lb facs="#zone_l_3"/>rechtſchaffene Auſrede <del>zu</del> in welcher ſeiner mannigfachen Agenden
+               <lb facs="#zone_l_7"/>hätte es ſich nicht ſchon allzulange bewährt? Seine Geſchicklichkeit,
+               <lb facs="#zone_l_6"/>ſo unter der Hand, die die andere wäſcht, und hinter demokratiſchen
+               <lb facs="#zone_l_8"/>Vorwänden die Republik in einen Obrigkeitsſtaat zu verwandeln,
+               <lb facs="#zone_l_9"/>worin <del>XXXXX</del> als Kaiſererſatz der Polizeipräſident
+               <lb facs="#zone_r_2_tl_32"/>fungirt; ſein Talent, <del>XuX</del> fünfundachtzig Tote <choice resp="#edHdR"><abbr type="brevigraph">u</abbr><expan>und</expan></choice>
+               <lb facs="#zone_l_10"/>tauſend Gefangene zu machen <choice resp="#edHdR"><abbr type="brevigraph">u</abbr><expan>und</expan></choice> doch die Sicherheit der Republik zu
+               <lb facs="#zone_l_11"/>gewährleiſten, wenn man nicht gerade über die Ringſtraße geht,
+               <lb facs="#zone_r_2_tl_37"/>in jede<subst><del>m</del><add>r</add></subst> anderen Ära, in jedem anderen Staat
+               <lb facs="#zone_l_12"/>hätte es ihn problematiſch gemacht. <del>In auſ</del> Im heutigen
+               <lb facs="#zone_l_14"/>Öſterreich wird er es nicht einmal durch die Verſicherung der
+               <lb facs="#zone_l_13"/>Herrn <hi rendition="#latin">Seipel</hi>, daſs die Polizeidirektion der Hort der
+               <lb facs="#zone_l_15"/>republikaniſchen Ordnung ſei. Wäre es wahr, so müſste ein
+               <lb facs="#zone_l_16"/>Parlament Mann für Mann Selbstmord begehen, weil
+               <lb facs="#zone_l_18"/>der ſchmächligste Sachverhalt, der je <del>ein Staatswe</del> ein Staatswesen
+               <lb facs="#zone_l_19"/><del>eine Staatsehre</del> befleckt hat: daſs es der
+               <lb facs="#zone_l_20"/><del>einen</del> Inſtitution, die auf Taſchendiebe und Schnellfahrer
+               <lb facs="#zone_l_17"/>aufzupaſſen hat, doch ein Maſſaker unter <del><unclear reason="illegible" cert="high" resp="#edHdR">Straßengängern</unclear></del>
+               <lb facs="#zone_l_21"/>Paſſanten gelingt, die republikanische Ehre zu retten,
+               <lb facs="#zone_l_22"/><del>zu XXX</del> von regierungswegen beſtätigt
+               <lb facs="#zone_l_23"/>wurde. Wäre es wahr, so könnte es doch
+               <lb facs="#zone_l_25"/>nur als der ingrimmigſte Hohn
+               <lb facs="#zone_r_2_tl_84"/>gemeint sein. Aber es
+               <lb facs="#zone_l_24"/>ist brav <choice resp="#edHdR"><abbr type="brevigraph">u</abbr><expan>und</expan></choice> rechtſchaffen
+               <lb facs="#zone_l_26"/>gemeint, wie
+               <lb facs="#zone_l_27"/><del>eX</del> eben,
+            </p>
+            <p facs="#zone_r_1">
+               <lb facs="#zone_r_1_tl_1"/>235
+            </p>
+         </div>
+      </body>
+   </text>
+</TEI>

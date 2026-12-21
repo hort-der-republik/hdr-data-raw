@@ -3,8 +3,8 @@
     <Metadata>
         <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=579509:date=12_11_2026_14:34</Creator>
         <Created>2026-11-05T10:12:56.689+01:00</Created>
-        <LastChange>2026-12-21T09:50:20.179+01:00</LastChange>
-        <TranskribusMetadata docId="21018024" pageId="134772384" pageNr="11" tsid="319239674" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=ANONRNFJMPSISURNBBFGTWCY" xmlUrl="https://files.transkribus.eu/Get?id=PPVHDRBAPYSAHSWZGIHQJBJM" imageId="115672365">
+        <LastChange>2026-12-21T11:19:48.289+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772384" pageNr="11" tsid="319248715" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=ANONRNFJMPSISURNBBFGTWCY" xmlUrl="https://files.transkribus.eu/Get?id=MUCDKFETLLVUVHHVBKAFVPGK" imageId="115672365">
             <Property key="mdSetName" value="defaultMdSet"/>
             <Property key="IS" value="trc led, mrk"/>
             <Property key="BO" value="trc, mrk, pfr"/>
@@ -12,7 +12,7 @@
     </Metadata>
     <Page imageFilename="454.jpg" imageWidth="2746" imageHeight="4727">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844435587" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849007961" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r_5"/>
                 <RegionRefIndexed index="1" regionRef="r_1"/>
                 <RegionRefIndexed index="2" regionRef="r"/>
@@ -82,7 +82,7 @@
                     <Unicode>keiner dieſer Wichte, von Dreyfuss bis</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_2" custom="readingOrder {index:2;} hi {offset:0; length:5;rend:latin;} hi {offset:10; length:8;rend:latin;} del {offset:20; length:3;change:kk-ink-01;}">
+            <TextLine id="l_2" custom="readingOrder {index:2;} hi-latin {offset:0; length:5;} hi-latin {offset:10; length:8;} del {offset:20; length:3;change:kk-ink-01;}">
                 <Coords points="210,597 1450,419 1464,323 1149,399 1127,365 937,391 813,461 583,445 510,493 476,464 224,504"/>
                 <Baseline points="231,564 397,550 451,535 492,533 544,518 790,504 878,478 1121,449 1170,437 1461,395"/>
                 <TextEquiv>

@@ -3,12 +3,12 @@
     <Metadata>
         <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=579509:date=19_11_2026_12:07</Creator>
         <Created>2026-11-05T10:13:00.650+01:00</Created>
-        <LastChange>2026-12-21T09:50:23.749+01:00</LastChange>
-        <TranskribusMetadata docId="21018024" pageId="134772399" pageNr="39" tsid="319239703" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=NAHESKIAKTQIWUTHJKXABMFB" xmlUrl="https://files.transkribus.eu/Get?id=ZPRNBUMQOPIRBTJHQFUZVVXT" imageId="115672380"/>
+        <LastChange>2026-12-21T10:45:15.011+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772399" pageNr="39" tsid="319245477" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=NAHESKIAKTQIWUTHJKXABMFB" xmlUrl="https://files.transkribus.eu/Get?id=OLKFBPOQNPIPQJLXIQUOZWWL" imageId="115672380"/>
     </Metadata>
     <Page imageFilename="482.jpg" imageWidth="2754" imageHeight="4727">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844436669" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849008867" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r"/>
                 <RegionRefIndexed index="1" regionRef="r_1"/>
                 <RegionRefIndexed index="2" regionRef="r_2"/>
@@ -112,7 +112,7 @@
                     <Unicode>feſteſte</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_2" custom="readingOrder {index:10;} metamark-add {offset:61; length:1;id:erl;}">
+            <TextLine id="l_2" custom="readingOrder {index:10;} metamark-add {offset:61; length:1;add-id:erl; id:;}">
                 <Coords points="323,1409 1166,1348 2124,1118 2359,1132 2389,958 1102,1281 1003,1233 459,1329 342,1292"/>
                 <Baseline points="337,1405 340,1405 384,1393 429,1387 474,1381 519,1375 564,1375 608,1372 653,1369 698,1354 743,1348 787,1339 832,1336 877,1333 922,1330 966,1327 1011,1324 1056,1319 1101,1316 1145,1313 1190,1310 1235,1304 1280,1298 1324,1289 1369,1280 1414,1268 1459,1259 1504,1250 1520,1235 1548,1208 1593,1202 1638,1199 1683,1196 1727,1187 1772,1178 1817,1175 1862,1166 1906,1157 1951,1148 1996,1139 2127,1086 2172,1089 2217,1083 2262,1083 2306,1083 2351,1089 2372,1095"/>
                 <TextEquiv>

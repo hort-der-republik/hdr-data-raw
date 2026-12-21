@@ -132,8 +132,8 @@ Wenn del oder deselection über id/next verbunden sind, aber unterschiedliche ch
 - `sic` (mit correction) → `<choice resp="#edHdR"><sic>[Textknoten]</sic><corr type="[cat des sic, sonst emen]">[Wert aus correction]</corr></choice>`
   - `choice` bekommt immer `resp="#edHdR"`; der `cat`-Wert des `sic`-Blocks wird als `@type` an `corr` übernommen, ohne `cat` ist `type="emen"` (Default).
   - `choice`, `sic` und `corr` bekommen kein `@change` (und damit auch keine change-abhängige rendition).
-- `abbr-und` → `<choice resp="#edHdR"><abbr type="brevigraph">[Textknoten]</abbr><corr>und</corr></choice>`
-  - wie bei `sic`: `choice` bekommt immer `resp="#edHdR"`; `choice`, `abbr` und `corr` bekommen kein `@change`.
+- `abbr-und` → `<choice resp="#edHdR"><abbr type="brevigraph">[Textknoten]</abbr><expan>und</expan></choice>`
+  - wie bei `sic`: `choice` bekommt immer `resp="#edHdR"`; `choice`, `abbr` und `expan` bekommen kein `@change`.
 - `metamark` (mit function, target, id, corresp) → `<metamark function="..." target="[siehe ID-Regeln]" xml:id="[siehe ID-Regeln]" corresp="[siehe ID-Regeln]">`
 
 - `head-run-in` → `<seg type="head-run-in">`, ggf. auch rendition übernehmen
@@ -289,7 +289,7 @@ Leere Teile und überzählige Leerzeichen werden ignoriert; ein unbekanntes Roll
 
 Vorläufiger Mechanismus:
 ### 1. In tei:teiHeader
-Für jeden distinct-value aus den change-Werten (ggf. auch mehrere, leerzeichengetrennte Werte möglich!) im Dokument wird in teiHeader/profileDesc/changeList ein change-Element angelegt, der den value als xml:id hat. Textknoten: "[tbd]"
+Für jeden distinct-value aus den change-Werten (ggf. auch mehrere, leerzeichengetrennte Werte möglich!) im Dokument wird in teiHeader/profileDesc/changeList ein change-Element angelegt, der den value als xml:id hat. Textknoten: "[tbd]". `profileDesc/creation/listChange` wird immer angelegt; gibt es im Dokument keinen change-Wert, enthält es ein leeres `<change/>`.
 ### 2. Element in tei:text
 #### change selbst
 In den jeweiligen Elementen werden die change-Werte (ggf. auch mehrere pro Attribut!) beibehalten, davor aber jeweils ein # eingefügt
@@ -305,9 +305,15 @@ ar - latin
 
 np - black-letter
 
-fp - antiqua
+np-print - antiqua
+
+fp-print - antiqua
+
+fp-pencil - latin
 
 op - antiqua
+
+Ein spezifischerer Wert sticht einen kürzeren, in ihm enthaltenen: `np-print-01` bekommt nur `#antiqua`, nicht zusätzlich `#black-letter`. (Reines `fp` ohne `-print`/`-pencil` erzeugt keine rendition mehr.)
 
 Sonderfall `subst`: Hat ein `subst` direkte Kinder `add` und `del`, trägt **nur das `subst`** ein `@change`; `add` und `del` verlieren ihres. Der Wert: der des `subst`; hat das `subst` keinen, der des `add`; hat auch das keinen, der des `del` (im Zweifel sticht also `subst` vor `add` vor `del`). Das `subst` selbst bekommt keine change-abhängige rendition, nur das `add` darin, abgeleitet aus diesem Wert.
 

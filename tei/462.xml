@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../meta/hdr-documentary-schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Diplomatische Transkription: 462.jpg</title>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0003-3487-3611">Isabella Schwentner</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/trc">Transkription</resp>
+               <resp ref="http://id.loc.gov/vocabulary/relators/led">Hauptverantwortliche:r</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0003-3487-3611">Isabella Schwentner</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/mrk">Markup</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/trc">Transkription</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/mrk">Markup</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/pfr">Korrektur und Nachbearbeitung</resp>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Automatisch erzeugt aus PAGE-XML (eScriptorium-/Transkribus-Export) per XSLT.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>
+              Quelle: 462.jpg.
+              Erstellt: 2026-11-05T10:12:58.008+01:00,
+              zuletzt geaendert: 2026-12-21T09:50:21.256+01:00.
+            </p>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <creation>
+            <listChange>
+               <change xml:id="ar-pencil-01">[tbd]</change>
+               <change xml:id="kk-ink-01">[tbd]</change>
+            </listChange>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic url="462.jpg" width="2746px" height="4723px"/>
+      <surface xml:id="surface_r_3" points="83,75 2631,78 2640,4590 91,4582">
+         <zone xml:id="zone_r" points="776,189 1038,189 1038,368 776,368">
+            <zone type="line"
+                  xml:id="zone_l"
+                  points="769,362 786,362 843,322 908,322 920,310 957,319 968,308 994,322 1022,319 1022,151 997,151 948,182 917,171 877,188 863,174 849,177 812,211 769,211"/>
+         </zone>
+         <zone xml:id="zone_r_1" points="2288,131 2571,131 2571,307 2288,307">
+            <zone type="line"
+                  xml:id="zone_l_1"
+                  points="2281,288 2321,282 2355,305 2372,308 2383,296 2406,310 2440,276 2455,276 2474,296 2509,299 2509,125 2460,131 2446,117 2415,148 2358,128 2329,148 2306,131 2281,140"/>
+         </zone>
+         <zone xml:id="zone_r_2"
+               points="261,817 262,369 678,345 710,451 2241,281 2261,359 2609,325 2563,609 1908,746 1817,1089 331,1369">
+            <zone type="line"
+                  xml:id="zone_l_2"
+                  points="262,495 299,493 313,510 353,495 370,515 447,495 507,515 544,484 587,490 632,450 661,453 672,333 578,305 433,379 271,370"/>
+            <zone type="line"
+                  xml:id="zone_l_3"
+                  points="256,641 484,675 1036,535 1928,484 2193,404 2204,325 1145,404 769,530 672,481 413,564 271,527"/>
+            <zone type="line"
+                  xml:id="zone_l_4"
+                  points="265,780 1330,589 2463,493 2549,467 2560,379 2309,345 1956,476 1139,587 917,552 589,666 285,646"/>
+            <zone type="line"
+                  xml:id="zone_l_5"
+                  points="279,868 396,886 518,812 675,837 943,735 1056,769 1751,629 1717,572 1515,607 1447,575 1148,669 940,635 638,755 584,720 293,780"/>
+            <zone type="line"
+                  xml:id="zone_l_6"
+                  points="282,999 1404,760 1572,789 1800,689 1951,718 2369,624 2452,538 2198,592 1982,521 1096,780 914,752 305,874"/>
+            <zone type="line"
+                  xml:id="zone_l_7"
+                  points="515,1011 538,1019 607,994 621,997 646,980 681,1008 712,1005 720,908 698,908 646,943 635,934 624,943 604,937 521,943"/>
+            <zone type="line"
+                  xml:id="zone_l_9"
+                  points="353,1216 464,1242 681,1150 735,1190 1019,1079 1136,1116 1671,948 1794,982 1820,854 1731,823 1415,954 1153,962 783,1076 373,1125"/>
+            <zone type="line"
+                  xml:id="zone_l_8"
+                  points="288,1128 427,1130 695,1056 1074,1014 1088,931 960,897 675,999 535,1019 433,988 305,1028"/>
+            <zone type="line"
+                  xml:id="zone_l_10"
+                  points="325,1310 470,1341 669,1259 797,1284 1398,1199 1595,1119 1754,1136 1774,1031 1578,977 1156,1119 965,1105 738,1185 692,1159 476,1239 339,1236"/>
+         </zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body>
+         <div facs="#surface_r_3">
+            <fw facs="#zone_r" change="#kk-ink-01" type="fol" rendition="#kurrent">
+               <lb facs="#zone_l"/><metamark function="intervention" change="#kk-ink-01" rendition="#kurrent"><g ref="#intervention"/></metamark> <hi rendition="#underline">8a</hi>
+            </fw>
+            <fw facs="#zone_r_1" change="#ar-pencil-01" type="fol" rendition="#latin">
+               <lb facs="#zone_l_1"/>227
+            </fw>
+            <div xml:id="div-0462-0001" facs="#zone_r_2" type="add-block">
+               <p change="#kk-ink-01" rendition="#kurrent">
+                  <lb facs="#zone_l_2"/><del change="#kk-ink-01">XXXXX XXXX XX</del>
+                  <lb facs="#zone_l_3"/>Als ob ſtatt der verſagten Milde die Salbe der <del change="#kk-ink-01">Einfalt</del> Einfalt
+                  <lb facs="#zone_l_4"/><del change="#kk-ink-01">duXXXX</del>  auf die Wunden gelegt <del change="#kk-ink-01">würden, haben wir</del> werden ſollte, haben wir
+                  <lb facs="#zone_l_5"/>täglich Sätze zu hören bekommen, <del change="#kk-ink-01">von denen XXX</del>
+                  <lb facs="#zone_l_6"/><subst change="#kk-ink-01"><del>XXXXXX XXXXX ihX</del><!-- unresolved add-id:  (keine Region mit dieser Behelfs-ID im Export) --></subst> Sprecher <del change="#kk-ink-01">XXXXXXXX XXXXXX der uXXXXX XXX</del> unvermittelt
+                  <lb facs="#zone_l_7"/><add xml:id="add-0462-0001" place="below" change="#kk-ink-01" rendition="#kurrent">deren</add>
+                  <lb facs="#zone_l_9"/>von den kurzen Hoſen der Achzigerjahre zu den
+                  <lb facs="#zone_l_8"/><del change="#kk-ink-01">XXXX XXXX der kurzen Hoſen X</del>
+                  <lb facs="#zone_l_10"/>langen Bärten der Gegenwart gelangt ſcheinen.
+               </p>
+            </div>
+         </div>
+      </body>
+   </text>
+</TEI>

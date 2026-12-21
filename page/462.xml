@@ -13,7 +13,7 @@
     </Metadata>
     <Page imageFilename="462.jpg" imageWidth="2746" imageHeight="4723">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844435918" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849008177" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r_3"/>
                 <RegionRefIndexed index="1" regionRef="r"/>
                 <RegionRefIndexed index="2" regionRef="r_1"/>

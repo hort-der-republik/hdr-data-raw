@@ -3,8 +3,8 @@
     <Metadata>
         <Creator>Transkribus</Creator>
         <Created>2026-11-05T10:12:55.565+01:00</Created>
-        <LastChange>2026-12-21T09:50:18.966+01:00</LastChange>
-        <TranskribusMetadata docId="21018024" pageId="134772260" pageNr="3" tsid="319239665" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=FDJUUITDVSKQHTBLDAGPCWMH" xmlUrl="https://files.transkribus.eu/Get?id=TSVODMBLIQXIURSNEFKGWTJK" imageId="115672241">
+        <LastChange>2026-12-21T10:51:32.128+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772260" pageNr="3" tsid="319246199" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=FDJUUITDVSKQHTBLDAGPCWMH" xmlUrl="https://files.transkribus.eu/Get?id=GDAQVBKWSNWRNJVRQDPLBCGO" imageId="115672241">
             <Property key="mdSetName" value="defaultMdSet"/>
             <Property key="IS" value="trc led, mrk"/>
             <Property key="BO" value="trc, mrk, pfr"/>
@@ -12,7 +12,7 @@
     </Metadata>
     <Page imageFilename="446.jpg" imageWidth="2750" imageHeight="4723">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844435083" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849007604" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r"/>
                 <RegionRefIndexed index="1" regionRef="r_1"/>
                 <RegionRefIndexed index="2" regionRef="r_4"/>
@@ -313,7 +313,7 @@
                     <Unicode>es möge ja überzeugt ſein, daß dieſe die moraliſchen Einſchießpatronen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_37" custom="readingOrder {index:37;} add {offset:66; length:4;change:kk-ink-01;} metamark-add {offset:71; length:1;add-id:asd; change:kk-ink-01;}">
+            <TextLine id="l_37" custom="readingOrder {index:37;} add {offset:66; length:4;change:kk-ink-01; place:inline;} metamark-add {offset:71; length:1;add-id:asd; change:kk-ink-01;}">
                 <Coords points="407,4227 484,4204 523,4193 586,4174 683,4175 760,4152 842,4143 936,4123 1033,4099 1088,4078 1222,4056 1344,4040 1396,4015 1498,4016 1532,4007 1570,4004 1611,4005 1657,3962 1736,3949 1786,3911 1830,3903 1874,3870 1954,3859 2041,3832 2145,3802 2278,3730 2314,3730 2338,3696 2401,3674 2391,3646 2320,3672 2299,3701 2271,3701 2134,3774 2032,3803 1947,3830 1863,3842 1818,3876 1774,3884 1724,3921 1644,3935 1600,3977 1569,3974 1527,3977 1494,3986 1389,3986 1335,4011 1218,4026 1080,4049 1024,4070 929,4094 837,4113 754,4123 679,4145 582,4144 515,4164 476,4175 398,4198"/>
                 <Baseline points="407,4227 484,4204 523,4193 586,4174 683,4175 760,4152 842,4143 936,4123 1033,4099 1088,4078 1222,4056 1344,4040 1396,4015 1498,4016 1532,4007 1570,4004 1611,4005 1657,3962 1736,3949 1786,3911 1830,3903 1874,3870 1954,3859 2041,3832 2145,3802 2278,3730 2314,3730 2338,3696 2401,3674"/>
                 <TextEquiv>
@@ -338,16 +338,16 @@
                 <Unicode></Unicode>
             </TextEquiv>
         </TextRegion>
-        <TextRegion id="r_3" custom="readingOrder {index:4;} structure {change:kk-ink-01; type:add;}">
+        <TextRegion id="r_3" custom="readingOrder {index:4;} structure {change:kk-ink-01; id:asd; type:add;}">
             <Coords points="1932,4132 2255,3985 2335,4009 2398,4063 2475,4227 1975,4312"/>
-            <TextLine id="l_40" custom="readingOrder {index:0;} add {offset:0; length:11; continued:true;place:below; id:asd;}">
+            <TextLine id="l_40" custom="readingOrder {index:0;}">
                 <Coords points="2035,4160 2137,4143 2190,4110 2317,4096 2314,4066 2180,4082 2126,4115 2030,4130"/>
                 <Baseline points="2035,4160 2137,4143 2190,4110 2317,4096"/>
                 <TextEquiv>
                     <Unicode>Blatt eines</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_41" custom="readingOrder {index:1;} add {offset:0; length:15; continued:true;place:below; id:asd;}">
+            <TextLine id="l_41" custom="readingOrder {index:1;}">
                 <Coords points="2041,4274 2094,4253 2171,4227 2202,4205 2270,4191 2364,4156 2395,4158 2397,4128 2360,4126 2262,4162 2190,4177 2157,4200 2084,4225 2030,4246"/>
                 <Baseline points="2041,4274 2094,4253 2171,4227 2202,4205 2270,4191 2364,4156 2395,4158"/>
                 <TextEquiv>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../meta/hdr-documentary-schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Diplomatische Transkription: 480.jpg</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>Automatisch erzeugt aus PAGE-XML (eScriptorium-/Transkribus-Export) per XSLT.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>
+              Quelle: 480.jpg.
+              Erstellt: 2026-11-05T10:13:00.417+01:00,
+              zuletzt geaendert: 2026-12-21T09:50:23.406+01:00.
+            </p>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <creation>
+            <listChange>
+               <change/>
+            </listChange>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic url="480.jpg" width="2762px" height="4715px"/>
+      <surface lrx="2762" lry="4715" xml:id="surface_480.jpg">
+         <zone xml:id="zone_r" points="1730,176 1956,176 1956,380 1730,380">
+            <zone type="line"
+                  xml:id="zone_l_18"
+                  points="1750,323 1782,318 1804,338 1828,343 1838,336 1850,348 1874,353 1909,345 1911,177 1894,182 1872,170 1860,182 1850,173 1828,182 1753,170"/>
+         </zone>
+         <zone xml:id="zone_r_2"
+               points="231,1353 234,1184 301,1007 165,881 147,278 1073,229 1318,441 1602,520 1711,661 2268,700 2374,1080 2029,1258 1992,1676 2370,1701 2368,1830 1882,2034 1271,2230 483,2330 380,2123 413,1613">
+            <zone type="line"
+                  xml:id="zone_l"
+                  points="165,396 725,425 778,382 970,423 1092,396 1101,229 1011,212 749,294 666,263 579,309 173,289"/>
+            <zone type="line"
+                  xml:id="zone_l_1"
+                  points="170,566 360,598 608,523 858,540 1126,479 1203,506 1216,389 1070,372 938,450 873,423 700,455 559,399 182,469"/>
+            <zone type="line"
+                  xml:id="zone_l_2"
+                  points="168,707 192,722 229,700 272,715 331,681 370,693 442,661 479,669 486,588 416,593 377,613 343,586 270,591 233,562 209,576 180,566"/>
+            <zone type="line"
+                  xml:id="zone_l_3"
+                  points="280,761 479,790 647,725 817,756 1033,671 1512,644 1532,515 1255,511 1043,605 844,574 717,656 289,695"/>
+            <zone type="line"
+                  xml:id="zone_l_4"
+                  points="190,907 642,919 1252,746 1495,776 1505,690 1396,688 1318,632 926,766 734,749 586,812 202,836"/>
+            <zone type="line"
+                  xml:id="zone_l_5"
+                  points="321,1075 977,917 1308,926 1539,836 1794,817 1806,739 1741,710 338,968"/>
+            <zone type="line"
+                  xml:id="zone_l_6"
+                  points="442,1199 800,1079 1257,1053 1383,968 1782,924 2091,810 2212,851 2234,746 1955,715 1242,958 477,1031"/>
+            <zone type="line"
+                  xml:id="zone_l_7"
+                  points="233,1291 615,1286 909,1179 1062,1211 1388,1075 2113,948 2122,887 1670,921 462,1206 263,1148"/>
+            <zone type="line"
+                  xml:id="zone_l_8"
+                  points="345,1405 1075,1310 1862,1062 1945,1096 2178,977 2028,936 1094,1206 374,1272"/>
+            <zone type="line"
+                  xml:id="zone_l_9"
+                  points="367,1524 486,1558 763,1451 919,1485 1663,1216 2293,1169 2327,1028 2176,1004 1092,1318 394,1417"/>
+            <zone type="line"
+                  xml:id="zone_l_10"
+                  points="1172,1439 1186,1442 1189,1447 1201,1439 1208,1447 1213,1444 1223,1451 1230,1461 1235,1456 1252,1459 1267,1381 1250,1379 1247,1374 1233,1383 1220,1376 1196,1396 1179,1396"/>
+            <zone type="line"
+                  xml:id="zone_l_11"
+                  points="481,1644 1050,1541 1162,1563 1724,1362 1943,1376 1969,1272 1899,1216 1695,1257 1128,1478 866,1495 780,1456 513,1510"/>
+            <zone type="line"
+                  xml:id="zone_l_12"
+                  points="406,1775 620,1804 936,1690 1111,1687 1478,1541 1853,1478 1872,1398 1721,1364 1503,1478 953,1617 863,1600 584,1685 438,1658"/>
+            <zone type="line"
+                  xml:id="zone_l_13"
+                  points="425,1947 508,1984 856,1906 1731,1592 1923,1595 1950,1498 1823,1488 999,1729 943,1695 618,1804 464,1802"/>
+            <zone type="line"
+                  xml:id="zone_l_14"
+                  points="537,2059 929,1991 1276,1855 1420,1848 1605,1748 1865,1733 1896,1629 1699,1636 725,1952 581,1904"/>
+            <zone type="line"
+                  xml:id="zone_l_15"
+                  points="450,2210 861,2127 1403,1930 1663,1972 1972,1821 1996,1736 1750,1716 1405,1872 486,2074"/>
+            <zone type="line"
+                  xml:id="zone_l_16"
+                  points="1284,2081 1313,2091 1381,2054 1413,2052 1430,2067 1563,2008 1605,2008 1614,1962 1566,1940 1527,1950 1500,1923 1461,1940 1447,1928 1403,1930 1330,1962 1313,1950"/>
+            <zone type="line"
+                  xml:id="zone_l_17"
+                  points="520,2283 593,2317 1060,2205 1308,2212 2047,1950 2271,2033 2346,1760 2164,1741 1459,2062 1303,2091 1235,2037 549,2183"/>
+         </zone>
+         <zone xml:id="zone_r_1" points="2154,195 2525,195 2525,416 2154,416">
+            <zone type="line"
+                  xml:id="zone_l_19"
+                  points="2166,416 2205,401 2346,423 2395,408 2453,452 2480,440 2490,197 2368,209 2341,226 2290,202 2246,226 2176,226"/>
+         </zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body>
+         <div facs="#surface_480.jpg">
+            <p facs="#zone_r">
+               <lb facs="#zone_l_18"/><hi rendition="#underline">17</hi>
+            </p>
+            <p facs="#zone_r_2">
+               <lb facs="#zone_l"/>allen <hi rendition="#latin">Voltaires</hi> zum Trotz,
+               <lb facs="#zone_l_1"/>abſolvierte Bürgerſchüler sich <del>XXX</del>
+               <lb facs="#zone_l_2"/><del>XXXXX</del>
+               <lb facs="#zone_l_3"/>den Inhalt der Freiheit vorzuſtellen haben,
+               <lb facs="#zone_l_4"/><del>XXXXX</del> bezüglich deren es in Ordnung iſt,
+               <lb facs="#zone_l_5"/>daß ſtatt des Parlaments, das <del xml:id="del-0480-0001">Polizeikommiſſ</del>
+               <lb facs="#zone_l_6"/>Polizeikoat tunlichſt die Verfaſſung behütet. Man würde
+               <lb facs="#zone_l_7"/>erwarten, daß auf diesen Ausſpruch hin, der die Abgeordneten offenbar
+               <lb facs="#zone_l_8"/>in einen Starrkrampf verſetzt hat, wirklich ein Zuſtrom
+               <lb facs="#zone_l_9"/>von Fremden erfolgt, die sich <metamark function="addition"/><add facs="#zone_l_10" xml:id="add-0480-0001" place="below">die</add> den sonderbaren <del><unclear reason="illegible" cert="low" resp="#edHdR">Renten freister</unclear> </del>Republik
+               <lb facs="#zone_l_10"/>
+               <lb facs="#zone_l_11"/>der Nähe anſehen wollen, ihren Kanzler und ihre
+               <lb facs="#zone_l_12"/>verfaſſungstreue Polizei, weil es derartige Dinge
+               <lb facs="#zone_l_13"/>doch zwiſchen <hi rendition="#latin">Ecuador</hi> <choice resp="#edHdR"><abbr type="brevigraph">u</abbr><expan>und</expan></choice> <hi rendition="#latin">Saloniki</hi> in der
+               <lb facs="#zone_l_14"/>Geſchichte noch nicht gegeben hat, wobei noch
+               <lb facs="#zone_l_15"/>die Hoffnung beſtünde, doch ein <subst><del>XXXXX</del><add facs="#zone_l_16" xml:id="add-0480-0002" place="below">Schärflein</add></subst>  für Beſichtigung
+               <lb facs="#zone_l_16"/>
+               <lb facs="#zone_l_17"/>des Justizpalaſtes die Koſten für den Wiederaufbau hereinzubringen.
+            </p>
+            <p facs="#zone_r_1">
+               <lb facs="#zone_l_19"/>236
+            </p>
+         </div>
+      </body>
+   </text>
+</TEI>

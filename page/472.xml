@@ -3,8 +3,8 @@
     <Metadata>
         <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=579509:date=19_11_2026_11:00</Creator>
         <Created>2026-11-05T10:12:59.326+01:00</Created>
-        <LastChange>2026-12-21T09:50:22.438+01:00</LastChange>
-        <TranskribusMetadata docId="21018024" pageId="134772394" pageNr="29" tsid="319239692" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=UBXYFYIHPTXWUCNWFUBOQXIL" xmlUrl="https://files.transkribus.eu/Get?id=IMHBBPBUDIJSSXNQHFOFCYFH" imageId="115672375">
+        <LastChange>2026-12-21T10:58:20.691+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772394" pageNr="29" tsid="319246811" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=UBXYFYIHPTXWUCNWFUBOQXIL" xmlUrl="https://files.transkribus.eu/Get?id=NRSZZNJAEHZFIJTNYSRCQJZG" imageId="115672375">
             <Property key="mdSetName" value="defaultMdSet"/>
             <Property key="IS" value="trc led, mrk"/>
             <Property key="BO" value="trc, mrk, pfr"/>
@@ -14,7 +14,7 @@
     </Metadata>
     <Page imageFilename="472.jpg" imageWidth="2746" imageHeight="4715">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844436261" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849008645" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r_3"/>
                 <RegionRefIndexed index="1" regionRef="r"/>
                 <RegionRefIndexed index="2" regionRef="r_1"/>
@@ -83,7 +83,7 @@
                     <Unicode>beſteht, Sachverhalte durch Phraſen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_3" custom="readingOrder {index:2;} subst {offset:35; length:6;} subst-del {offset:35; length:2;del-id:kom;} add {offset:37; length:4;place:overwritten; id:kom;}">
+            <TextLine id="r_2_tl_3" custom="readingOrder {index:2;} subst {offset:35; length:6;} del {offset:35; length:2;} add {offset:37; length:4;place:overwritten; id:;}">
                 <Coords points="411,629 1110,559 1333,589 1473,524 1733,551 2059,484 2064,392 1709,430 1637,384 1096,529 887,497 516,540 422,494"/>
                 <Baseline points="429,596 453,596 498,599 543,599 587,599 632,599 677,593 722,590 766,587 811,575 856,566 901,564 945,561 990,561 1035,558 1080,558 1125,558 1169,552 1214,549 1259,549 1304,543 1348,537 1393,531 1438,528 1483,522 1527,519 1572,516 1617,513 1662,507 1706,498 1751,495 1796,489 1841,486 1886,483 1930,480 1975,480 2020,474 2065,471"/>
                 <TextEquiv>

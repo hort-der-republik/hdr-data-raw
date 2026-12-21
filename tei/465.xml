@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../meta/hdr-documentary-schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Diplomatische Transkription: 465.jpg</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>Automatisch erzeugt aus PAGE-XML (eScriptorium-/Transkribus-Export) per XSLT.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>
+              Quelle: 465.jpg.
+              Erstellt: 2026-11-05T10:12:58.433+01:00,
+              zuletzt geaendert: 2026-12-21T09:50:21.548+01:00.
+            </p>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <creation>
+            <listChange>
+               <change/>
+            </listChange>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic url="465.jpg" width="2774px" height="4756px"/>
+      <surface xml:id="surface_r" points="113,103 2660,78 2683,4594 134,4610"/>
+   </facsimile>
+   <text>
+      <body>
+         <div facs="#surface_r"/>
+      </body>
+   </text>
+</TEI>

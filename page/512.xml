@@ -8,7 +8,7 @@
     </Metadata>
     <Page imageFilename="512.jpg" imageWidth="2780" imageHeight="4754">
         <ReadingOrder>
-            <OrderedGroup id="ro_1797844437921" caption="Regions reading order">
+            <OrderedGroup id="ro_1797849009780" caption="Regions reading order">
                 <RegionRefIndexed index="0" regionRef="r_1"/>
                 <RegionRefIndexed index="1" regionRef="r_2"/>
                 <RegionRefIndexed index="2" regionRef="r"/>

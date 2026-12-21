@@ -1,116 +1,861 @@
 VALIDIERUNGSREPORT
-Erstellt: 2026-12-17 13:27:25
+Erstellt: 2026-12-21 11:31:54
 Schema 1: Projekt-Schema (hdr-documentary-schema.rng)
 Schema 2: TEI-All (tei_all.rng)
 Verweis-Pruefung: ins Leere zeigende Behelfs-IDs
 ==============================================================
 
-### 0001_108.xml
+### 444.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 5 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 445.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 446.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 6 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 230:39     element "lb" not allowed here; expected the element end-tag or element "add" or "del"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 447.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 448.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 7 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 261:39     element "lb" not allowed here; expected the element end-tag or element "add" or "del"
+      Zeile 261:218    attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 449.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 450.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 6 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 256:283    attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 451.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 452.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 6 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 236:176    value of attribute "function" is invalid; must be equal to "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "print-i [...]
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 1
+      Zeile 279        add-id ""  ->  keine Region / kein Zeilen-add mit dieser Behelfs-ID
+
+### 453.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 454.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 8 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 210:179    value of attribute "rendition" is invalid; token "#rotate-90" invalid; must be equal to "#kurrent" or "#latin"
+      Zeile 211:68     element "hi" missing required attribute "rendition"
+      Zeile 219:38     element "lb" not allowed here; expected the element end-tag or element "add" or "del"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 455.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 456.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 6 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 169:150    value of attribute "function" is invalid; must be equal to "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "print-i [...]
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 457.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 458.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 5 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 459.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 460.xml
   --- gegen Projekt-Schema (hdr-documentary-schema.rng): 7 Verstoesse
       Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
       Zeile 12:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 16:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 255:23     element "quote" not allowed here; expected the element end-tag, text or element "add", "anchor", "choice", "del", "delSpan", "g", "gap", "hi", "lb", "listTranspose", "metamark", "mod", "pc", "retrace" [...]
+      Zeile 256:40     element "lg" missing required attribute "rendition"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 1
+      Zeile 276        target="461.xml#add-0461-9001"  ->  ID add-0461-9001 existiert in 461.xml nicht
+
+### 461.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 462.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 5 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
       Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
       Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
-      Zeile 26:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
-      Zeile 271:29     element "quote" not allowed here; expected the element end-tag, text or element "add", "anchor", "choice", "del", "delSpan", "g", "gap", "hi", "lb", "listTranspose", "metamark", "mod", "pc", "retrace" [...]
-      Zeile 287:57     element "lb" not allowed here; expected the element end-tag or element "add" or "del"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 1
+      Zeile 110        add-id ""  ->  keine Region / kein Zeilen-add mit dieser Behelfs-ID
+
+### 463.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
-### 0002_180.xml
+### 464.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 9 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 198:168    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 198:183    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 198:203    element "choice" incomplete; missing required element "sic"
+      Zeile 225:181    value of attribute "function" is invalid; must be equal to "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "print-i [...]
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 465.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 466.xml
   --- gegen Projekt-Schema (hdr-documentary-schema.rng): 6 Verstoesse
-      Zeile 1144:27    attribute "part" not allowed here; expected attribute "change", "facs" or "prev"
-      Zeile 1184:166   value of attribute "function" is invalid; must be equal to "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "print-i [...]
-      Zeile 1184:166   value of attribute "rendition" is invalid; token "#black-letter" invalid; must be equal to "#kurrent" or "#latin"
-      Zeile 1260:27    attribute "part" not allowed here; expected attribute "change", "facs" or "next"
-      Zeile 1377:128   value of attribute "rendition" is invalid; token "#black-letter" invalid; must be equal to "#kurrent" or "#latin"
-      Zeile 1396:110   value of attribute "rendition" is invalid; token "#crosshead" invalid; must be equal to "#antiqua", "#black-letter", "#bold", "#center", "#handwritten", "#indent", "#kurrent", "#latin", "#left" or "#u [...]
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 260:459    attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
-### 0003_406.xml
+### 467.xml
   --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
-### 0004_539.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 1 Verstoesse
-      Zeile 197:165    attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
+### 468.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 8 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 235:109    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 235:124    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 235:144    element "choice" incomplete; missing required element "sic"
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
-### 0005_581.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 1 Verstoesse
-      Zeile 394:456    attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
-  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
-  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
-  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
-
-### 0006_459.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 2 Verstoesse
-      Zeile 231:23     element "quote" not allowed here; expected the element end-tag, text or element "add", "anchor", "choice", "del", "delSpan", "g", "gap", "hi", "lb", "listTranspose", "metamark", "mod", "pc", "retrace" [...]
-      Zeile 232:40     element "lg" missing required attribute "rendition"
-  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
-  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
-  --- ins Leere zeigende Verweise / Behelfs-IDs: 1
-      Zeile 253        target="460.xml#add-0460-9001"  ->  Datei 460.xml nicht in tei/ vorhanden
-
-### 0007_603.xml
+### 469.xml
   --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
-### 0008_609.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 1 Verstoesse
-      Zeile 526:845    attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
+### 470.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 5 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 471.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 472.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 5 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 473.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 474.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 5 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 475.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 476.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 8 Verstoesse
+      Zeile 8:23       element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 13:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 17:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 21:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 25:23      element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+      Zeile 241:324    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 241:339    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 241:359    element "choice" incomplete; missing required element "sic"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 477.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 478.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 16 Verstoesse
+      Zeile 196:122    text not allowed here; expected the element end-tag or element "add" or "del"
+      Zeile 196:259    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 196:274    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 196:294    element "choice" incomplete; missing required element "sic"
+      Zeile 201:102    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 201:117    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 201:137    element "choice" incomplete; missing required element "sic"
+      Zeile 208:147    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 208:162    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 208:182    element "choice" incomplete; missing required element "sic"
+      Zeile 209:113    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 209:128    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 209:148    element "choice" incomplete; missing required element "sic"
+      Zeile 226:94     element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 226:109    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 226:129    element "choice" incomplete; missing required element "sic"
+  --- gegen TEI-All (tei_all.rng): 1 Verstoesse
+      Zeile 196:122    text not allowed here; expected the element end-tag or element "add", "anchor", "cb", "del", "fw", "gb", "lb", "milestone", "pb" or "surplus"
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 479.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 480.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 3 Verstoesse
+      Zeile 120:135    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 120:150    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 120:170    element "choice" incomplete; missing required element "sic"
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 481.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 482.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 15 Verstoesse
+      Zeile 193:108    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 193:123    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 193:143    element "choice" incomplete; missing required element "sic"
+      Zeile 195:152    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 195:167    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 195:187    element "choice" incomplete; missing required element "sic"
+      Zeile 209:128    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 209:143    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 209:163    element "choice" incomplete; missing required element "sic"
+      Zeile 211:99     element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 211:114    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 211:134    element "choice" incomplete; missing required element "sic"
+      Zeile 216:210    element "abbr" not allowed anywhere; expected element "sic"
+      Zeile 216:225    element "expan" not allowed anywhere; expected element "sic"
+      Zeile 216:245    element "choice" incomplete; missing required element "sic"
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
   --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
   --- ins Leere zeigende Verweise / Behelfs-IDs: 1
-      Zeile 499        target="0003_406.xml#add-0003-0004"  ->  ID add-0003-0004 existiert in 0003_406.xml nicht
+      Zeile 183        add-id ""  ->  keine Region / kein Zeilen-add mit dieser Behelfs-ID
 
-### 0009_451.xml
-  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 2 Verstoesse
-      Zeile 216:178    value of attribute "function" is invalid; must be equal to "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "print-i [...]
-      Zeile 216:178    value of attribute "rendition" is invalid; token "#antiqua" invalid; must be equal to "#kurrent" or "#latin"
+### 483.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
   --- gegen TEI-All (tei_all.rng): 0 Verstoesse
-  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 1
-      WARNUNG: Behelfs-ID "ges" ist mehrfach vergeben: Zeile l_14 (metamark-add-synth, id); Zeile l_15 (add, id)
-  --- ins Leere zeigende Verweise / Behelfs-IDs: 2
-      Zeile 231        add-id ""  ->  keine Region / kein Zeilen-add mit dieser Behelfs-ID
-      Zeile 280        add-id ""  ->  keine Region / kein Zeilen-add mit dieser Behelfs-ID
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 484.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 485.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 486.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 487.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 488.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 489.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 490.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 491.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 492.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 493.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 494.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 495.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 496.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 497.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 498.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 499.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 500.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 501.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 502.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 503.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 504.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 505.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 506.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 507.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 508.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 509.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 510.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 511.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 512.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 513.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 514.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 515.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 516.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 517.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 518.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 519.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 520.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 521.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 522.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 523.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 524.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 525.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 526.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 527.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 528.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 529.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 530.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 531.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 532.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 533.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 534.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 535.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 536.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 537.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 538.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 539.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 540.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
+
+### 541.xml
+  --- gegen Projekt-Schema (hdr-documentary-schema.rng): 0 Verstoesse
+  --- gegen TEI-All (tei_all.rng): 0 Verstoesse
+  --- Warnungen der Transformation (z.B. doppelt vergebene Behelfs-IDs): 0
+  --- ins Leere zeigende Verweise / Behelfs-IDs: 0
 
 ==============================================================
 HAEUFIGSTE MELDUNGEN - Projekt-Schema (hdr-documentary-schema.rng)
-  5x  element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+  85x  element "respStmt" not allowed anywhere; expected the element end-tag or element "author" or "title"
+  14x  element "expan" not allowed anywhere; expected element "sic"
+  14x  element "choice" incomplete; missing required element "sic"
+  14x  element "abbr" not allowed anywhere; expected element "sic"
+  3x  value of attribute "function" is invalid; must be equal to "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "print-i
+  3x  element "lb" not allowed here; expected the element end-tag or element "add" or "del"
   3x  attribute "evidence" not allowed here; expected attribute "change", "subtype", "type" or "xml:id"
-  2x  value of attribute "rendition" is invalid; token "#black-letter" invalid; must be equal to "#kurrent" or "#latin"
-  2x  value of attribute "function" is invalid; must be equal to "addition", "deletion", "font", "insertion", "intervention", "kerning", "letter-spacing", "line-spacing", "no-spacing", "paragraph", "print-i
-  2x  element "quote" not allowed here; expected the element end-tag, text or element "add", "anchor", "choice", "del", "delSpan", "g", "gap", "hi", "lb", "listTranspose", "metamark", "mod", "pc", "retrace"
-  1x  value of attribute "rendition" is invalid; token "#crosshead" invalid; must be equal to "#antiqua", "#black-letter", "#bold", "#center", "#handwritten", "#indent", "#kurrent", "#latin", "#left" or "#u
-  1x  value of attribute "rendition" is invalid; token "#antiqua" invalid; must be equal to "#kurrent" or "#latin"
+  1x  value of attribute "rendition" is invalid; token "#rotate-90" invalid; must be equal to "#kurrent" or "#latin"
+  1x  text not allowed here; expected the element end-tag or element "add" or "del"
+  1x  element "quote" not allowed here; expected the element end-tag, text or element "add", "anchor", "choice", "del", "delSpan", "g", "gap", "hi", "lb", "listTranspose", "metamark", "mod", "pc", "retrace"
   1x  element "lg" missing required attribute "rendition"
-  1x  element "lb" not allowed here; expected the element end-tag or element "add" or "del"
-  1x  attribute "part" not allowed here; expected attribute "change", "facs" or "prev"
-  1x  attribute "part" not allowed here; expected attribute "change", "facs" or "next"
+  1x  element "hi" missing required attribute "rendition"
 
 HAEUFIGSTE MELDUNGEN - TEI-All (tei_all.rng)
-  keine
+  1x  text not allowed here; expected the element end-tag or element "add", "anchor", "cb", "del", "fw", "gb", "lb", "milestone", "pb" or "surplus"
 
 ZUSAMMENFASSUNG (Verstoesse je Datei; in Klammern: Differenz zum letzten Durchgang)
   Datei                     Projekt        TEI-All       Verweise
-  0001_108.xml               7 (+5)        0 (±0)        0 (±0)
-  0002_180.xml              6 (±0)        0 (±0)        0 (±0)
-  0003_406.xml              0 (±0)        0 (±0)        0 (±0)
-  0004_539.xml               1 (+1)        0 (±0)        0 (±0)
-  0005_581.xml               1 (+1)        0 (±0)        0 (±0)
-  0006_459.xml              2 (±0)        0 (±0)        1 (±0)
-  0007_603.xml              0 (±0)        0 (±0)        0 (±0)
-  0008_609.xml               1 (+1)        0 (±0)        1 (±0)
-  0009_451.xml              2 (±0)        0 (±0)        2 (±0)
+  444.xml                   5 (±0)        0 (±0)        0 (±0)
+  445.xml                    0 (-1)        0 (±0)        0 (±0)
+  446.xml                   6 (±0)        0 (±0)        0 (±0)
+  447.xml                    0 (-1)        0 (±0)        0 (±0)
+  448.xml                   7 (±0)        0 (±0)        0 (±0)
+  449.xml                    0 (-1)        0 (±0)        0 (±0)
+  450.xml                   6 (±0)        0 (±0)        0 (±0)
+  451.xml                    0 (-1)        0 (±0)        0 (±0)
+  452.xml                    6 (-1)        0 (±0)        1 (±0)
+  453.xml                    0 (-1)        0 (±0)        0 (±0)
+  454.xml                    8 (-3)        0 (±0)        0 (±0)
+  455.xml                    0 (-1)        0 (±0)        0 (±0)
+  456.xml                   6 (±0)        0 (±0)        0 (±0)
+  457.xml                    0 (-1)        0 (±0)        0 (±0)
+  458.xml                   5 (±0)        0 (±0)        0 (±0)
+  459.xml                    0 (-1)        0 (±0)        0 (±0)
+  460.xml                   7 (±0)        0 (±0)        1 (±0)
+  461.xml                    0 (-1)        0 (±0)        0 (±0)
+  462.xml                    5 (-2)         0 (-2)        1 (±0)
+  463.xml                    0 (-1)        0 (±0)        0 (±0)
+  464.xml                   9 (±0)        0 (±0)        0 (±0)
+  465.xml                    0 (-1)        0 (±0)        0 (±0)
+  466.xml                   6 (±0)        0 (±0)        0 (±0)
+  467.xml                    0 (-1)        0 (±0)        0 (±0)
+  468.xml                    8 (-3)         0 (-3)        0 (±0)
+  469.xml                    0 (-1)        0 (±0)        0 (±0)
+  470.xml                   5 (±0)        0 (±0)        0 (±0)
+  471.xml                    0 (-1)        0 (±0)        0 (±0)
+  472.xml                    5 (-1)         0 (-1)         0 (-1)
+  473.xml                    0 (-1)        0 (±0)        0 (±0)
+  474.xml                   5 (±0)        0 (±0)        0 (±0)
+  475.xml                    0 (-1)        0 (±0)        0 (±0)
+  476.xml                   8 (±0)        0 (±0)        0 (±0)
+  477.xml                    0 (-1)        0 (±0)        0 (±0)
+  478.xml                   16 (-3)         1 (-2)        0 (±0)
+  479.xml                    0 (-1)        0 (±0)        0 (±0)
+  480.xml                    3 (-1)        0 (±0)        0 (±0)
+  481.xml                    0 (-1)        0 (±0)        0 (±0)
+  482.xml                   15 (-1)        0 (±0)        1 (±0)
+  483.xml                    0 (-1)        0 (±0)        0 (±0)
+  484.xml                    0 (-1)        0 (±0)        0 (±0)
+  485.xml                    0 (-1)        0 (±0)        0 (±0)
+  486.xml                    0 (-1)        0 (±0)        0 (±0)
+  487.xml                    0 (-1)        0 (±0)        0 (±0)
+  488.xml                    0 (-1)        0 (±0)        0 (±0)
+  489.xml                    0 (-1)        0 (±0)        0 (±0)
+  490.xml                    0 (-1)        0 (±0)        0 (±0)
+  491.xml                    0 (-1)        0 (±0)        0 (±0)
+  492.xml                    0 (-1)        0 (±0)        0 (±0)
+  493.xml                    0 (-1)        0 (±0)        0 (±0)
+  494.xml                    0 (-1)        0 (±0)        0 (±0)
+  495.xml                    0 (-1)        0 (±0)        0 (±0)
+  496.xml                    0 (-1)        0 (±0)        0 (±0)
+  497.xml                    0 (-1)        0 (±0)        0 (±0)
+  498.xml                    0 (-1)        0 (±0)        0 (±0)
+  499.xml                    0 (-1)        0 (±0)        0 (±0)
+  500.xml                    0 (-1)        0 (±0)        0 (±0)
+  501.xml                    0 (-1)        0 (±0)        0 (±0)
+  502.xml                    0 (-1)        0 (±0)        0 (±0)
+  503.xml                    0 (-1)        0 (±0)        0 (±0)
+  504.xml                    0 (-1)        0 (±0)        0 (±0)
+  505.xml                    0 (-1)        0 (±0)        0 (±0)
+  506.xml                    0 (-1)        0 (±0)        0 (±0)
+  507.xml                    0 (-1)        0 (±0)        0 (±0)
+  508.xml                    0 (-1)        0 (±0)        0 (±0)
+  509.xml                    0 (-1)        0 (±0)        0 (±0)
+  510.xml                    0 (-1)        0 (±0)        0 (±0)
+  511.xml                    0 (-1)        0 (±0)        0 (±0)
+  512.xml                    0 (-1)        0 (±0)        0 (±0)
+  513.xml                    0 (-1)        0 (±0)        0 (±0)
+  514.xml                    0 (-1)        0 (±0)        0 (±0)
+  515.xml                    0 (-1)        0 (±0)        0 (±0)
+  516.xml                    0 (-1)        0 (±0)        0 (±0)
+  517.xml                    0 (-1)        0 (±0)        0 (±0)
+  518.xml                    0 (-1)        0 (±0)        0 (±0)
+  519.xml                    0 (-1)        0 (±0)        0 (±0)
+  520.xml                    0 (-1)        0 (±0)        0 (±0)
+  521.xml                    0 (-1)        0 (±0)        0 (±0)
+  522.xml                    0 (-1)        0 (±0)        0 (±0)
+  523.xml                    0 (-1)        0 (±0)        0 (±0)
+  524.xml                    0 (-1)        0 (±0)        0 (±0)
+  525.xml                    0 (-1)        0 (±0)        0 (±0)
+  526.xml                    0 (-1)        0 (±0)        0 (±0)
+  527.xml                    0 (-1)        0 (±0)        0 (±0)
+  528.xml                    0 (-1)        0 (±0)        0 (±0)
+  529.xml                    0 (-1)        0 (±0)        0 (±0)
+  530.xml                    0 (-1)        0 (±0)        0 (±0)
+  531.xml                    0 (-1)        0 (±0)        0 (±0)
+  532.xml                    0 (-1)        0 (±0)        0 (±0)
+  533.xml                    0 (-1)        0 (±0)        0 (±0)
+  534.xml                    0 (-1)        0 (±0)        0 (±0)
+  535.xml                    0 (-1)        0 (±0)        0 (±0)
+  536.xml                    0 (-1)        0 (±0)        0 (±0)
+  537.xml                    0 (-1)        0 (±0)        0 (±0)
+  538.xml                    0 (-1)        0 (±0)        0 (±0)
+  539.xml                    0 (-1)        0 (±0)        0 (±0)
+  540.xml                    0 (-1)        0 (±0)        0 (±0)
+  541.xml                    0 (-1)        0 (±0)        0 (±0)
   ------------------------------------------------------------
-  Summe                     20 (+8)        0 (±0)        4 (±0)
+  Summe                   141 (-93)         1 (-8)         4 (-1)

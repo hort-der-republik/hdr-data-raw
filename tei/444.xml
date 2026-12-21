@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../meta/hdr-documentary-schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Diplomatische Transkription: 444.jpg</title>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0003-3487-3611">Isabella Schwentner</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/trc">Transkription</resp>
+               <resp ref="http://id.loc.gov/vocabulary/relators/led">Hauptverantwortliche:r</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0003-3487-3611">Isabella Schwentner</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/mrk">Markup</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/trc">Transkription</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/mrk">Markup</resp>
+            </respStmt>
+            <respStmt>
+               <persName key="https://orcid.org/0000-0001-8609-2433">Bernhard Oberreither</persName>
+               <resp ref="http://id.loc.gov/vocabulary/relators/pfr">Korrektur und Nachbearbeitung</resp>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Automatisch erzeugt aus PAGE-XML (eScriptorium-/Transkribus-Export) per XSLT.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>
+              Quelle: 444.jpg.
+              Erstellt: 2026-11-05T10:12:55.248+01:00,
+              zuletzt geaendert: 2026-12-21T09:50:18.706+01:00.
+            </p>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <creation>
+            <listChange>
+               <change xml:id="ar-pencil-01">[tbd]</change>
+               <change xml:id="kk-ink-01">[tbd]</change>
+               <change xml:id="kk-ink-02">[tbd]</change>
+            </listChange>
+         </creation>
+      </profileDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic url="444.jpg" width="2754px" height="4723px"/>
+      <surface xml:id="surface_r_3" points="2647,83 91,79 90,4582 2651,4596">
+         <zone xml:id="zone_r" points="1709,145 2019,145 2019,289 1709,289">
+            <zone type="line"
+                  xml:id="zone_r_tl_1"
+                  points="1725,292 1751,295 1791,258 1842,235 1851,244 1862,238 1882,258 1940,246 1945,158 1911,158 1891,169 1851,152 1808,152 1771,129 1730,138"/>
+         </zone>
+         <zone xml:id="zone_r_1" points="2309,118 2587,118 2587,275 2309,275">
+            <zone type="line"
+                  xml:id="zone_r_1_tl_1"
+                  points="2332,275 2435,275 2452,292 2490,269 2533,281 2530,132 2487,129 2467,138 2447,126 2409,143 2384,129 2329,146"/>
+         </zone>
+         <zone xml:id="zone_r_2"
+               points="277,4187 278,4028 317,3691 271,2935 225,2290 278,2074 271,1584 246,1048 172,665 158,425 1204,329 2411,317 2551,805 2642,1464 2575,3733 2436,4443 1693,4587 802,4548 533,4456 319,4417">
+            <zone type="line"
+                  xml:id="zone_l"
+                  points="160,579 1650,433 2281,461 2292,304 1369,375 1106,307 481,467 172,421"/>
+            <zone type="line"
+                  xml:id="zone_l_1"
+                  points="169,722 1347,636 1478,576 2263,587 2275,470 1673,430 1467,507 842,504 178,607"/>
+            <zone type="line"
+                  xml:id="zone_l_3"
+                  points="1453,668 1473,665 1490,647 1504,642 1516,647 1524,642 1536,650 1559,636 1570,642 1593,627 1607,627 1610,587 1590,584 1567,596 1539,576 1521,582 1513,576 1501,587 1487,576 1455,584"/>
+            <zone type="line"
+                  xml:id="zone_l_2"
+                  points="221,848 1212,796 1424,722 1527,765 2175,645 2418,676 2432,524 1610,659 1438,599 493,731 235,699"/>
+            <zone type="line"
+                  xml:id="zone_l_4"
+                  points="252,951 553,925 682,991 814,902 1243,828 1372,874 1461,805 2372,779 2381,696 2132,665 1616,782 1450,731 1086,814 264,828"/>
+            <zone type="line"
+                  xml:id="zone_l_5"
+                  points="252,1092 1390,911 2498,851 2507,753 1541,854 1461,808 1378,871 811,900 645,1000 264,966"/>
+            <zone type="line"
+                  xml:id="zone_l_6"
+                  points="1338,963 1355,968 1384,948 1401,948 1404,954 1421,945 1447,963 1478,951 1498,954 1498,911 1473,917 1464,908 1453,914 1444,908 1398,908 1367,917 1355,928 1341,925"/>
+            <zone type="line"
+                  xml:id="zone_l_7"
+                  points="269,1186 759,1169 860,1103 1132,1114 1716,977 2149,974 2272,945 2283,865 284,1063"/>
+            <zone type="line"
+                  xml:id="zone_l_8"
+                  points="289,1304 2014,1031 2272,1074 2441,1020 2458,902 756,1169 307,1178"/>
+            <zone type="line"
+                  xml:id="zone_l_9"
+                  points="307,1404 831,1355 968,1272 1392,1278 1891,1146 2132,1166 2349,1072 2177,1029 1602,1077 1384,1175 321,1301"/>
+            <zone type="line"
+                  xml:id="zone_l_10"
+                  points="301,1475 579,1496 1215,1344 1968,1243 2034,1281 2295,1215 2309,1120 1581,1189 1392,1278 968,1269 602,1404 312,1401"/>
+            <zone type="line"
+                  xml:id="zone_l_11"
+                  points="269,1627 1006,1478 1206,1498 1730,1352 1899,1387 2134,1298 2398,1304 2392,1232 1845,1255 605,1501 292,1490"/>
+            <zone type="line"
+                  xml:id="zone_l_12"
+                  points="309,1702 2344,1375 2349,1306 327,1613"/>
+            <zone type="line"
+                  xml:id="zone_l_13"
+                  points="304,1842 2146,1481 2601,1518 2627,1369 2235,1375 1146,1610 327,1699"/>
+            <zone type="line"
+                  xml:id="zone_l_14"
+                  points="329,1891 857,1845 1690,1639 2547,1584 2558,1510 2255,1470 1819,1596 1358,1613 1026,1728 341,1814"/>
+            <zone type="line"
+                  xml:id="zone_l_15"
+                  points="307,2023 1487,1776 2106,1730 2252,1685 2266,1610 1464,1682 593,1905 332,1888"/>
+            <zone type="line"
+                  xml:id="zone_l_16"
+                  points="301,2163 1834,1816 2475,1793 2498,1673 1372,1808 527,2028 332,2000"/>
+            <zone type="line"
+                  xml:id="zone_l_17"
+                  points="327,2232 1828,1917 1894,1957 2192,1891 2281,1942 2355,1828 2286,1782 2189,1836 1825,1816 1642,1920 1455,1897 1295,1980 350,2120"/>
+            <zone type="line"
+                  xml:id="zone_l_18"
+                  points="215,2315 573,2326 2209,1968 2192,1888 1828,1937 1624,2034 1003,2097 705,2220 235,2218"/>
+            <zone type="line"
+                  xml:id="zone_l_19"
+                  points="255,2435 619,2421 1152,2263 1865,2163 2358,2031 2372,1948 573,2326 278,2315"/>
+            <zone type="line"
+                  xml:id="zone_l_20"
+                  points="241,2541 378,2581 1971,2183 2335,2166 2510,2117 2544,1971 997,2295 854,2387 261,2441"/>
+            <zone type="line"
+                  xml:id="zone_l_21"
+                  points="261,2685 1842,2372 2286,2220 2472,2252 2504,2112 378,2581 289,2538"/>
+            <zone type="line"
+                  xml:id="zone_l_22"
+                  points="338,2750 788,2710 977,2607 2292,2358 2424,2324 2450,2209 960,2573 361,2642"/>
+            <zone type="line"
+                  xml:id="zone_l_23"
+                  points="307,2848 1326,2673 2140,2435 2421,2427 2441,2335 954,2619 788,2713 329,2750"/>
+            <zone type="line"
+                  xml:id="zone_l_24"
+                  points="289,2954 627,2960 1175,2753 1539,2725 2315,2498 2461,2527 2493,2401 1756,2524 633,2854 315,2851"/>
+            <zone type="line"
+                  xml:id="zone_l_25"
+                  points="278,3083 444,3097 1178,2868 1384,2879 1613,2765 1877,2759 2381,2616 2407,2513 1475,2696 630,2960 309,2951"/>
+            <zone type="line"
+                  xml:id="zone_l_26"
+                  points="289,3209 1859,2879 2487,2696 2504,2630 2421,2578 837,3011 324,3068"/>
+            <zone type="line"
+                  xml:id="zone_l_27"
+                  points="329,3275 625,3312 794,3212 2212,2842 2435,2845 2461,2742 2160,2762 1114,3066 355,3166"/>
+            <zone type="line"
+                  xml:id="zone_l_28"
+                  points="298,3386 493,3427 1238,3209 1599,3203 2286,3000 2315,2891 2154,2865 1928,2974 1828,2951 1011,3203 785,3215 627,3312 327,3272"/>
+            <zone type="line"
+                  xml:id="zone_l_29"
+                  points="1020,3315 1083,3321 1126,3298 1172,3312 1284,3280 1301,3295 1326,3289 1338,3229 1312,3220 1275,3243 1232,3246 1192,3223 1163,3243 1137,3232 1103,3252 1072,3243 1029,3260"/>
+            <zone type="line"
+                  xml:id="zone_l_30"
+                  points="307,3561 501,3567 742,3467 2063,3194 2212,3149 2246,3005 1326,3283 900,3318 478,3447 338,3424"/>
+            <zone type="line"
+                  xml:id="zone_l_31"
+                  points="364,3644 605,3656 762,3576 940,3587 1725,3346 2263,3258 2292,3134 487,3573 395,3521"/>
+            <zone type="line"
+                  xml:id="zone_l_32"
+                  points="364,3762 708,3756 1215,3584 1773,3504 2126,3341 2344,3323 2375,3200 1510,3455 387,3667"/>
+            <zone type="line"
+                  xml:id="zone_l_33"
+                  points="286,3888 848,3848 1301,3687 1441,3704 2335,3444 2366,3315 799,3745 312,3782"/>
+            <zone type="line"
+                  xml:id="zone_l_34"
+                  points="329,3994 504,4028 888,3896 1539,3810 2200,3553 2329,3584 2366,3441 831,3851 358,3876"/>
+            <zone type="line"
+                  xml:id="zone_l_35"
+                  points="350,4137 897,4071 1057,3974 1438,3959 2349,3730 2387,3578 2229,3547 1561,3805 378,4017"/>
+            <zone type="line"
+                  xml:id="zone_l_41"
+                  points="2056,3756 2097,3752 2109,3741 2089,3719 2085,3725 2053,3726"/>
+            <zone type="line"
+                  xml:id="zone_l_36"
+                  points="398,4246 1487,4065 2183,3842 2498,3899 2550,3693 2366,3679 1994,3828 421,4143"/>
+            <zone type="line"
+                  xml:id="zone_l_37"
+                  points="332,4415 2215,4040 2243,3905 2183,3842 1948,3959 556,4289 372,4243"/>
+            <zone type="line"
+                  xml:id="zone_l_38"
+                  points="596,4458 1518,4318 2080,4128 2444,4134 2478,3985 2372,3959 2215,4043 1367,4194 839,4358 627,4315"/>
+            <zone type="line"
+                  xml:id="zone_l_39"
+                  points="736,4538 1132,4515 1249,4446 1438,4458 1616,4381 1730,4404 2026,4300 2260,4323 2281,4217 1922,4223 1378,4363 1255,4340 1137,4401 756,4426"/>
+            <zone type="line"
+                  xml:id="zone_l_40"
+                  points="1318,4550 1510,4567 1854,4472 2046,4512 2295,4395 2349,4418 2335,4306 2109,4300 1828,4343 1596,4452 1338,4449"/>
+         </zone>
+      </surface>
+   </facsimile>
+   <text>
+      <body>
+         <div facs="#surface_r_3">
+            <fw facs="#zone_r_1" change="#ar-pencil-01" type="fol" rendition="#latin">
+               <lb facs="#zone_r_1_tl_1"/>218
+            </fw>
+            <metamark xml:id="metamark-0444-0001" facs="#zone_r" change="#kk-ink-01" function="print-instruction" rendition="#kurrent">
+               <lb facs="#zone_r_tl_1"/><hi rendition="#underline">Garmd</hi>
+            </metamark>
+            <p change="#kk-ink-01" facs="#zone_r_2" part="I" rendition="#kurrent">
+               <lb facs="#zone_l"/>Die Menschheit, die für die Idiotie ihrer Vaterländer ſich ins
+               <lb facs="#zone_l_1"/>Chaos gestürzt hatte und überlebend, ihren ſeelischen
+               <lb facs="#zone_l_3"/>
+               <lb facs="#zone_l_2"/>Selbstmord überlebend, die größere <unclear reason="illegible" cert="high" resp="#edHdR"><subst change="#kk-ink-01"><del>Unehre</del><add facs="#zone_l_3" xml:id="add-0444-0001" place="above" rendition="#kurrent">Schmach</add></subst></unclear> nicht mehr empfinden
+               <lb facs="#zone_l_4"/>kann, den größeren Weltkrieg zu erſehnen, alles vergeſſend und
+               <lb facs="#zone_l_5"/>nichts mehr im Sinne als den Fortschritt der Vernichtung – welche eine
+               <lb facs="#zone_l_6"/>
+               <lb facs="#zone_l_7"/>Idylle! Welch eine Idylle, <subst change="#kk-ink-01"><del>xxxxx</del><add facs="#zone_l_6" xml:id="add-0444-0002" place="above" rendition="#kurrent">wenn</add></subst> der techniſch avancierte
+               <lb facs="#zone_l_8"/>Fleiſcherknecht, der ſie trotz allem Humbug politiſcher Freiheit regiert,
+               <lb facs="#zone_l_9"/>nur gegen den Sohn der andersſprachigen Mutter wütet! Hier –
+               <lb facs="#zone_l_10"/>an einem Tag des Wehs, deſſen Gedenken der Ruf dieſer
+               <lb facs="#zone_l_11"/>ſcheußlichen Gemütlichkeit durch die Jahrhunderte mitnehmen möge –
+               <lb facs="#zone_l_12"/>war er gegen die „Eigenen“ losgelaſſen. Hier haben das povere
+               <lb facs="#zone_l_13"/>Hirnxx der Vorschriftsmäßigkeit, die ſanierte Dreckſeele, das Fibelchriſtentum
+               <lb facs="#zone_l_14"/>mit dem die Luft einer Friedenswelt zu atmen ſchon tödlich war <del change="#kk-ink-01">)</del>,
+               <lb facs="#zone_l_15"/>hier hat eine Menſchenart, die in ihrer unbeſiegbaren
+               <lb facs="#zone_l_16"/>Jämmerlichkeit doch den Phönix des Weltbrands vorſtellt, hier haben
+               <lb facs="#zone_l_17"/>der überschüſſige Haſs der beſiegten Nation, die Rache der geiſtigen
+               <lb facs="#zone_l_18"/>Unterernährung, das dumpfe Gefühl, die anrüchige Spezialität der
+               <lb facs="#zone_l_19"/>europäiſchen Ziviliſation zu bedeuten, hier haben ſie, im Bunde und
+               <lb facs="#zone_l_20"/>Dienſte welttüchtigerer Mächte, befohlen, gebilligt uns bejubelt, daß hundert
+               <lb facs="#zone_l_21"/>Herzen zu ſchlagen aufhören, hunderte aus den Qualen der furchtbarſten Verwundung
+               <lb facs="#zone_l_22"/>bleibendes Siechtum davontragen und Invalide eines Polizeikriegs,
+               <lb facs="#zone_l_23"/>vom Vaterland <del change="#kk-ink-01">xxxxxxxx</del> preisgegeben, als ſeine ruinierten
+               <lb facs="#zone_l_24"/>Beſchützer, auf den Straßen betteln werden, über die ihr Blut geronnen iſt.
+               <lb facs="#zone_l_25"/>Das iſt geschehen, wir haben es erlebt, und wir fliehen nicht zu den Wölfen
+               <lb facs="#zone_l_26"/>vor einer Mitbürgerſchaft, <choice resp="#edHdR"><sic>der<subst change="#kk-ink-02"><del>en</del><add xml:id="add-0444-0003" place="overwritten" rendition="#kurrent">das</add></subst></sic><corr type="emen">der\u0020das</corr></choice> Herz in der Taſche ſitzt, und die ſich mit ihren
+               <lb facs="#zone_l_27"/>Wuchererhänden die Ohren zuhält vor jedem Menſchenton der Klage und
+               <lb facs="#zone_l_28"/>Anklage, um tagtäglich <subst change="#kk-ink-01"><del>xxxx</del><add facs="#zone_l_29" xml:id="add-0444-0004" place="below" rendition="#kurrent">die Litanei</add></subst> der Ordnung zu plärren; vor diesem
+               <lb facs="#zone_l_29"/>
+               <lb facs="#zone_l_30"/>ſchmählichen Blutbündnis berufsmäßiger Gottesdiener, mit den
+               <lb facs="#zone_l_31"/>Idealiſten des Beſitzes, denen das Leben des Nächſten nichts gilt
+               <lb facs="#zone_l_32"/>wenn es gilt, den Raub am Nächſten zu ſchützen. Wie es einſt
+               <lb facs="#zone_l_33"/>unmöglich war, der Glorie der Niedertracht mit der Vorſtellung der planſten
+               <lb facs="#zone_l_34"/>Sachverhalte zu begegnen, wie mit allem <del change="#kk-ink-01">xxx</del> Empfinden auch
+               <lb facs="#zone_l_35"/>die primitivſte Achtung vor der Wahrheit im Nebel <subst change="#kk-ink-01"><del>jener</del><add facs="#zone_l_41" xml:id="add-0444-0005" place="below" rendition="#kurrent">der</add></subst> Phraſe
+               <lb facs="#zone_l_41"/>
+               <lb facs="#zone_l_36"/>erſtickt war, die es dem Schuldbewußtſein ermöglicht, als Machtbewußtſein
+               <lb facs="#zone_l_37"/>zu vegetieren; ganz so hoffnungslos nun, bis mit den
+               <lb facs="#zone_l_38"/>Kujonen, die, fern vom Schuß des heiligen Verteidigungskrieges
+               <lb facs="#zone_l_39"/>der Polizei, der Strategie des Zufalls entronnen,
+               <lb facs="#zone_l_40"/>die Generalſtabsberichte goutierten,
+            </p>
+         </div>
+      </body>
+   </text>
+</TEI>
