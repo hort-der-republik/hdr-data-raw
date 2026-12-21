@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=265149:date=19_11_2026_10:13</Creator>
+        <Created>2026-11-05T10:12:58.860+01:00</Created>
+        <LastChange>2026-12-21T09:50:21.856+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772358" pageNr="25" tsid="319239688" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=HPCQURZVHLUNTQKWTSFGWJXI" xmlUrl="https://files.transkribus.eu/Get?id=SNNQDYPHCBUNVICOESGOUNCN" imageId="115672339">
+            <Property key="mdSetName" value="defaultMdSet"/>
+            <Property key="IS" value="trc led, mrk"/>
+            <Property key="BO" value="trc, mrk, pfr"/>
+            <Property key="base-change" value="kk-ink-01"/>
+        </TranskribusMetadata>
+    </Metadata>
+    <Page imageFilename="468.jpg" imageWidth="2746" imageHeight="4727">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1797844436153" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+                <RegionRefIndexed index="1" regionRef="r_3"/>
+                <RegionRefIndexed index="2" regionRef="r"/>
+                <RegionRefIndexed index="3" regionRef="r_2"/>
+                <RegionRefIndexed index="4" regionRef="r_4"/>
+            </OrderedGroup>
+        </ReadingOrder>
+        <TextRegion id="r_1" custom="readingOrder {index:0;} structure {change:ar-pencil-01; type:fw;}">
+            <Coords points="2198,193 2510,193 2510,373 2198,373"/>
+            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;}">
+                <Coords points="2185,368 2219,360 2256,331 2320,341 2362,378 2410,346 2462,357 2460,209 2378,201 2296,169 2246,190 2224,175 2182,177"/>
+                <Baseline points="2198,334 2241,331 2285,331 2330,334 2375,334 2420,334 2464,334 2470,334"/>
+                <TextEquiv>
+                    <Unicode>230</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion id="r_3" custom="readingOrder {index:1;} structure {cat:notepad-paper; type:surface;}">
+            <Coords points="92,78 2641,82 2648,4594 101,4584"/>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion id="r" custom="readingOrder {index:2;} structure {type:fw;}">
+            <Coords points="1908,232 2055,232 2055,404 1908,404"/>
+            <TextLine id="l_20" custom="readingOrder {index:0;} hi-underline {offset:0; length:2;}">
+                <Coords points="1912,357 1928,352 1952,360 1968,349 1989,357 2002,352 2015,360 2031,357 2018,183 2000,183 1989,175 1957,198 1928,196 1902,209"/>
+                <Baseline points="1923,314 2033,322"/>
+                <TextEquiv>
+                    <Unicode>11</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion id="r_2" custom="readingOrder {index:3;} structure {type:paragraph;}">
+            <Coords points="348,3810 370,3405 319,3013 318,2793 199,1898 232,831 198,316 1369,202 1450,305 1625,419 1910,395 1980,470 2354,432 2457,627 2324,1073 2511,1156 2490,1301 2284,1387 2441,1664 2439,2025 2015,2378 2131,2515 2130,2872 2259,3134 2120,3529 2292,3927 2320,4369 1981,4544 1554,4495 963,4300 575,4063"/>
+            <TextLine id="r_2_tl_1" custom="readingOrder {index:0;} hi-latin {offset:12; length:7;}">
+                <Coords points="201,455 542,405 783,423 1092,346 1201,391 1378,323 1383,257 1219,283 1092,249 868,328 442,275 212,323"/>
+                <Baseline points="220,408 265,405 310,405 355,408 399,408 444,399 489,396 534,393 578,390 623,390 668,387 713,384 757,381 802,378 847,376 892,373 937,367 981,364 1026,358 1071,355 1116,346 1160,343 1205,340 1250,337 1295,334 1339,328 1384,334"/>
+                <TextEquiv>
+                    <Unicode>an der Herr Schober ein berechtigtes,</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_2" custom="readingOrder {index:1;}">
+                <Coords points="264,521 516,518 685,569 889,484 1111,492 1285,436 1539,492 1558,325 1397,309 1198,394 1092,346 973,410 693,452 534,407 344,466 272,436"/>
+                <Baseline points="280,519 301,519 346,516 390,519 435,519 480,516 525,513 569,513 614,510 659,507 704,504 749,501 793,501 838,492 883,483 928,477 972,465 1017,459 1062,447 1107,444 1151,441 1196,438 1241,432 1286,429 1330,423 1375,423 1420,420 1465,420 1510,420 1554,426"/>
+                <TextEquiv>
+                    <Unicode>wenngleich nicht gern betätigtes Intereſſe</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_21" custom="readingOrder {index:2;}">
+                <Coords points="264,677 931,622 1106,548 1883,510 1896,391 1740,391 1611,468 1330,439 1196,492 886,487 690,566 280,518"/>
+                <Baseline points="283,650 289,650 334,632 378,632 423,626 468,623 513,623 558,620 602,617 647,617 692,614 737,605 781,599 826,590 871,584 916,578 960,572 1005,564 1050,555 1095,552 1139,549 1184,546 1229,543 1274,540 1319,540 1363,540 1408,540 1453,534 1498,528 1548,510 1581,501 1626,495 1671,492 1715,486 1760,480 1805,480 1850,474 1894,477"/>
+                <TextEquiv>
+                    <Unicode>gehabt hat. Des Erpreſſers, von dem er wohl wußte,</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_4" custom="readingOrder {index:3;}">
+                <Coords points="317,762 2312,553 2322,471 331,664"/>
+                <Baseline points="334,752 352,743 396,734 441,728 486,725 531,722 575,719 620,716 665,716 710,713 755,710 799,701 844,692 889,683 934,677 978,674 1023,665 1068,659 1113,656 1157,647 1202,644 1247,641 1292,638 1336,635 1381,632 1426,632 1471,629 1515,623 1560,614 1605,605 1650,596 1695,587 1739,575 1784,572 1829,567 1874,564 1918,561 1963,558 2008,558 2053,555 2097,549 2142,546 2187,540 2232,537 2276,534 2321,525"/>
+                <TextEquiv>
+                    <Unicode>daß er mehr getan hat als Autoinsaſſen zum Verwundetentranſport</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_6" custom="readingOrder {index:4;} hi-latin {offset:36; length:8;} subst {offset:36; length:2;} del {offset:36; length:1;id:cri;} add {offset:37; length:1;place:overwritten; id:cri;} hi-latin {offset:55; length:8;}">
+                <Coords points="309,907 1730,682 2127,690 2380,640 2391,540 323,796"/>
+                <Baseline points="332,844 468,829 513,823 558,820 602,823 647,820 692,817 737,808 781,802 826,796 871,787 916,781 960,775 1005,769 1050,763 1095,760 1139,757 1184,755 1229,749 1274,746 1319,743 1363,740 1408,734 1453,728 1498,725 1542,716 1587,704 1632,698 1677,689 1721,683 1766,677 1811,674 1856,674 1900,674 1945,668 1990,662 2035,656 2079,647 2124,641 2169,632 2214,629 2259,623 2303,617 2348,611 2393,608"/>
+                <TextEquiv>
+                    <Unicode>zu nötigen; des Verbrechens, deſſen CKrimina zu faſſen post tot</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_7" custom="readingOrder {index:5;} hi-latin {offset:0; length:10;}">
+                <Coords points="328,973 1190,913 2219,714 2373,749 2388,635 1526,725 1275,831 1047,783 751,913 346,849"/>
+                <Baseline points="349,951 370,951 414,945 459,945 504,945 549,943 593,945 638,943 683,940 728,934 772,928 817,919 862,910 907,901 951,895 996,892 1041,883 1086,877 1131,874 1175,868 1220,865 1265,862 1310,862 1354,853 1399,853 1444,841 1489,832 1533,823 1578,817 1623,805 1668,799 1712,790 1757,781 1802,775 1847,763 1891,760 1936,755 1981,755 2026,749 2071,743 2115,737 2160,728 2205,719 2250,716 2294,713 2339,713 2384,710"/>
+                <TextEquiv>
+                    <Unicode>discrimina endlich gelungen iſt und für deſſen Stecktbrief mir zu</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_8" custom="readingOrder {index:6;}">
+                <Coords points="235,1095 1428,971 1584,899 2193,823 2185,756 2084,804 1854,762 1270,899 907,902 466,1005 251,981"/>
+                <Baseline points="256,1059 271,1059 316,1056 361,1053 405,1047 450,1047 495,1041 540,1035 584,1029 629,1026 674,1026 719,1020 763,1014 808,1008 853,1002 898,993 943,984 987,978 1032,972 1077,966 1122,963 1166,957 1211,957 1256,951 1301,945 1345,940 1390,931 1435,922 1480,913 1524,907 1569,901 1614,895 1659,886 1703,874 1748,865 1793,856 1838,847 1883,841 1927,841 1972,841 2017,838 2062,829 2106,823 2151,817 2196,814"/>
+                <TextEquiv>
+                    <Unicode>danken Herr Schober ſo ein Urſache hat, ohne daß ſein Amt ſich als</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_9" custom="readingOrder {index:7;}">
+                <Coords points="251,1172 2029,971 2045,860 262,1087"/>
+                <Baseline points="268,1160 298,1160 343,1154 387,1151 432,1148 477,1145 522,1134 567,1128 611,1119 656,1110 701,1104 746,1092 790,1089 835,1086 880,1086 925,1080 969,1077 1014,1071 1059,1068 1104,1062 1148,1059 1193,1050 1238,1047 1283,1041 1327,1035 1372,1026 1417,1023 1462,1014 1507,1011 1551,1002 1596,993 1641,987 1686,978 1730,969 1775,960 1820,951 1865,940 1909,934 1954,925 1999,922 2044,922"/>
+                <TextEquiv>
+                    <Unicode>findige Poſt bewährt hätte. Des Bekeſſy, der ſchließlich doch ein</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_10" custom="readingOrder {index:8;}">
+                <Coords points="270,1262 463,1296 643,1222 804,1262 1465,1103 1526,1159 1722,1066 2158,1005 2164,957 2026,926 1841,1000 1550,997 1378,1079 775,1119 558,1214 283,1172"/>
+                <Baseline points="286,1259 331,1256 376,1256 420,1253 465,1253 510,1247 555,1241 599,1232 644,1223 689,1217 734,1211 778,1202 823,1193 868,1190 913,1187 957,1181 1002,1175 1047,1166 1092,1160 1136,1157 1181,1151 1226,1142 1271,1136 1316,1128 1360,1119 1405,1113 1450,1104 1495,1098 1539,1089 1584,1083 1629,1077 1674,1074 1718,1065 1763,1059 1808,1053 1853,1047 1897,1035 1942,1026 1987,1014 2032,1002 2077,996 2121,993 2166,993"/>
+                <TextEquiv>
+                    <Unicode>Stümper war, doch mit dem Wiſſen um die Perſonalien ſämtlicher</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_22" custom="readingOrder {index:9;}">
+                <Coords points="243,1415 997,1333 1140,1254 1439,1262 2272,1082 2280,1034 1727,1063 1513,1156 1465,1103 571,1296 267,1280"/>
+                <Baseline points="265,1378 307,1372 352,1369 396,1366 441,1360 486,1357 531,1351 575,1345 620,1333 665,1322 710,1313 755,1310 799,1310 844,1304 889,1301 934,1292 978,1286 1023,1280 1068,1268 1113,1259 1157,1253 1202,1250 1247,1247 1292,1241 1336,1235 1381,1232 1426,1226 1453,1196 1477,1199 1521,1187 1566,1184 1611,1178 1656,1172 1701,1166 1745,1157 1790,1145 1835,1136 1880,1134 1924,1125 1969,1110 2014,1098 2059,1086 2103,1077 2148,1074 2193,1065 2238,1062 2282,1065"/>
+                <TextEquiv>
+                    <Unicode>Parteien, wie es Herr Schober beſitzt, der größte Journaliſt geworden wäre,</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_12" custom="readingOrder {index:10;}">
+                <Coords points="259,1484 637,1489 2034,1209 2179,1264 2203,1114 997,1341 275,1391"/>
+                <Baseline points="277,1477 319,1477 364,1474 408,1471 453,1471 498,1465 543,1456 587,1450 632,1447 677,1441 722,1441 766,1435 811,1426 856,1417 901,1405 945,1399 990,1393 1035,1384 1080,1375 1125,1366 1169,1357 1214,1348 1259,1339 1304,1333 1348,1324 1393,1322 1438,1316 1483,1304 1527,1295 1572,1286 1617,1277 1662,1274 1706,1268 1751,1259 1796,1256 1841,1244 1886,1235 1930,1226 1975,1217 2020,1208 2065,1205 2109,1193 2154,1181 2199,1178"/>
+                <TextEquiv>
+                    <Unicode>während er ſelbst ſich damit nur notdürftig als kleiner Polizeipräſident</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_14" custom="readingOrder {index:11;} add {offset:63; length:6;place:inline;}">
+                <Coords points="325,1621 1703,1410 2055,1296 2447,1304 2462,1198 2261,1177 870,1468 346,1502"/>
+                <Baseline points="349,1584 364,1584 408,1578 453,1569 498,1566 543,1557 587,1548 632,1542 677,1536 722,1530 766,1527 811,1524 856,1512 901,1507 945,1501 990,1489 1035,1486 1080,1480 1125,1471 1169,1462 1214,1456 1259,1450 1304,1444 1348,1429 1393,1417 1438,1408 1483,1399 1527,1393 1572,1387 1617,1381 1662,1375 1706,1369 1751,1366 1796,1357 1841,1342 1886,1330 1930,1319 1975,1313 2020,1301 2065,1295 2109,1289 2154,1280 2199,1274 2244,1271 2288,1271 2333,1271 2378,1265 2423,1259 2464,1244"/>
+                <TextEquiv>
+                    <Unicode>erhält, um nur im Nebenamt für Blätter tätig zu sein. Denn das iſt ja</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_15" custom="readingOrder {index:12;} subst-del {offset:0; length:10;add-id:for;} add {offset:11; length:1;place:below; id:for;} metamark-add {offset:25; length:1;add-id:tum; id:;} del {offset:40; length:6;}">
+                <Coords points="270,1756 1836,1502 2121,1439 2135,1365 1939,1328 836,1584 780,1542 468,1629 299,1592"/>
+                <Baseline points="292,1712 301,1709 346,1701 390,1692 435,1686 480,1680 525,1668 569,1659 614,1653 659,1641 704,1635 749,1632 793,1626 838,1623 883,1614 928,1608 972,1602 1017,1596 1062,1587 1107,1578 1151,1575 1196,1572 1241,1563 1286,1545 1330,1533 1375,1524 1420,1515 1465,1507 1510,1501 1554,1495 1599,1489 1644,1489 1689,1477 1733,1471 1778,1465 1823,1462 1868,1450 1912,1438 1957,1432 2002,1423 2047,1414 2091,1405 2136,1405"/>
+                <TextEquiv>
+                    <Unicode>Format des | Blutregenten| vom 15. Juli überſt, daß deſſen Format</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_19" custom="readingOrder {index:13;} add {offset:0; length:19;place:below; id:for;}">
+                <Coords points="212,1886 272,1894 328,1865 386,1896 550,1870 598,1886 738,1833 836,1838 854,1725 751,1751 682,1701 495,1717 349,1799 230,1777"/>
+                <Baseline points="229,1877 274,1871 319,1865 364,1859 408,1847 453,1841 498,1838 543,1832 587,1823 632,1814 677,1805 722,1796 766,1790 811,1784 856,1769"/>
+                <TextEquiv>
+                    <Unicode>eben der Horror des</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_18" custom="readingOrder {index:14;} add {offset:0; length:4;place:below; id:tum;}">
+                <Coords points="881,1738 918,1740 934,1756 973,1730 1002,1727 1026,1748 1066,1756 1084,1777 1145,1783 1166,1632 1111,1621 1087,1632 1066,1608 1032,1629 973,1608 942,1627 897,1627"/>
+                <Baseline points="895,1733 940,1730 984,1724 1029,1718 1074,1709 1119,1703 1163,1698"/>
+                <TextEquiv>
+                    <Unicode>tums</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_16" custom="readingOrder {index:15;} hi-latin {offset:19; length:7;}">
+                <Coords points="389,1997 627,1997 1460,1764 1587,1791 2272,1619 2267,1484 1643,1688 1412,1635 995,1807 595,1886 418,1862"/>
+                <Baseline points="408,1978 426,1978 471,1975 516,1966 561,1957 605,1951 650,1942 695,1936 740,1927 784,1912 829,1903 874,1897 919,1889 963,1880 1008,1874 1053,1865 1098,1856 1142,1847 1187,1838 1232,1823 1277,1808 1322,1793 1366,1784 1411,1775 1456,1766 1501,1757 1545,1751 1590,1748 1635,1739 1680,1733 1724,1724 1769,1709 1814,1695 1859,1683 1903,1671 1948,1659 1993,1644 2038,1635 2082,1629 2127,1611 2148,1602 2151,1602 2196,1590 2241,1578 2285,1575"/>
+                <TextEquiv>
+                    <Unicode>die Maße des Herrn Schober ſo weit überſteigt, und das iſt das</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_17" custom="readingOrder {index:16;}">
+                <Coords points="299,2121 1143,2000 2087,1722 2362,1767 2396,1616 630,1997 336,1952"/>
+                <Baseline points="313,2115 328,2115 373,2112 417,2103 462,2097 507,2091 552,2079 596,2071 641,2062 686,2050 731,2038 775,2020 820,2014 865,2005 910,1999 954,1993 999,1987 1044,1975 1089,1963 1134,1954 1178,1942 1223,1933 1268,1921 1313,1915 1357,1903 1402,1891 1447,1880 1492,1874 1536,1865 1581,1853 1626,1838 1671,1832 1715,1823 1760,1805 1805,1793 1850,1781 1894,1772 1939,1763 1984,1745 2029,1724 2074,1721 2118,1715 2163,1709 2208,1701 2253,1695 2297,1695 2342,1692 2387,1692"/>
+                <TextEquiv>
+                    <Unicode>Unerträgliche unſerer großen Greuel, daß ſie von ſo winzigen Menſchlichkeiten</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l" custom="readingOrder {index:17;} del {offset:24; length:2;} del {offset:31; length:6;}">
+                <Coords points="286,2240 1010,2127 1994,1825 2145,1838 2135,1754 743,2050 534,2142 312,2135"/>
+                <Baseline points="304,2229 310,2229 355,2223 399,2208 444,2199 489,2193 534,2187 578,2178 623,2169 668,2160 713,2148 757,2139 802,2127 847,2118 892,2112 937,2103 981,2094 1026,2085 1071,2071 1116,2062 1160,2050 1205,2044 1250,2029 1295,2020 1339,2008 1384,1993 1429,1984 1474,1972 1518,1963 1563,1951 1608,1939 1653,1927 1698,1915 1814,1871 1847,1856 1891,1841 1936,1832 1981,1826 2026,1820 2071,1808 2115,1805 2160,1802"/>
+                <TextEquiv>
+                    <Unicode>verantwortet werden und ## von XXXXXX den Formen einer</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_21" custom="readingOrder {index:18;} del {offset:37; length:11;} del {offset:49; length:8;}">
+                <Coords points="344,2322 1074,2222 1550,2042 1796,2045 2021,1986 2053,1875 1907,1846 1399,2039 918,2156 865,2127 704,2211 370,2222"/>
+                <Baseline points="358,2321 393,2312 438,2306 483,2300 528,2294 572,2285 617,2276 662,2268 707,2259 752,2253 796,2241 841,2232 886,2223 931,2214 975,2208 1020,2196 1065,2181 1110,2169 1154,2157 1199,2148 1244,2130 1289,2118 1333,2100 1378,2094 1423,2074 1468,2065 1512,2053 1557,2032 1602,2020 1647,2008 1692,1993 1736,1978 1781,1960 1826,1948 1871,1939 1915,1924 1960,1915 2005,1909 2050,1906"/>
+                <TextEquiv>
+                    <Unicode>Verbindlichkeit gedeckt ſind, die es noch ſelbst nach dem</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_25" custom="readingOrder {index:19;} del {offset:0; length:39;} unclear {offset:18; length:12;reason:illegible; cert:medium;}">
+                <Coords points="320,2447 574,2452 812,2336 965,2333 1539,2142 1640,2174 1669,2063 1550,2042 1100,2217 344,2351"/>
+                <Baseline points="343,2417 370,2417 414,2408 459,2405 504,2396 549,2390 593,2381 638,2369 683,2363 728,2354 743,2348 746,2345 790,2333 835,2324 880,2318 925,2309 969,2300 1014,2288 1059,2273 1104,2262 1148,2247 1193,2235 1238,2220 1283,2208 1327,2193 1372,2184 1417,2166 1462,2154 1507,2142 1551,2133 1596,2118 1641,2106 1665,2100"/>
+                <TextEquiv>
+                    <Unicode>an dem Tag, wo im Gerichtstand das Wort</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_1" custom="readingOrder {index:20;}">
+                <Coords points="349,2579 957,2391 1071,2407 1844,2119 2005,2121 2050,1968 571,2452 391,2439"/>
+                <Baseline points="373,2551 381,2551 426,2530 471,2521 516,2512 561,2491 605,2476 650,2470 695,2456 740,2447 784,2435 829,2417 874,2408 919,2396 963,2387 1008,2378 1053,2366 1098,2357 1142,2345 1184,2315 1229,2306 1274,2294 1319,2285 1363,2276 1408,2256 1453,2250 1498,2226 1542,2214 1587,2202 1632,2193 1692,2148 1709,2145 1754,2133 1799,2121 1844,2109 1889,2100 1933,2085 1978,2074 2023,2077"/>
+                <TextEquiv>
+                    <Unicode>ſelbst nach der Verwandlung Wiens in eine Nadererhölle</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_4" custom="readingOrder {index:21;} del {offset:0; length:16;} abbr-und {offset:0; length:1;}">
+                <Coords points="432,2621 563,2591 681,2547 739,2544 785,2514 979,2466 972,2437 773,2486 730,2515 675,2518 554,2562 425,2592"/>
+                <Baseline points="432,2621 563,2591 681,2547 739,2544 785,2514 979,2466"/>
+                <TextEquiv>
+                    <Unicode>u an dem Tag, da</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_6" custom="readingOrder {index:22;} del {offset:39; length:3;}">
+                <Coords points="463,2706 891,2629 1960,2227 2203,2206 2285,2256 2407,1933 1161,2399 537,2507"/>
+                <Baseline points="486,2691 525,2682 569,2661 578,2655 608,2655 653,2644 698,2638 743,2623 787,2617 852,2597 907,2585 933,2593 1008,2515 1051,2518 1080,2513 1136,2470 1181,2461 1226,2453 1271,2444 1316,2423 1360,2408 1405,2402 1450,2384 1477,2384 1495,2363 1510,2357 1554,2348 1599,2333 1644,2321 1698,2288 1706,2282 1751,2265 1796,2253 1841,2238 1886,2223 1930,2202 1975,2178 2020,2166 2065,2154 2077,2112 2100,2112 2145,2103 2190,2094 2395,1973"/>
+                <TextEquiv>
+                    <Unicode>und an dem Tag, da das Polizeiwort von der einer Wachſtube als</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_3" custom="readingOrder {index:23;}">
+                <Coords points="426,2843 865,2751 1664,2455 1931,2468 2008,2251 1703,2296 1026,2605 473,2711"/>
+                <Baseline points="453,2811 504,2787 549,2778 593,2772 638,2766 683,2754 728,2745 772,2736 817,2730 862,2721 907,2715 951,2697 996,2688 1041,2679 1092,2635 1095,2632 1139,2620 1184,2608 1229,2596 1274,2581 1319,2563 1363,2545 1408,2527 1453,2509 1498,2500 1542,2497 1556,2463 1599,2423 1644,2411 1689,2396 1733,2381 1778,2363 1823,2348 1868,2333 1912,2318 1957,2300 2002,2294"/>
+                <TextEquiv>
+                    <Unicode>„Watſchenmaschine“ gemeldet wird, dem liberalen</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_2" custom="readingOrder {index:24;} del {offset:0; length:19;} unclear {offset:15; length:4;reason:illegible; cert:medium;}">
+                <Coords points="307,2991 384,3021 1627,2616 1645,2558 1563,2502 807,2796 479,2867 352,2851"/>
+                <Baseline points="334,2960 337,2957 381,2954 426,2945 471,2939 516,2930 561,2918 605,2906 650,2900 695,2888 740,2873 784,2861 829,2849 874,2837 919,2829 963,2820 1006,2787 1023,2745 1068,2739 1113,2730 1157,2724 1202,2712 1247,2694 1292,2682 1336,2658 1381,2647 1423,2629 1468,2614 1512,2605 1557,2596 1602,2587 1647,2581"/>
+                <TextEquiv>
+                    <Unicode>Speichellecker ermö Machtlecker ermöglicht,</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_5" custom="readingOrder {index:25;}">
+                <Coords points="466,3044 1129,2899 1486,2743 1785,2685 1849,2513 831,2899 508,2931"/>
+                <Baseline points="483,3037 486,3037 531,3031 575,3023 620,3005 665,2993 710,2984 755,2975 799,2963 844,2945 889,2930 934,2921 978,2909 1023,2894 1068,2882 1113,2870 1157,2852 1202,2837 1266,2801 1366,2768 1384,2733 1402,2733 1447,2724 1492,2709 1536,2700 1581,2688 1612,2671 1661,2651 1717,2615 1803,2542 1853,2515"/>
+                <TextEquiv>
+                    <Unicode>von dem vornehmen, gütigen, weichherzigen und</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_9" custom="readingOrder {index:26;}">
+                <Coords points="431,3187 1032,3047 1807,2732 2005,2748 2090,2526 1172,2894 585,3058 487,3042"/>
+                <Baseline points="453,3169 483,3157 528,3148 572,3139 617,3130 662,3124 707,3112 752,3097 802,3061 805,3061 850,3055 895,3049 940,3040 984,3025 1029,3008 1074,2999 1119,2984 1163,2969 1208,2948 1253,2930 1295,2906 1339,2894 1384,2882 1429,2873 1471,2855 1483,2820 1486,2823 1530,2814 1575,2793 1620,2775 1665,2757 1709,2739 1754,2733 1803,2705 1855,2663 1897,2656 1939,2608 1957,2605 2002,2584 2091,2539"/>
+                <TextEquiv>
+                    <Unicode>humanſten aller Polizeipräſidenten zu leitartikeln. Ja eben</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_10" custom="readingOrder {index:27;} subst-del {offset:22; length:6;add-id:sch;}">
+                <Coords points="423,3280 603,3282 1037,3161 1613,2939 1822,2941 1891,2748 1807,2730 680,3174 529,3200 466,3161"/>
+                <Baseline points="438,3279 468,3276 513,3276 558,3273 602,3261 647,3252 692,3240 737,3231 781,3219 818,3209 855,3186 862,3172 895,3163 940,3154 984,3142 1029,3127 1074,3112 1119,3094 1163,3085 1227,3061 1321,3024 1342,2996 1354,2996 1399,2987 1444,2981 1483,2960 1529,2944 1572,2918 1617,2906 1646,2891 1693,2871 1751,2844 1787,2808 1820,2799 1892,2757"/>
+                <TextEquiv>
+                    <Unicode>dieſe öſterreichische XXXXXX iſt tauſendmal gefährlicher</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_51" custom="readingOrder {index:28;} add {offset:0; length:13;place:below; id:sch;}">
+                <Coords points="838,3290 894,3298 1008,3232 1063,3227 1111,3200 1177,3195 1193,3126 1156,3108 963,3198 868,3179"/>
+                <Baseline points="863,3256 922,3246 966,3237 1011,3225 1056,3214 1101,3202 1145,3187 1190,3178"/>
+                <TextEquiv>
+                    <Unicode>Scheinbarkeit</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_8" custom="readingOrder {index:29;} del {offset:8; length:13;}">
+                <Coords points="479,3476 852,3420 1703,3073 1791,3076 1833,2910 865,3309 521,3370"/>
+                <Baseline points="495,3473 501,3470 546,3464 590,3455 635,3446 680,3434 725,3422 769,3410 814,3396 859,3387 904,3375 948,3363 993,3351 1038,3339 1083,3318 1128,3303 1172,3282 1217,3264 1262,3246 1307,3222 1351,3202 1396,3190 1441,3172 1486,3160 1530,3145 1574,3124 1614,3069 1728,3004 1851,2941"/>
+                <TextEquiv>
+                    <Unicode>als die XXXXXXXXXXXXX XXXX</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_11" custom="readingOrder {index:30;}">
+                <Coords points="458,3581 894,3502 1918,3097 1957,2965 865,3415 500,3478"/>
+                <Baseline points="474,3581 501,3575 546,3563 590,3554 635,3545 680,3536 725,3518 769,3506 814,3503 859,3485 904,3473 948,3464 957,3444 1044,3425 1089,3413 1134,3404 1151,3390 1196,3372 1241,3363 1308,3325 1370,3306 1387,3267 1390,3267 1435,3261 1480,3240 1524,3222 1569,3208 1614,3193 1726,3128 1802,3098 1817,3057 1860,3053 1877,3000 1971,2963"/>
+                <TextEquiv>
+                    <Unicode>des ausgewachſenen Nero, die durch die volle Deckung der Tat</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_13" custom="readingOrder {index:31;}">
+                <Coords points="540,3669 849,3618 1896,3216 1976,3224 2053,3050 841,3518 582,3568"/>
+                <Baseline points="561,3655 575,3655 620,3646 665,3634 710,3622 755,3616 799,3607 841,3590 886,3578 931,3560 975,3554 1020,3539 1065,3524 1110,3509 1154,3500 1244,3468 1328,3432 1355,3417 1381,3378 1426,3363 1471,3345 1515,3336 1587,3313 1614,3273 1673,3240 1692,3220 1739,3214 1784,3196 1834,3171 1875,3138 1918,3113 1928,3090 1963,3076 2019,3041 2078,2996"/>
+                <TextEquiv>
+                    <Unicode>mit der Perſon wenigſtens die Sicherheit der Gefahr verbürgt.</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_7" custom="readingOrder {index:32;}">
+                <Coords points="386,3793 788,3774 1904,3338 1939,3187 1061,3563 555,3706 436,3666"/>
+                <Baseline points="402,3795 426,3792 471,3789 516,3789 572,3763 593,3763 638,3760 683,3751 728,3742 772,3736 817,3715 862,3700 907,3688 951,3673 996,3664 1041,3640 1086,3631 1131,3616 1175,3604 1193,3592 1214,3578 1259,3563 1304,3545 1348,3533 1393,3512 1440,3483 1564,3434 1625,3395 1688,3358 1739,3330 1795,3283 1859,3265 1962,3203"/>
+                <TextEquiv>
+                    <Unicode>Wie unſere Greuel in der Freiheit gewachſen und unſere</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_69" custom="readingOrder {index:33;}">
+                <Coords points="510,3886 770,3883 1904,3454 2031,3412 2074,3449 2156,3219 553,3790"/>
+                <Baseline points="534,3873 537,3876 581,3870 626,3864 671,3861 716,3855 760,3843 805,3828 850,3816 895,3807 940,3795 984,3783 1029,3769 1074,3742 1119,3730 1163,3721 1208,3712 1253,3703 1298,3682 1360,3649 1443,3624 1529,3587 1595,3557 1640,3498 1708,3469 1748,3429 1881,3372 1931,3325 1995,3301 2080,3251 2107,3209 2209,3139"/>
+                <TextEquiv>
+                    <Unicode>Menſchlichkeiten zuſammgeschrumpft ſind, das bildet vielleicht das</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_12" custom="readingOrder {index:34;} del {offset:29; length:3;}">
+                <Coords points="561,3989 891,3965 1709,3647 1968,3610 2063,3380 685,3923 598,3896"/>
+                <Baseline points="578,3983 605,3980 650,3974 695,3969 740,3960 784,3951 829,3939 874,3924 919,3915 963,3891 975,3888 990,3882 1035,3867 1080,3861 1125,3843 1169,3831 1214,3819 1259,3807 1304,3795 1348,3781 1402,3755 1420,3742 1438,3723 1474,3712 1518,3694 1563,3679 1605,3658 1717,3588 1762,3557 1804,3531 1837,3507 1968,3444 2037,3379 2076,3362"/>
+                <TextEquiv>
+                    <Unicode>Um und Auf der Tragik dieses XXX umgeſtürzten</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_72" custom="readingOrder {index:35;}">
+                <Coords points="788,4076 963,4063 1899,3753 1968,3595 1711,3647 889,3965 854,3920"/>
+                <Baseline points="811,4058 841,4052 886,4040 931,4031 975,4025 1020,4019 1065,4001 1110,3989 1154,3974 1199,3951 1251,3933 1297,3920 1333,3912 1378,3897 1423,3885 1474,3852 1571,3823 1604,3788 1643,3766 1681,3723 1861,3651 1878,3608 1973,3595"/>
+                <TextEquiv>
+                    <Unicode>Öſterreich und faſt fürchte ich, es könnte als</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_14" custom="readingOrder {index:36;}">
+                <Coords points="833,4155 1084,4142 2015,3796 2071,3661 1222,3983 952,4065 878,4042"/>
+                <Baseline points="850,4151 883,4148 928,4142 972,4133 1017,4127 1062,4118 1107,4109 1151,4097 1196,4085 1241,4064 1265,4022 1295,4019 1339,4004 1384,3995 1429,3983 1474,3971 1518,3963 1563,3960 1662,3903 1769,3842 1831,3804 1903,3752 2009,3693 2074,3667"/>
+                <TextEquiv>
+                    <Unicode>monarchiſtisches Bekenntnis gedeutet werden,</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_17" custom="readingOrder {index:37;}">
+                <Coords points="939,4240 1304,4174 1867,3949 1952,3965 2026,3793 1087,4137 989,4124"/>
+                <Baseline points="954,4243 966,4240 1011,4228 1056,4219 1101,4210 1145,4198 1190,4189 1235,4174 1280,4165 1324,4151 1369,4145 1388,4128 1432,4103 1477,4091 1521,4079 1578,4054 1594,4039 1656,4003 1701,3974 1745,3963 1834,3915 1865,3893 1894,3867 1950,3835 2033,3791"/>
+                <TextEquiv>
+                    <Unicode>wenn man daran erinnert, was die</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_24" custom="readingOrder {index:38;}">
+                <Coords points="2231,4022 2124,3997 1188,4293 1254,4163 2231,3849"/>
+                <Baseline points="1208,4291 1250,4282 1295,4270 1339,4258 1384,4246 1440,4214 1483,4200 1551,4170 1575,4145 1593,4145 1639,4128 1698,4095 1733,4067 1766,4055 1811,4046 1850,4017 1889,3983 1948,3970 2040,3914 2074,3871 2211,3815"/>
+                <TextEquiv>
+                    <Unicode>alte Ära doch über Persönlichkeiten</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_2_tl_89" custom="readingOrder {index:39;} metamark {offset:18; length:1;function:relocation; target:lan;}">
+                <Coords points="1336,4383 2034,4198 2116,4015 1434,4206"/>
+                <Baseline points="1354,4383 1390,4374 1435,4362 1480,4348 1530,4326 1566,4312 1670,4266 1698,4263 1764,4211 1826,4184 1890,4168 1911,4120 1996,4071 2036,4020 2156,3970"/>
+                <TextEquiv>
+                    <Unicode>verfügt hat, die, | vor dem</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_15" custom="readingOrder {index:40;} del {offset:10; length:1;}">
+                <Coords points="1574,4436 2066,4346 2206,4126 1756,4219 1725,4200"/>
+                <Baseline points="1587,4442 1733,4380 1820,4329 1868,4285 1929,4261 1984,4215 2084,4143 2171,4087 2259,4045"/>
+                <TextEquiv>
+                    <Unicode>Entschluß X maßgebender</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_16" custom="readingOrder {index:41;}">
+                <Coords points="1788,4449 1820,4457 1986,4422 2063,4446 2227,4198 2209,4190 1939,4245 1928,4237"/>
+                <Baseline points="1803,4453 1922,4394 2001,4352 2046,4309 2154,4231 2240,4178"/>
+                <TextEquiv>
+                    <Unicode>Lemuren zum</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_19" custom="readingOrder {index:42;}">
+                <Coords points="1955,4502 1978,4518 2034,4520 2045,4541 2105,4536 2119,4549 2301,4280 2259,4248 2224,4251 2185,4219 2145,4216"/>
+                <Baseline points="1969,4505 2101,4422 2205,4342 2281,4309"/>
+                <TextEquiv>
+                    <Unicode>Totentanz,</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion id="r_4" custom="readingOrder {index:4;} structure {id:lan; type:add;}">
+            <Coords points="2255,3693 2446,3674 2468,3771 2266,3825"/>
+            <TextLine id="l_23" custom="readingOrder {index:0;}">
+                <Coords points="2231,3849 2380,3801 2285,4034 2231,4022"/>
+                <Baseline points="2299,3787 2385,3746 2439,3730"/>
+                <TextEquiv>
+                    <Unicode>lange</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+    </Page>
+</PcGts>

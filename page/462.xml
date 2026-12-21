@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=579509:date=19_11_2026_08:45</Creator>
+        <Created>2026-11-05T10:12:58.008+01:00</Created>
+        <LastChange>2026-12-21T09:50:21.256+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772388" pageNr="19" tsid="319239682" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=QLZPPSWYLQIZXSYGJSNWMOBP" xmlUrl="https://files.transkribus.eu/Get?id=FMYYTJRGVVMCQUSYZGJYONRJ" imageId="115672369">
+            <Property key="mdSetName" value="defaultMdSet"/>
+            <Property key="IS" value="trc led, mrk"/>
+            <Property key="BO" value="trc, mrk, pfr"/>
+            <Property key="base-change" value="kk-ink-01"/>
+        </TranskribusMetadata>
+    </Metadata>
+    <Page imageFilename="462.jpg" imageWidth="2746" imageHeight="4723">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1797844435918" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_3"/>
+                <RegionRefIndexed index="1" regionRef="r"/>
+                <RegionRefIndexed index="2" regionRef="r_1"/>
+                <RegionRefIndexed index="3" regionRef="r_2"/>
+            </OrderedGroup>
+        </ReadingOrder>
+        <TextRegion id="r_3" custom="readingOrder {index:0;} structure {cat:notepad-paper; type:surface;}">
+            <Coords points="83,75 2631,78 2640,4590 91,4582"/>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion id="r" custom="readingOrder {index:1;} structure {cat:fol; change:kk-ink-01; type:fw;}">
+            <Coords points="776,189 1038,189 1038,368 776,368"/>
+            <TextLine id="l" custom="readingOrder {index:0;} hi-underline {offset:2; length:2;}">
+                <Coords points="769,362 786,362 843,322 908,322 920,310 957,319 968,308 994,322 1022,319 1022,151 997,151 948,182 917,171 877,188 863,174 849,177 812,211 769,211"/>
+                <Baseline points="785,292 1028,291"/>
+                <TextEquiv>
+                    <Unicode>| 8a</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion id="r_1" custom="readingOrder {index:2;} structure {cat:fol; change:ar-pencil-01; type:fw;}">
+            <Coords points="2288,131 2571,131 2571,307 2288,307"/>
+            <TextLine id="l_1" custom="readingOrder {index:0;}">
+                <Coords points="2281,288 2321,282 2355,305 2372,308 2383,296 2406,310 2440,276 2455,276 2474,296 2509,299 2509,125 2460,131 2446,117 2415,148 2358,128 2329,148 2306,131 2281,140"/>
+                <Baseline points="2297,266 2515,269 2515,269"/>
+                <TextEquiv>
+                    <Unicode>227</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion id="r_2" custom="readingOrder {index:3;} structure {id:add-0461-9001; type:add-block;}">
+            <Coords points="261,817 262,369 678,345 710,451 2241,281 2261,359 2609,325 2563,609 1908,746 1817,1089 331,1369"/>
+            <TextLine id="l_2" custom="readingOrder {index:0;} del {offset:0; length:13;}">
+                <Coords points="262,495 299,493 313,510 353,495 370,515 447,495 507,515 544,484 587,490 632,450 661,453 672,333 578,305 433,379 271,370"/>
+                <Baseline points="280,452 449,451 485,436 668,426"/>
+                <TextEquiv>
+                    <Unicode>XXXXX XXXX XX</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_3" custom="readingOrder {index:1;} del {offset:47; length:7;}">
+                <Coords points="256,641 484,675 1036,535 1928,484 2193,404 2204,325 1145,404 769,530 672,481 413,564 271,527"/>
+                <Baseline points="274,616 355,618 467,609 642,590 811,554 927,541 1168,510 1279,504 1382,488 1555,467 1643,464 1663,454 1763,446 1890,437 2205,375"/>
+                <TextEquiv>
+                    <Unicode>Als ob ſtatt der verſagten Milde die Salbe der Einfalt Einfalt</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_4" custom="readingOrder {index:2;} del {offset:0; length:6;} del {offset:30; length:17;}">
+                <Coords points="265,780 1330,589 2463,493 2549,467 2560,379 2309,345 1956,476 1139,587 917,552 589,666 285,646"/>
+                <Baseline points="287,749 405,745 562,715 644,696 717,690 787,665 845,663 913,630 1016,633 1217,601 1308,592 1342,585 1557,562 1718,538 1799,526 1947,511 2128,488 2146,471 2314,446 2414,429 2564,408"/>
+                <TextEquiv>
+                    <Unicode>duXXXX  auf die Wunden gelegt würden, haben wir werden ſollte, haben wir</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_5" custom="readingOrder {index:3;} del {offset:33; length:13;}">
+                <Coords points="279,868 396,886 518,812 675,837 943,735 1056,769 1751,629 1717,572 1515,607 1447,575 1148,669 940,635 638,755 584,720 293,780"/>
+                <Baseline points="301,844 376,850 405,831 452,826 492,809 637,794 753,773 792,767 916,745 955,714 1010,715 1183,698 1218,699 1281,685 1418,660 1576,640 1651,619 1762,608"/>
+                <TextEquiv>
+                    <Unicode>täglich Sätze zu hören bekommen, von denen XXX</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_6" custom="readingOrder {index:4;} subst-del {offset:0; length:16;} del {offset:26; length:30;}">
+                <Coords points="282,999 1404,760 1572,789 1800,689 1951,718 2369,624 2452,538 2198,592 1982,521 1096,780 914,752 305,874"/>
+                <Baseline points="306,952 440,928 566,910 643,895 744,871 836,861 864,843 957,831 1022,823 1091,809 1185,793 1332,776 1452,744 1566,727 1650,716 1722,686 1864,659 1983,649 2083,630 2213,616 2325,605 2453,581"/>
+                <TextEquiv>
+                    <Unicode>XXXXXX XXXXX ihX Sprecher XXXXXXXX XXXXXX der uXXXXX XXX unvermittelt</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_7" custom="readingOrder {index:5;} add {offset:0; length:5;place:below; id:der;}">
+                <Coords points="515,1011 538,1019 607,994 621,997 646,980 681,1008 712,1005 720,908 698,908 646,943 635,934 624,943 604,937 521,943"/>
+                <Baseline points="533,983 620,973 718,970"/>
+                <TextEquiv>
+                    <Unicode>deren</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_9" custom="readingOrder {index:6;}">
+                <Coords points="353,1216 464,1242 681,1150 735,1190 1019,1079 1136,1116 1671,948 1794,982 1820,854 1731,823 1415,954 1153,962 783,1076 373,1125"/>
+                <Baseline points="375,1201 454,1209 492,1187 642,1137 721,1142 813,1119 857,1101 970,1092 1009,1072 1076,1066 1130,1025 1244,1039 1323,1024 1480,989 1577,963 1620,949 1726,911 1818,900"/>
+                <TextEquiv>
+                    <Unicode>von den kurzen Hoſen der Achzigerjahre zu den</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_8" custom="readingOrder {index:7;} del {offset:0; length:28;}">
+                <Coords points="288,1128 427,1130 695,1056 1074,1014 1088,931 960,897 675,999 535,1019 433,988 305,1028"/>
+                <Baseline points="306,1106 453,1093 573,1068 631,1049 703,1044 744,1036 858,1014 900,996 978,985 1086,976"/>
+                <TextEquiv>
+                    <Unicode>XXXX XXXX der kurzen Hoſen X</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_10" custom="readingOrder {index:8;}">
+                <Coords points="325,1310 470,1341 669,1259 797,1284 1398,1199 1595,1119 1754,1136 1774,1031 1578,977 1156,1119 965,1105 738,1185 692,1159 476,1239 339,1236"/>
+                <Baseline points="344,1299 426,1295 518,1291 558,1267 627,1260 661,1252 749,1238 830,1211 931,1199 1043,1181 1146,1165 1178,1158 1266,1134 1295,1131 1325,1114 1432,1104 1533,1073 1588,1072 1630,1070 1648,1060 1778,1048"/>
+                <TextEquiv>
+                    <Unicode>langen Bärten der Gegenwart gelangt ſcheinen.</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+    </Page>
+</PcGts>

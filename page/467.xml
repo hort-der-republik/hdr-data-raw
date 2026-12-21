@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+    <Metadata>
+        <Creator>Transkribus</Creator>
+        <Created>2026-11-05T10:12:58.696+01:00</Created>
+        <LastChange>2026-12-21T09:50:21.738+01:00</LastChange>
+        <TranskribusMetadata docId="21018024" pageId="134772391" pageNr="24" tsid="319239687" status="IN_PROGRESS" userId="33174" imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=PJXKMLJAQQFULHJXNKJIFLAR" xmlUrl="https://files.transkribus.eu/Get?id=RHMKUOKLMDYVLDERJBSKCHPI" imageId="115672372"/>
+    </Metadata>
+    <Page imageFilename="467.jpg" imageWidth="2742" imageHeight="4732">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1797844436135" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r"/>
+            </OrderedGroup>
+        </ReadingOrder>
+        <TextRegion id="r" custom="readingOrder {index:0;} structure {cat:notepad-paper; type:surface;}">
+            <Coords points="92,93 2638,93 2638,4605 91,4608"/>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+    </Page>
+</PcGts>
